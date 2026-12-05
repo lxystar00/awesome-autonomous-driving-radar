@@ -48,6 +48,18 @@
   "venue": "NeurIPS 2026"
  },
  {
+  "citations": 5,
+  "code_url": "https://github.com/lmb-freiburg/orbis2",
+  "id": "2607.15898",
+  "published": "2026-07-01",
+  "score": 49.7,
+  "stars": 33,
+  "title": "Orbis 2: A Hierarchical World Model for Driving",
+  "topic": "world_model",
+  "url": "https://arxiv.org/abs/2607.15898",
+  "venue": "NeurIPS 2026"
+ },
+ {
   "citations": 0,
   "code_url": "https://github.com/mumucc01/MOJITO",
   "id": "2607.23511",
@@ -58,18 +70,6 @@
   "topic": "e2e",
   "url": "https://arxiv.org/abs/2607.23511",
   "venue": "ECCV 2026"
- },
- {
-  "citations": 5,
-  "code_url": "https://github.com/lmb-freiburg/orbis2",
-  "id": "2607.15898",
-  "published": "2026-07-01",
-  "score": 49.6,
-  "stars": 32,
-  "title": "Orbis 2: A Hierarchical World Model for Driving",
-  "topic": "world_model",
-  "url": "https://arxiv.org/abs/2607.15898",
-  "venue": "NeurIPS 2026"
  },
  {
   "citations": 1,
@@ -132,6 +132,18 @@
   "venue": "ECCV 2026"
  },
  {
+  "citations": 2,
+  "code_url": "https://github.com/yfwang0824/MCSplat",
+  "id": "2610.25345",
+  "published": "2026-10-18",
+  "score": 46.0,
+  "stars": 17,
+  "title": "MCSplat: Multi-View Photometric and Geometric Consistent Feed-Forward Gaussian Splatting for Driving Scenes",
+  "topic": "sim_recon",
+  "url": "https://arxiv.org/abs/2610.25345",
+  "venue": "NeurIPS 2026"
+ },
+ {
   "citations": 3,
   "code_url": "https://github.com/KELISBU/CCFM",
   "id": "2607.04451",
@@ -142,18 +154,6 @@
   "topic": "safety",
   "url": "https://arxiv.org/abs/2607.04451",
   "venue": "ECCV 2026"
- },
- {
-  "citations": 1,
-  "code_url": "https://github.com/yfwang0824/MCSplat",
-  "id": "2610.25345",
-  "published": "2026-10-18",
-  "score": 44.5,
-  "stars": 17,
-  "title": "MCSplat: Multi-View Photometric and Geometric Consistent Feed-Forward Gaussian Splatting for Driving Scenes",
-  "topic": "sim_recon",
-  "url": "https://arxiv.org/abs/2610.25345",
-  "venue": "NeurIPS 2026"
  },
  {
   "citations": 0,
@@ -305,7 +305,7 @@
   "id": "2609.00111",
   "published": "2026-09-01",
   "score": 36.7,
-  "stars": 582,
+  "stars": 584,
   "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
   "topic": "vla",
   "url": "https://arxiv.org/abs/2609.00111",
@@ -412,7 +412,7 @@
   "code_url": "https://github.com/seulbinHwang/flow-erd-project-page",
   "id": "2607.06957",
   "published": "2026-07-01",
-  "score": 28.7,
+  "score": 28.6,
   "stars": 0,
   "title": "Flow-ERD: Agent-type Aware Flow Matching With Entropy-Regularized Distillation for Diverse Traffic Simulation",
   "topic": "prediction",
@@ -465,6 +465,18 @@
   "title": "A Survey on End-to-End Autonomous Driving Training from the Perspectives of Data, Strategy, and Platform",
   "topic": "e2e",
   "url": "https://arxiv.org/abs/2610.00926",
+  "venue": null
+ },
+ {
+  "citations": 4,
+  "code_url": "https://github.com/PolyU-VCLab/OSWAM",
+  "id": "2610.35850",
+  "published": "2026-10-26",
+  "score": 21.1,
+  "stars": 26,
+  "title": "OSWAM: An Effective World Action Model with One-Step Action Generation",
+  "topic": "e2e",
+  "url": "https://arxiv.org/abs/2610.35850",
   "venue": null
  },
  {
