@@ -1,10 +1,10 @@
 [
  {
-  "citations": 4,
+  "citations": 5,
   "code_url": "https://github.com/ShivaTeam/DriveTeach-VLA",
   "id": "2607.01658",
   "published": "2026-07-02",
-  "score": 53.5,
+  "score": 53.9,
   "stars": 38,
   "title": "Teaching Vision-Language-Action Models What to See and Where to Look",
   "topic": "vla",
@@ -16,7 +16,7 @@
   "code_url": "https://github.com/ASGuard-UCI/safedrive-vla",
   "id": "2610.20609",
   "published": "2026-10-14",
-  "score": 53.5,
+  "score": 53.4,
   "stars": 37,
   "title": "SafeDriveVLA: Navigation-Conditioned World Model Dreaming for Conflict-Aware End-to-End Autonomous Driving",
   "topic": "vla",
@@ -36,15 +36,27 @@
   "venue": "NeurIPS 2026"
  },
  {
-  "citations": 20,
+  "citations": 21,
   "code_url": "https://github.com/xiaomi-mlab/UNIVERSE",
   "id": "2607.05133",
   "published": "2026-07-01",
-  "score": 51.2,
+  "score": 51.4,
   "stars": 6,
   "title": "UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation",
   "topic": "e2e",
   "url": "https://arxiv.org/abs/2607.05133",
+  "venue": "NeurIPS 2026"
+ },
+ {
+  "citations": 6,
+  "code_url": "https://github.com/lmb-freiburg/orbis2",
+  "id": "2607.15898",
+  "published": "2026-07-01",
+  "score": 50.5,
+  "stars": 33,
+  "title": "Orbis 2: A Hierarchical World Model for Driving",
+  "topic": "world_model",
+  "url": "https://arxiv.org/abs/2607.15898",
   "venue": "NeurIPS 2026"
  },
  {
@@ -60,16 +72,16 @@
   "venue": "ECCV 2026"
  },
  {
-  "citations": 5,
-  "code_url": "https://github.com/lmb-freiburg/orbis2",
-  "id": "2607.15898",
-  "published": "2026-07-01",
-  "score": 49.6,
-  "stars": 33,
-  "title": "Orbis 2: A Hierarchical World Model for Driving",
-  "topic": "world_model",
-  "url": "https://arxiv.org/abs/2607.15898",
-  "venue": "NeurIPS 2026"
+  "citations": 3,
+  "code_url": "https://github.com/VAIL-UCLA/DreamStream",
+  "id": "2609.26792",
+  "published": "2026-09-22",
+  "score": 48.9,
+  "stars": 18,
+  "title": "DreamStream: Towards Policy-Oriented Generative Simulation for End-to-End Driving",
+  "topic": "e2e",
+  "url": "https://arxiv.org/abs/2609.26792",
+  "venue": "CoRL 2026"
  },
  {
   "citations": 1,
@@ -82,18 +94,6 @@
   "topic": "world_model",
   "url": "https://arxiv.org/abs/2606.20110",
   "venue": "ECCV 2026"
- },
- {
-  "citations": 2,
-  "code_url": "https://github.com/VAIL-UCLA/DreamStream",
-  "id": "2609.26792",
-  "published": "2026-09-22",
-  "score": 47.9,
-  "stars": 18,
-  "title": "DreamStream: Towards Policy-Oriented Generative Simulation for End-to-End Driving",
-  "topic": "e2e",
-  "url": "https://arxiv.org/abs/2609.26792",
-  "venue": "CoRL 2026"
  },
  {
   "citations": 3,
@@ -109,18 +109,6 @@
  },
  {
   "citations": 0,
-  "code_url": "https://github.com/yang-luvu/Scene-Adaptive-VLA",
-  "id": "2610.24590",
-  "published": "2026-10-17",
-  "score": 46.8,
-  "stars": 5,
-  "title": "Scene-Adaptive VLA: Efficient Autonomous Driving via Dynamic Layer Routing",
-  "topic": "vla",
-  "url": "https://arxiv.org/abs/2610.24590",
-  "venue": "NeurIPS 2026"
- },
- {
-  "citations": 0,
   "code_url": "https://github.com/ori-drs/drs-vpt",
   "id": "2609.12557",
   "published": "2026-09-01",
@@ -130,6 +118,18 @@
   "topic": "perception",
   "url": "https://arxiv.org/abs/2609.12557",
   "venue": "ECCV 2026"
+ },
+ {
+  "citations": 0,
+  "code_url": "https://github.com/yang-luvu/Scene-Adaptive-VLA",
+  "id": "2610.24590",
+  "published": "2026-10-17",
+  "score": 46.7,
+  "stars": 5,
+  "title": "Scene-Adaptive VLA: Efficient Autonomous Driving via Dynamic Layer Routing",
+  "topic": "vla",
+  "url": "https://arxiv.org/abs/2610.24590",
+  "venue": "NeurIPS 2026"
  },
  {
   "citations": 2,
@@ -160,8 +160,8 @@
   "code_url": "https://github.com/alessandro-canevaro/DriveMLP",
   "id": "2610.29676",
   "published": "2026-10-21",
-  "score": 43.2,
-  "stars": 6,
+  "score": 43.5,
+  "stars": 7,
   "title": "DriveMLP: When Training Strategy Outperforms Model Complexity in Autonomous Driving",
   "topic": "e2e",
   "url": "https://arxiv.org/abs/2610.29676",
@@ -288,11 +288,23 @@
   "venue": "IROS"
  },
  {
-  "citations": 10,
+  "citations": 15,
+  "code_url": "https://github.com/XiaomiAutoL3/DriveZero",
+  "id": "2609.06055",
+  "published": "2026-09-05",
+  "score": 37.0,
+  "stars": 152,
+  "title": "DriveZero: End-to-End Driving Beyond Human Demonstrations",
+  "topic": "e2e",
+  "url": "https://arxiv.org/abs/2609.06055",
+  "venue": null
+ },
+ {
+  "citations": 11,
   "code_url": "https://github.com/groundingpi/GroundingPI",
   "id": "2609.39601",
   "published": "2026-09-01",
-  "score": 36.7,
+  "score": 37.0,
   "stars": 455,
   "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
   "topic": "vla",
@@ -300,11 +312,11 @@
   "venue": null
  },
  {
-  "citations": 38,
+  "citations": 40,
   "code_url": "https://github.com/QwenLM/Qwen-Drive-1.0",
   "id": "2609.00111",
   "published": "2026-09-01",
-  "score": 36.6,
+  "score": 36.8,
   "stars": 584,
   "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
   "topic": "vla",
@@ -312,15 +324,15 @@
   "venue": null
  },
  {
-  "citations": 14,
-  "code_url": "https://github.com/XiaomiAutoL3/DriveZero",
-  "id": "2609.06055",
-  "published": "2026-09-05",
-  "score": 36.6,
-  "stars": 152,
-  "title": "DriveZero: End-to-End Driving Beyond Human Demonstrations",
+  "citations": 35,
+  "code_url": "https://github.com/H-EmbodVis/SimWAM",
+  "id": "2608.07468",
+  "published": "2026-08-01",
+  "score": 36.2,
+  "stars": 217,
+  "title": "SimWAM: A Simple World Action Model for End-to-End Autonomous Driving",
   "topic": "e2e",
-  "url": "https://arxiv.org/abs/2609.06055",
+  "url": "https://arxiv.org/abs/2608.07468",
   "venue": null
  },
  {
@@ -334,18 +346,6 @@
   "topic": "sim_recon",
   "url": "https://arxiv.org/abs/2606.24796",
   "venue": "ICRA"
- },
- {
-  "citations": 32,
-  "code_url": "https://github.com/H-EmbodVis/SimWAM",
-  "id": "2608.07468",
-  "published": "2026-08-01",
-  "score": 35.8,
-  "stars": 217,
-  "title": "SimWAM: A Simple World Action Model for End-to-End Autonomous Driving",
-  "topic": "e2e",
-  "url": "https://arxiv.org/abs/2608.07468",
-  "venue": null
  },
  {
   "citations": 0,
@@ -420,6 +420,18 @@
   "venue": "RA-L"
  },
  {
+  "citations": 14,
+  "code_url": "https://github.com/ASH-2046/SUV",
+  "id": "2608.03084",
+  "published": "2026-08-04",
+  "score": 28.1,
+  "stars": 23,
+  "title": "SUV: Future Scene Understanding as Video Generation for End-to-End Driving",
+  "topic": "e2e",
+  "url": "https://arxiv.org/abs/2608.03084",
+  "venue": null
+ },
+ {
   "citations": 1,
   "code_url": "https://github.com/CarlDegio/STAGE",
   "id": "2607.29517",
@@ -432,11 +444,11 @@
   "venue": "RA-L"
  },
  {
-  "citations": 15,
+  "citations": 17,
   "code_url": "https://github.com/AFARI-Research/WA-JEPA",
   "id": "2608.20974",
   "published": "2026-08-01",
-  "score": 26.7,
+  "score": 27.1,
   "stars": 91,
   "title": "WA-JEPA: Rethinking the Video JEPA Paradigm for World-Action Modeling in Autonomous Driving",
   "topic": "e2e",
@@ -460,7 +472,7 @@
   "code_url": "https://github.com/Jiaaqiliu/Awesome-Training-Ecosystem-for-E2E-AD",
   "id": "2610.00926",
   "published": "2026-10-01",
-  "score": 22.3,
+  "score": 22.2,
   "stars": 112,
   "title": "A Survey on End-to-End Autonomous Driving Training from the Perspectives of Data, Strategy, and Platform",
   "topic": "e2e",
@@ -473,7 +485,7 @@
   "id": "2611.22374",
   "published": "2026-11-25",
   "score": 17.2,
-  "stars": 245,
+  "stars": 246,
   "title": "AutoE2E: Don't speak - Language free end-to-end autonomy for L2++ ADAS and L4 Robotaxis",
   "topic": "e2e",
   "url": "https://arxiv.org/abs/2611.22374",

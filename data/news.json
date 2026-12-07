@@ -152,6 +152,15 @@
   "title": "小鹏特斯拉FSD荷兰同台实测，小鹏NGP表现更优",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEJidlk2LWEzbzdtUnNmdjdLMEVsSU8yeDJwWlduY2trajF4NGVPTWdxZ2hvZVZ0SVFnTUxzSXRSal9URXEtTnRnRmhLQ28xelFUY0hnVTZDYi1BbXM3cU1lNnhKd21CcEFRRTR3SDVTT2FvZU9yX1ZSQ3ZIY0N3MA?oc=5"
  },
+ "003629cb25bd": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "003629cb25bd",
+  "kind": "news",
+  "source": "BigGo Finance",
+  "title": "China's Guangdong, Shandong, Zhejiang and Chongqing Roll Out Policies as High-Level Driver-Assist Supply Chain Nears Volume Ramp-Up",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zNVd2U3ZYTHVxYjFMbk9qV2NPV3hsMXotM3owcVc5RkRSRjdzdVVMd2hZaHJvUjNYaDk2Wjg0U1piYnEzdjVfYVA4NEdyckl3MFZYTG1TMUM5QlYyak40VHZfRHZzaFBudFpFZ3d3Rk5aeFh6Q3c?oc=5"
+ },
  "00427f8eb4d8": {
   "company": "Tesla",
   "date": "2026-10-28",
@@ -619,6 +628,15 @@
   "source": "IT Brief Australia",
   "title": "Nvidia's AI tools drive smart city pilots across Europe",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXlzWHFUOXpFZXZ5RXNUMVpLTnhwV0d6anFmTUFIR04wNzlqRjE3ZDJiN0dGUXRkZW9Za21BVHc1enVyblN1ZXMzRWJzZF9oeHZDOF85LTlvdGhrTERyOEUwYlIxb0pQdmtXVFpsOXhkNnpjbnljdzQtYTlvN2NTNkNncE1FQzc5V0Jvcw?oc=5"
+ },
+ "012a876b9cf4": {
+  "company": "Momenta",
+  "date": "2026-12-06",
+  "id": "012a876b9cf4",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "传祺向往M8什么时候预售？12月6日最新消息与购车建议+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PUzZlOUs0azUwbGphTUZ5RjluOHU3SE1uT0xpWGJmbjBSZEFtR3hTR01Xek81cHFQUm44a3JPYV9MWVNPcHgzYVh1LUJTN2lDWnZSeUVHSnA4NG1ueEdJ?oc=5"
  },
  "012ac354fecc": {
   "company": "Huawei",
@@ -1295,6 +1313,15 @@
   "title": "四款华为智驾SUV横评：全系标配ADS 5与896线四激光雷达的奕境X9，30万级大六座怎么选",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzWVFTdWtHWldGaXBSUnh6dm9oQVRiSTNwQ0VienNIdzYzTEY4bUtQNHBpaDJwRmdVOUl0LVNUejJocUYxaUE0QklLUXZta0YtaWJMNEZtcTlSbXdvem5R?oc=5"
  },
+ "029432270320": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "029432270320",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】13万多的小鹏MONA L03跑了城区和村道，我接管了几次？",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9abnlNUzZESHh3Rzh1SXdSdW9USFYweFZyZjM1UDRocW9ORGJ5VDU2U2ZxX05ZRk81Q0dmOUxjRU9Ed25lOTdGU3VHS05Db2ZqVkxGOUFaNVpaMWc?oc=5"
+ },
  "0295e3342805": {
   "company": "Zoox",
   "date": "2026-10-20",
@@ -1537,6 +1564,15 @@
   "source": "体坛加",
   "title": "昨夜今晨：AI大模型竞速升级，BOB体育推荐网址推动智能终端新浪潮- 体坛网_体坛+",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NNGJiRnNWTGJRMWxYeHhUYjVTRHlDSzcyb2NJbjdBLThlUmNkSThkb1NnbUozSnlUNnhfVzZycVE2SlhfRjYtVkNzNkM3Rms?oc=5"
+ },
+ "030171b4e664": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "030171b4e664",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "Tesla FSD Europe Safety Data: 3x Fewer Collisions",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzFRQTJTZW9ndWs3OXVIanJyeEI0bkltR0hrLS1KbFR4SEZYNHVuSVJxRnk0U1RqdmRaaG91ZEF5TWZHMTB1eUJHaVUzdjVucXBoaG53WWlLZ3dZT1BlLTRDQXpRN3BhVGVtRmhnV0JEMXlBOTVhRlNlcm1telF6YjVVNnc2WXNfd3lnUEd5dnlPNVRXdjlz?oc=5"
  },
  "0308a2fe26e9": {
   "company": "NIO",
@@ -1952,6 +1988,15 @@
   "title": "LTTS opens Nvidia-powered AI manufacturing lab in Bengaluru",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdkxMMndJWEItR19QaXFVSkdOZ3IzRFpfR1U2UGNMd2V3QjlKM00xRVUyNzZOc3JCZ2dfUS1UMEM4WEIxaUo4a0p5VGFpMW1abHYwZXh0dWtIV0dESVNrMG1sTTZBRkYwczhsR01oNV9VOFplelZkZWpDME9xNHpaVVhTdkd0NTRVdW5JR0VuellVU05qMFQ5TXp3XzNFaFFXZ1JqeElZXzNBck1iejY2OThlb0hDRDlVbnhmU0pVTGppa0RMQ2ViY19sMXdJUdIB0wFBVV95cUxNbmtIcXV1S3ZacXBrZUVIaGlGTUpTUWVHVUVSd1piZ2d2akNGbnBlck1kc21MM01MdEdfeFE4dl9zOFAwZ3hDR1VQNERvUHNBOFlVOUxDX0lnUlhfby1FM0hyRFlBeHJPUDZwb29udzVCbFQ4WHVTdlY1ejZlVGFZMlVmc3NOU0kwM01Uak54dUoyRWxBQ0JMRURpTGlJN1hZVEFXTDA3VDg5R2JaN21JQU9nUnplelRIYmRSY1ZIR3FNRmFrSTdnXzcwcnBobXFrb3Ew?oc=5"
  },
+ "03b94a520aeb": {
+  "company": "Waymo",
+  "date": "2026-12-06",
+  "id": "03b94a520aeb",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "Chanos: Uber at 2x Revenue, Same $130B as Waymo",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGNpZ2cteHVJN20wTmJFRktCZzA5dnlOWERWMVJLVXRNekR3UmpRWlBUSjBmZWJ3bERKbWpWWDZpaXZ4UzF6ZjFKbTVGdmY5YXo5MFRDb1dFWlVfaVRSSTRiQ2J6ekZCQXJvaWFURlF0VF9CZGhoRmJnV0ozNjhQYTNjQ0RyUFphNVBR?oc=5"
+ },
  "03c02bd9b27c": {
   "company": "NVIDIA",
   "date": "2026-10-02",
@@ -2357,6 +2402,15 @@
   "title": "30万级华为智驾SUV三车横评：ADS 5、四激光雷达与六座空间，家庭用户该看谁？",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNWJwTC1tYXU1cVYxR2M2b0xvR1V6QTJHQW1qZlJDMG55Zy1fTzlNaFhSN2ZxcjBVZ0FOQW1mcm4zUHZ2aVo1MHhtaC12bzBMdDJ5SVFJZXI0TXBwczBj?oc=5"
  },
+ "04a65cccfd53": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "04a65cccfd53",
+  "kind": "news",
+  "source": "The Korea Times",
+  "title": "Hyundai's 2-track self-driving bid risks losing control of software future",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd3lEOHhnYXp0dWtuT3l2Y1prQldZSnkwcEV5VDhjQ3pXNFJzTkY4Yk92cWg4Wnc5N3lleWdMS0NVLU9wTm9sUkhvY1JWZHR5SjR6THZnNXJ4WlVvcHVLMTQ0YXlhM2FEUmNkS3R4OG9FMkJoMHdHMW5UZUFZSkRNMjdiT1hOMGQ5QXJHbTQyV2xVUkt6S3Q2aGRBRDRDNXBqWGptYVJGdmRmc2Jia2RJQ0dyX3N5UXhUY0NGZzVENnNGcnphZFUteFdn0gHPAUFVX3lxTE9BNGR1dG1VWDJTZzQ5TjBkeEJudUt2eFRCMW04S29rc0VBdkVORmtkaXNXeWhiYUFIbDFXUExQN3AtSTFqNnVmX3JlTFR0WER5dWcwS016d1QzTEMzSlN5Wm5tVkhRVXJiM2djWUsyS0tZVG1ocTBDSW5XSDhUZnFSemFwS2Q3WTFkN1FPYmZRTlAtTjh6YWFZWmc3SWdBTFNadjRmSnA3c2FOQmZaNkM2UHVvM19Dd2gwcDBxUndWNUdHYlFfVmpYQnNWRUJYRQ?oc=5"
+ },
  "04a75502502b": {
   "company": "WeRide",
   "date": "2026-10-25",
@@ -2554,6 +2608,15 @@
   "source": "手机新浪网",
   "title": "2026款小鹏P7+值得买吗？增程版续航1550km，3个维度说清+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wZ2QtLXFFUTVTWjhHdHVReE5RUVR2UFpsdmYwbDVxVm82SDdKeVp3U3ZGQmdpaGplWjIySkFNYWh3NkZNTkoyVTRVakZNT1FrZTdKeW9kYXFqMXdGRjdIY2MtajlSQVNnbUdyd0FMTGhMdw?oc=5"
+ },
+ "0523f3bad774": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "0523f3bad774",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "Tesla FSD HW3 Refund Push as Robotaxi Tops 10M Miles",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZnJ1Z1J5Z3dhSmgyZE1xa3p0ZFRKcWZ6SUR5RkdZa3BSeWE3S1FlbG1iYk9KWDVPV1I4bTM1dXl0a3FJbXhidkZnOHo1MUtqQjc0bUk5S2dCaU02WUdrUXE5SEloN3pueC1WOHFET1hNcnhHc0FHeHIzMnoyQWZYOU9vX1JGNW9Ob2hqM1ZIaXdTczMzMzRhdmwtOU5Pb1BsZUh5U3dtUQ?oc=5"
  },
  "0524b1e99861": {
   "company": "XPeng",
@@ -3049,6 +3112,15 @@
   "source": "新浪网",
   "title": "理想交付4.5 万，极狐创历史新高，11 月车企战报第二波|理想汽车|广汽丰田|鸿蒙智行|极氪|蔚来|极狐_新浪新闻",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xeU0xQkFlYmxzc0lFTkxyeVRKUkFUaTF0QXhpZEZqdlRDdFJMVW5VZkI2X1VmblRCTDdWT0lhQUVzcmc3NEFOYm5nQmJNVFpfMkZDbnpVZV9FenRZNnlEOUtXMA?oc=5"
+ },
+ "06253a3386ab": {
+  "company": "NVIDIA",
+  "date": "2026-12-07",
+  "id": "06253a3386ab",
+  "kind": "news",
+  "source": "South China Morning Post",
+  "title": "Moore Threads jumps as record 20,000-GPU cluster goes live",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcnM1QzRYcUFpQ0xxdnFScnB2bDJLU1dfdE1pU0g3ZGpoM1p0QlFZdUZzd0xGZmtYUmowdGgxR0stSEdxV0V1aTR2ZU13aUlHem1MTi0tRFNCUlYySmFNMVhLVm5hVU45eHptcnVXZzI3aHpJdkN3ZFVxUXg1ZXpNYzk5WDY4WWota2lrY0pGRjhLYzJaUHRKU0dueTUtQWNvUGhnS0lubUMxNHM5aGhVbGlGMGplYUtfVjlHNjBtaHRTR1XSAcMBQVVfeXFMTnpSaWN0TUNDd3dkb3h6WkxzcFI0bUVNX1FCeUtYT0Y0QnpCTU9nbnZIVU1aTzA5UzI0ZTR3eDhodHdNUVBxXzBUcFBUVkx6VHJYLXRzbWE1RXNqbFpQMTNQcTMwQU9taWprWXZsM2dCbFBBUFR1NW9Sa2FRdk9BYjZiUWFrQUZlcE9MWm11cEhJMU5IODZBSnhQazA4OXBpRTJWX24xLVo0U2x1bllQa0FnbDVPQUdpQllFQ1pQak5OcnZV?oc=5"
  },
  "062593b488ba": {
   "company": "Horizon Robotics",
@@ -4751,6 +4823,15 @@
   "title": "Beijing Off-road Releases Final Production Photos of New Xingtan 5X",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNlpDM2JzQl9Oc21NT2Ruam1TNVdmWTJIcEVxOGpvMzQtY0ZzLVF4NzRUdDE0TnY3WXJ5bjZ4WmFlN3hDUy05NmN2a0RSU1VONmZnWGpoS2hkS05sajdfZmx3d0pTT0tHOTdKdkZKSVJqd2NaeHJMMzQ1bG5uUWxWcjJZV1dMaUlIVklYa1RlVFU2WHlEbFdIU0N5TVlHMU5JaHRsWkpCMUo5Z2pubk9fM2FfSVkxYjhGWFFlcU56a0poeWhLdEE?oc=5"
  },
+ "098eab7b872a": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "098eab7b872a",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "4款2026新上市大五座SUV横评：15万级谁同时搞定颜值空间智驾？小鹏MONA L05深度解析+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBscWozbHlGS2theTlPZ290R3JPS0JUY3NJOWY1c241SDJfMUhKMFpFVjJNb1d5dkdJU2VyTzltMHI3bVNyMmxlVGZVOWx6NkhtM1lSZkJBUU1PNlVOYkk0?oc=5"
+ },
  "09929356a260": {
   "company": "Huawei",
   "date": "2026-11-11",
@@ -6128,6 +6209,15 @@
   "title": "12万级纯电轿跑新王？2026款小鹏MONA M03深度解析+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vaDF0R2hVbFA4TVgyLXlGaEdfU1Z6RFJHV1JUelZYZVh3T0xDelZfenNIUEcyeEFaVHN5TmtzU3hwLUFVWEJWOHFtNVRabUlMX3B3VFphT19JazNZSUpV?oc=5"
  },
+ "0ccd4e399baa": {
+  "company": "Pony.ai",
+  "date": "2026-12-07",
+  "id": "0ccd4e399baa",
+  "kind": "news",
+  "source": "大河财立方",
+  "title": "鹿明机器人完成数亿元A+轮融资",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pbXJzZUg4cndRV2h5cVdPajRvSmlpU05iUEhQVlNUbUJoRGE1RXJVRVp5NmVmcXVIZFBwWWJRVlBIdTA1OWQ2S2hJRG1MUzFOeTdn?oc=5"
+ },
  "0ccfea708d75": {
   "company": "Momenta",
   "date": "2026-11-18",
@@ -6442,6 +6532,15 @@
   "source": "BASENOR - Tesla Accessories",
   "title": "Tesla Creates Dedicated Robotaxi Instagram Account",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVJBdk1CTzNQcG9hY1huWUkyUDVHVWNVQ0N2MzVfNWNDWUFyZ3dKb1JmS0dtQ1M1cHNnRGloMjJ3WnVjYjRsTVRuUy1xa0FxTzBMQUFDc0FzVlM1REgzbDZPYkFZZEpPOXgzT1N1d2JpMUp5YWdUV24xZUM1b0VHdnB5eExfNFBNSHhwZFhB?oc=5"
+ },
+ "0d5bcaa9302e": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "0d5bcaa9302e",
+  "kind": "news",
+  "source": "TIKR.com",
+  "title": "Musk Says EU-Wide and China FSD Approval Could Come “This Month.” That’s a New Front Against BYD",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHBhUlRKSTRYMDdneklnRlhrREZLWW55NU1pVzF6aFdhX21PUEo3ZXZpRjFDWnNDOWpFdGt2NlNGLTg4bE90Ri1CcEVDYjdvbWppZ3g4THlBMkNaSjc2dTBEckx1TVBTSVJWdU8xb3Z4aHdIYndSQk04OWItZ3hCY01ST3FiVFV6ZEZfYlBudEthUVJvRm10dnFOeGppb3B1N1hPNVB3MGpCTFk0Q1Q2eVJkcU83OFB5Smc?oc=5"
  },
  "0d60b1412819": {
   "company": "Waymo",
@@ -6974,6 +7073,15 @@
   "title": "Robotaxis intensify charging infrastructure pressure, could drive over 35% of North American EV power demand by 2030",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc1hpZXEwa2hKWmRWXzNuUlJPSkNTSTEzZjJaOUJXSy1iZjlHbjFDbFdfUXFtR19ZSm5hUGJZdFhjMmVnY1M4bVNwS3RsTlpaa18wdjVKcHBXMFBxQXNPcVpxOUxTT2xYUDY0TUpRSXAzQVZSX2I5YzZONEhCUXQ1ODloaWlHYW1VSkFpRjVFNXVmZC1DZlFib2tBMXVMZHpIZjRaOUJUQmR6MUk?oc=5"
  },
+ "0ea8c5ee28ae": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "0ea8c5ee28ae",
+  "kind": "news",
+  "source": "bsinews.id",
+  "title": "Waymo Recalls 4488 Robotaxis Over Safety Risks",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VaWxpdlFaOUUyeXAzWk5uTXF2d3VmZGV4WUdhckcxcDhUcFBmejE5bzdHMGNIVGF3Q0VSOTFNWWJtZ0pwaWxLMGc1ODVmbmUzSWpyeWJGY0ExV0Zn?oc=5"
+ },
  "0eb1711c1e2d": {
   "company": "Huawei",
   "date": "2026-12-06",
@@ -7099,6 +7207,15 @@
   "source": "36Kr",
   "title": "Baidu Develops World Model Tailored for Autonomous Driving",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KZW9yQ1FwYWdsbTlYMFYzZFVfeEVuVHI0RDNXSmYwVlZQY1dFbjZYcnh3WVU2VDFmMUdvcGZ4WVNPVW85RktteEF6OHFVdWtlUDlr?oc=5"
+ },
+ "0eef4c245e29": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "0eef4c245e29",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "Tesla FSD China: 10 Configs, ¥64,000, L2 Limits",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLV9GYS14a3NxQ2h0VmNiYndNVkxiYUVNVm9YU3o3cmFEZlEweV9RRS0tbjdQOHdjUFE2ZDQ1TWE1alkySTJBZW96UEstODJsYjRQdGR0UmE2NTdudmgwUTV4NEg4ZkRHT2JYRG54b1hkT0g3eHlVQ0h6MTdlX1U4eU1nYy0zRjBNUXI0eml1MA?oc=5"
  },
  "0ef6e2b44684": {
   "company": "Li Auto",
@@ -8044,6 +8161,15 @@
   "source": "CarNewsChina.com",
   "title": "The first Chinese automaker began L3 autopilot tests on highways",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcEJ3c3RweXlvMzR5MlhQYWNpQnZhcVo5ZmIwaHliX1AxOWpUaVNlTmNMUHFlblBackVhd3hROHpjNVE3Q1VZTEpPVnVhQWhtSnZlX2FueWVGZmdZR1dDMTA4ZHhodTlBb1FRS1JXM0J1SnNheHRSb3Zmc3pjN0hMSGZfQlQ4dGVDUGp2V1doWHpzYWl0cDFTZVFBeHFTZGRubi1r?oc=5"
+ },
+ "10cf68653f4f": {
+  "company": "Pony.ai",
+  "date": "2026-12-07",
+  "id": "10cf68653f4f",
+  "kind": "news",
+  "source": "Wisevoter",
+  "title": "UK, UAE, Germany and Japan Fast-Track Autonomous Vehicle Testing",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMG5IMEZqY2NWMW5EUGgtT0VlZ0REajhJYU1kQ25ocEU0aXhpMFlFdHNmX0htbDA0YktPMEIzTWxOSkVaVkMxd2JRMlp2RHZEc1Z1ZkpGZzI1dFkwNUI4dERhYXBmZ3BMcEt0M0NSZXF3ME93S2dJcEs4V3V4bGVubTlfZFRQNjkwc2JNNlZZMnNwa2x5WFExMm1pZUx6QQ?oc=5"
  },
  "10d30d0b804e": {
   "company": "XPeng",
@@ -9026,6 +9152,15 @@
   "title": "小鹏G9L巴黎车展上市NGP首次在欧洲开展公开体验",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDZ6S1oyQm1Vc1lFclNCQXZFMF9GQjhOWDAwV0FYUmJhT0RDRkFXcUFNbWk4SmpuUlh4TEs5QXV2S0lwbURjczFLOEd2b0Z3THZmSmhlUzRHcUxmVWJCb1Z0OTA3a29QNzlPLXFnZmJxbENGdWdnd0hhVkYtcFo2QUljWndRQ05weEFHV2djdw?oc=5"
  },
+ "12c03b4a241f": {
+  "company": "Momenta",
+  "date": "2026-12-06",
+  "id": "12c03b4a241f",
+  "kind": "news",
+  "source": "手机新浪网",
+  "title": "MG 07 EV610最新评测：12万级配激光雷达+续航103%达成率，这车值得买吗？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03a3RWR25pNWRwbkdnX2ZaMm5WUEpIZ0VCWXhpMzhQaC0wZXhlVkx2SHpPTlR6c2JSak9WbjR5QlpOSEh4emVLbHdtUGFGX1lFU2dtbVBaZlhkSGkxS2o0?oc=5"
+ },
  "12c3dcb29be3": {
   "company": "Waymo",
   "date": "2026-10-16",
@@ -9403,6 +9538,15 @@
   "source": "汽车之家",
   "title": "【视频】不到14万即可拿下？华为乾崑ADS+卫士前脸",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42WUEzOG9GZl9USFpOZFI0ajdsbGRwdHltUWFLcTdVRFJ1Sng1RWE1SlNLejhNcHdYb3JDbUw2b3JReDZkTDhRekpRR2NaWllaU29KaG1ybVJIR3M?oc=5"
+ },
+ "1374369ea08d": {
+  "company": "Wayve",
+  "date": "2026-12-07",
+  "id": "1374369ea08d",
+  "kind": "news",
+  "source": "Wisevoter",
+  "title": "UK, UAE, Germany and Japan Fast-Track Autonomous Vehicle Testing",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMG5IMEZqY2NWMW5EUGgtT0VlZ0REajhJYU1kQ25ocEU0aXhpMFlFdHNmX0htbDA0YktPMEIzTWxOSkVaVkMxd2JRMlp2RHZEc1Z1ZkpGZzI1dFkwNUI4dERhYXBmZ3BMcEt0M0NSZXF3ME93S2dJcEs4V3V4bGVubTlfZFRQNjkwc2JNNlZZMnNwa2x5WFExMm1pZUx6QQ?oc=5"
  },
  "138967151219": {
   "company": "Tesla",
@@ -10052,6 +10196,15 @@
   "title": "Tesla lists Jacksonville robotaxi service as ‘coming soon’; no launch date announced",
   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPenJSYTZ5aV9GVmhKT2k4el8zdWdsMnJvYklINGVZMmRNMk92UXNNTGVkWi1BMEpPRldMaWJhc01sWGFTdlBuaERoS2NxdEFKTHBacXJ1YXF3VlgzV3duN0Y4elRLS3RZc1h5eEUzVXh5bFJuNTN0MDE2QW8wYU1kMFd2RFE5UUZ3eE9TUlgtdG9wUDJTQ3NNXy1rSkNIZFk1b0pEZmZPMDVucVhXeTRja0FGVkJnUE1CMmw0MU9hekpRSVkwVnk5d0VMZmMxal9LOGthb3p2dWZwdmxxNzlJVFUxSS0tWmk1TGY0alVB?oc=5"
  },
+ "150b8f4be974": {
+  "company": "WeRide",
+  "date": "2026-12-06",
+  "id": "150b8f4be974",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "aion i60纯电版值得买吗？700km续航+激光雷达下放，3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TelNHdkxwR1RRUTlvRlYwb1h0WldQVURHeU0yb2IwMEVuTm9NR0RpRDBVUmE0Y3M5WERNRVVxM0xEUkpCR01yVmlqeUFGVUFWeUhUbFQ4Wk4wa3M0LUJrcEhiQmFoZFF0cFp3ZHdrdm4xQQ?oc=5"
+ },
  "15143a8d6c2a": {
   "company": "Pony.ai",
   "date": "2026-11-23",
@@ -10304,6 +10457,15 @@
   "title": "Waymo to pause service ahead of severe storm coming to San Francisco",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR29ZMEV2cW5xYzh5TkZKVkFKdGNBVElubExIWHNnVUxaa3lOSzBRbEtGMG5JaUF6X0lFWk1uR0RJMFVrYTcxWUZDclROZ1JSSjhFTF9DeFBESkFfbXU1ZlpueGxYS2NRTEI5X0JqUXhGQXp4Zkl3RjR5WkhfclpiUmRmbS1GRUZTYVVySWQydm1jby1pNENRcGxlbGVxQzZRSXRkcXlzWUXSAa4BQVVfeXFMUF9TMkZvdkNURXd5cEU0Y3NsSVFjaWdTZy05WXV2RUt3VjA1SGx0SFZuRzNpQmo4bzNmeVRJUUZ6YTJnMDFPcmRXN3h2cE04ekpTTmYxVmZDQUFhR1IxNTk0bUVOWlBBYUlGOVRkc0g4MnM2MXVydWR6WHRIWHkwMlpsb3JzQ1EwWVZvR05ERlFfZkhCNGFhcEQ2dEJpYmItRUZ5V1hEbnRzYWhRdmNB?oc=5"
  },
+ "15c241ccb3b6": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "15c241ccb3b6",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "全家出行谁更“装”？15万级大五座新能源SUV三车横评：小鹏MONA L05、零跑C11、海狮06+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EMXBKQVpENE55aGZBZmh0UGRUMmNmRHR0UFFNN05zc3NjTTVrcHkwRFVHanJrRmIteEhDT1VVblFaZTB4R3ZRS3lKSFUtQ2NvelFEZmVjQ0o3NGdMckZr?oc=5"
+ },
  "15c75c024ef0": {
   "company": "Huawei",
   "date": "2026-11-20",
@@ -10393,6 +10555,15 @@
   "source": "至顶网",
   "title": "特斯拉将终止Cybertruck生产，销量仅达计划的一成-AI应用",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGT3JObFNwOVdIRkxKZ1h0SnpTZEFMTHM0MVJ6Z0ttZ0JnQ2E4UUZmdkpOaENTamFPU1dwLUxqeG9kbEUybV96RjF6Ymd5WU1HWG5UeTlJQkpuWGtNeXRBTWd2RG0teUI5WHpEdERKSQ?oc=5"
+ },
+ "15f8657bede9": {
+  "company": "Momenta",
+  "date": "2026-12-06",
+  "id": "15f8657bede9",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】15万以内买SUV，这6台基本绕不开",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xWUluUHVKTldRU3JlR041V0ItVVRpS0ZYejRCYWZoajlON2FINU91T1VMRGdGc1ZOVUVNRW9uZDBRV2g3YUIyNXdGZ3FkUFJPNlQxaThJZjZ3ZHM?oc=5"
  },
  "15f9d696d20b": {
   "company": "Li Auto",
@@ -11249,6 +11420,15 @@
   "title": "Here's How Zoox's Robotaxi Safety Testing Will Work",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0OXRqRHVQaDRiQ1FGU3NrUE5UVmRIQXFrSDV2X05KTEowTlZGQnl3QmptaThGQkg1NmdhUFZjUndSbmxRQThCQzRTLUtCWjlSRW15WmM2YzRYZTZxWTd5OFpxNWZ4dVJTajVrX1QwSk02ZU1NU2tXQzJhZV8?oc=5"
  },
+ "180a1c08c606": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "180a1c08c606",
+  "kind": "news",
+  "source": "Gasgoo",
+  "title": "Tesla FSD Enters China: What Does It Take to Globalize Intelligent Driving?",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZTZqRFJOOFBBY2pfTm9Ea2dlU0F4X0ZDNTI0bXlDcWZ2VzZISzNQdjAxV3llLWdVVjgyWTFqTjIwTGVuN1E3UElDLVMzVnpCZEpWSkdnX1lGUnpYUW5iUFp2OW5YZ1JFOFkxLWFBQU14dmFHekNLUGFNWmF4X096UXlzYS1nam1xMWRVeHdVeC1Zc2RTVEs1NVNnODVuU1pDdnR4ZG9VcWZvWng2Rlp6VFhHYmk4aER2OUtLMTNvZ2JJd3dUQWc3dkwxV2plcWM?oc=5"
+ },
  "180f4f7ba57c": {
   "company": "Momenta",
   "date": "2026-10-16",
@@ -11410,6 +11590,15 @@
   "source": "Gizmochina",
   "title": "HUAWEI Watch GT 7 Pro Review: Built for the Wild, Ready for the Slopes",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTUNBV0tzSGJpN01IOHlvai00RXpFZ2lZTXg5NnItZ0p2Mnc5SE1wMVlndldkRVBfU3o2YlVKQW0xNWtlcU0tQmJ2aEpTRjV6NFNzUjRLR1pXUEpIei1PUFVkMkxENzdKb0dPUHlUd1pnSXBEQWdFU056Y1BtcHZxakpTZkZia3dwUTZhT1diZGtiaXJRS05MN3hSTmZ2eEpiR3EtWGdsNXhVMTQ?oc=5"
+ },
+ "187f2f575623": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "187f2f575623",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "3款纯电大五座横评：13.98万级的小鹏MONA L05，如何装下前备厢与5人9箱？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yZTI4c2VZMG9oeTVMc0FnVWNGXzVhMzFjUGZaLWkwUFFSRTl4N1JoRjdJX0gzUkJRdC1PQUZOYmdGWC1vV1EwRjYwaWxFN2dDcnBMaTYxb0dBVFZKOU1r?oc=5"
  },
  "188a1be31229": {
   "company": "Tesla",
@@ -11924,6 +12113,15 @@
   "title": "汽车行业周报：特斯拉FSD V15在美首批推送，智驾迭代加速_行业研究_研报",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nOFJNU1lMbmNLYjJvaHpRR3A0cnlkc3o4Mzl1MTNQemZMTnMtSnZPbDRUMU1yOVdGSEdRakdrMmtUSzIyMjdYLS1FSlI2ejJBR2hWODNpdzF2ZkRabWR0ZENn?oc=5"
  },
+ "19aebf76b2b2": {
+  "company": "Li Auto",
+  "date": "2026-12-07",
+  "id": "19aebf76b2b2",
+  "kind": "news",
+  "source": "Zawya",
+  "title": "Mohamed Yousuf Naghi Motors appointed authorized distributor of Li Auto in the Kingdom of Saudi Arabia",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVUJNckZuSDlOdkpkZTlmVWUtNnVSMFUtdXo3Rlh1NmxVLVAtSkxxTV96cmVYOWFoQVl6eV8tR3pxT0dOYlViRTlhMHNWS1NaQmpERWUwYXVEN2UtSUJVOWxaMnpQRjFleGVUWUJrU0RaeFBndlVWQUIzMUpKMnBST0V5b3p4TzMtVzZxLUJYb0NGc21HRmhuZGo5NFF3d3VGRXBEZTZaZ1lPVU9NcUhZTzFoRkIwcWhRazVZZ0tPOGFkTzRNSFhvQmFFWE5WNFZreFM0SDVqcGlPeFpfekMxUnNDYkhnVmRpelJPQXoxOTBiMFhibWdV?oc=5"
+ },
  "19c6a435770e": {
   "company": "XPeng",
   "date": "2026-11-16",
@@ -12329,6 +12527,15 @@
   "title": "特斯拉FSD买断要花多少钱？6.4万值不值得掏？3个维度说清+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aSFRMSVlTVVpDeVFIeHFKN181TUNkM0YxWkMtVzA1UWNvVUt3anVDRmVtOFZCc0Ewa2tFNVVHTzM0STdsRU9pWDZiM1pGVFItTEZlcm5pcm1WQ1B5LTNzLW5RN2YyZkV3UHFEeFo4V0s1Zw?oc=5"
  },
+ "1aa5eba53522": {
+  "company": "Huawei",
+  "date": "2026-12-06",
+  "id": "1aa5eba53522",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "4款方盒子智驾横评：12.59万起的捷途旅行者7，猎鹰500对上华为乾崑ADS 5够用吗？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45N0hENlBoSGNINlpfZ3BFVFJwRzRFQUpjTFgteW1xSkZ0d3kzam8zYk1Ga1ZOZEphczBmdDJuUjBjbXRGVV9Oc0lPRE94bWpsOGdfZkJIQVRUV1p3cFBJ?oc=5"
+ },
  "1aa766f5c80e": {
   "company": "WeRide",
   "date": "2026-10-29",
@@ -12454,6 +12661,15 @@
   "source": "eu.36kr.com",
   "title": "Siege of NVIDIA: Industry Impact, Market Dynamics & Competitive Showdown",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6VmxsUHc3QkNoVW1PcWxhVVd2aHFod1phM0poUHhvVmR0UDYwUVoxSWQ0aTl0dUgyNWQ0WWZXMk9meWJsNVgyY3JBNU1OMjc4QlNz?oc=5"
+ },
+ "1ae76e8b243c": {
+  "company": "WeRide",
+  "date": "2026-12-07",
+  "id": "1ae76e8b243c",
+  "kind": "news",
+  "source": "Wisevoter",
+  "title": "UK, UAE, Germany and Japan Fast-Track Autonomous Vehicle Testing",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMG5IMEZqY2NWMW5EUGgtT0VlZ0REajhJYU1kQ25ocEU0aXhpMFlFdHNmX0htbDA0YktPMEIzTWxOSkVaVkMxd2JRMlp2RHZEc1Z1ZkpGZzI1dFkwNUI4dERhYXBmZ3BMcEt0M0NSZXF3ME93S2dJcEs4V3V4bGVubTlfZFRQNjkwc2JNNlZZMnNwa2x5WFExMm1pZUx6QQ?oc=5"
  },
  "1aea761e3b01": {
   "company": "Momenta",
@@ -12967,6 +13183,15 @@
   "source": "Vocal",
   "title": "The Badge Changes at the Border: Why Zunjie Stays Home and Maserati Goes Overseas",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWhGWEUyVUozVUVESWZyck4zX0h2UWpKOXYwa3pYM09BbTR5MWZ2dEp6d1JQNzVPbFVrQjlnQnpyS2dIbFRqdFBHT0RhaThSWUNEWE1jN3pWYUZUNjN1S3pkSVJpaTczNndtVlBYVmtoMU5tN2NWdC1uSUw1aE1lR3UyclRWZEdtMDQ4bUVrZnJOY1RUUEhMLUg4MFRUZGtJSEhkTWJaZHJpQQ?oc=5"
+ },
+ "1bef4e3dabcd": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "1bef4e3dabcd",
+  "kind": "news",
+  "source": "Yahoo Autos",
+  "title": "Tesla Charges $99 a Month for FSD. Ford's $28K Fathom EV Is Getting Its Own Hands-Free Rival",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOHlNR2Y5YjBwVlY1dW5nQkFnQWFIaDZRNVFuUEFPR2p4ZVJlOHdjRG9yVlhOWmFxdnEzaWpMWVRrYjYtblRXMWo2c2NEOXcxdmVjZnVfdFFDcEF2YTFFSUdPd0tsekVoRHhHWkJESVZQdHFWWS1XbFl6QnFXZnNUWGJVT3E0ZzRQRlBDaENmdHlqdHRiOU1JMw?oc=5"
  },
  "1bf4013daacd": {
   "company": "Motional",
@@ -13507,6 +13732,15 @@
   "source": "汽车之家",
   "title": "东风风神L8+不到13万算力智驾双升",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZ25pWlBhZjUyOFNvaFNPTUY0MzcwdGlaVkU5MG9oQkF2VFFDeW9YeGhLRUdqcG1tVEo4YWktN2R2ZmJ2RmdDMTJpamFkc05UMWdrakQ1TDF4R1k?oc=5"
+ },
+ "1d5bed636ecf": {
+  "company": "Momenta",
+  "date": "2026-12-05",
+  "id": "1d5bed636ecf",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】320kW+660km续航，实拍NX7",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rTUJvWWlteXNLcl81WU9OS3RKM1ItNDRTVzc3aUhFVnRXRnR6TURuTDFydllESUUtMTg2cWYyV1diZHBCX2ZvZUNOb3Q5S0xZZVNmejFPeWZGaUE?oc=5"
  },
  "1d5f6414a5b8": {
   "company": "NIO",
@@ -14453,6 +14687,15 @@
   "title": "2026巴黎车展：纯电动小钢炮标致E-208 GTi实车亮相！_新车上市",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnY01wd0t3ck1yQ2xZZjVwLUVWQ2Q1X1QxOXowQzZmUGdGYWNva3pObnpoVXJyOGNWWjl5TU5BWlVZSnhlRzlvQ1JqVXFLQlJRZXVhajE2TDNUbGEwOFBXN1Q5a2N1bXQzRXpUZQ?oc=5"
  },
+ "1fb41e5183c2": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "1fb41e5183c2",
+  "kind": "news",
+  "source": "凤凰网汽车",
+  "title": "【网通社快报】特斯拉Model Y夜间开启FSD遇鹿 车速由116km/h降至42km/h未发生碰撞",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HWnFLSlh6aFJ3X0pBQ0RBSjdyVXN2WjdnTERtMUhyZjd1LVMyT1Y3dVVyZ0dzNTNjZHZFS1V1QWFNcWl5SjJuZDFrNzE?oc=5"
+ },
  "1fba5ffa734e": {
   "company": "Huawei",
   "date": "2026-11-20",
@@ -15298,6 +15541,15 @@
   "source": "NextBigFuture.com",
   "title": "SpaceX AI Gameover for Rivals -Money Wise Minihard Crushes Even Money From Millions of Robotaxi",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGlZN0V6VVpBMlp2WlY2YV9OSXJ2bXpLS2ItcGplYUR2cUpJTFAyMGJ0dy1Cc0plaUVlUUt2QlR2SlBTdzV4Wm5xRVlJdkJYUWlZVlQ4dEdXaEFhZ2JKYUlxaXN3cnZvMklEOEtSem1RZzFSMmxiUXc0b2tEaWEwUFpwUV9SZEFRM3FKQVFvRk01c2s4UEIzd0lfRVNmN2pPcDh5RzQ3eE80ZEQ0dzNBM19FcjdUbzFycFJ6bHRoWUt1UW1CNjg4bmZZM2dNYWxXekE0?oc=5"
+ },
+ "219afe75d94d": {
+  "company": "Huawei",
+  "date": "2026-12-06",
+  "id": "219afe75d94d",
+  "kind": "news",
+  "source": "BigGo Finance",
+  "title": "Tesla launches 64,000-yuan L2 system in China as Huawei's Xingchi pushes advanced driver assistance below 200,000 yuan",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NZUtpZnFULXM2a1RNM0VTeGF4Slc5TEd0RHp5UEFOSl9YSDJGdXJsbFhaZUtIb1dvOHJEaGVJMEpLZnUwTDVXN1NJQ3VVenhyN1l4YkZVLTZ4UElHLTdYQUQ2ZURPYkpwdnluTXF0Q2phUTZOYUE?oc=5"
  },
  "219d963aa3ac": {
   "company": "Wayve",
@@ -17045,6 +17297,15 @@
   "title": "Nvidia's neocloud commitments total $32B through 2032",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGZqbkx5OWFuUFcyaGN3X2tYX3hSRDVkcHhWYVdJZVdsZWgzaE01dFRobFo4cHZyMnJxaV9adFRPUTFYZ0pzUDBMSDRNN2FYNjQ1OWMxbjVGZGQ0M2VmR0RzZlk1dFlmUFcwdkJSd25pS0lPM1dzSlFBS0lrWEgweGsxcVZ1dmlIbU50aHo1Q0JicnN5M3psakF2NTRKckplNFdGUldMVmRZS2k4b3RzT0dEbThQUQ?oc=5"
  },
+ "2516194c72c5": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "2516194c72c5",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "Tesla's Giga Shanghai rolls off 5 millionth vehicle, adding 1 million units in a year",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTRIYUc1bTZfNy1TTHdHcllucl9ZeXRsN3htSjlRUFBIQ1hGZmRrMTZxb0Zta2RlV2p3cERFZEttekxmdW4yXzBzc0JLN2JKTEgyV3J6Q1RBeHI0UHZvdGJJX3hoOGtNMzlkQkdaRjJYY3dHN2NQWmJFY0pNemRLOE1UTmZZLVp4SUE?oc=5"
+ },
  "252dc26b71e4": {
   "company": "NIO",
   "date": "2026-09-25",
@@ -17089,6 +17350,15 @@
   "source": "Automotive World",
   "title": "Bolt and Pony.ai plan driverless rides in Málaga for 2027",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaF93R3AxLW1SVVpDdFZLYVdEWHdFdG1TOWJ6OXdSX0pyRHhMb25QbnR5WGtmbDdMTXdaXzRQWnlLT3RuMmFxS19LWE9RSnNpbUlreFc4UkhEeDI0WnFkNUVxVTVVX0lzM0Z4am43aFpBMWt6SkFuaXA2YjJNSFVLdTFnc1JaVHNmUWlLR1Aybkc3dTJkWUY5T1loaw?oc=5"
+ },
+ "253964bfd56e": {
+  "company": "NVIDIA",
+  "date": "2026-12-07",
+  "id": "253964bfd56e",
+  "kind": "news",
+  "source": "Tbreak UAE",
+  "title": "Nvidia GPU driver project for Windows is in early planning",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SSnVCZ3d3V2NQVXJ2bVhtUmlCNDZEamNKX000d1pkMmZPWmhZOFhtSFB4eVpOMXd1VTBTSDNUWFhjdWZCck5LTUU5ZkNwb3RvUUhsalBxRFJHZzNraGJFenBQTlF4YXdJ?oc=5"
  },
  "253c98c19f5c": {
   "company": "Huawei",
@@ -18062,6 +18332,15 @@
   "title": "小鹏科技日定档11月25日，物理AI有看点",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sQWMtWlQ1QkswcFBJMVEzbVBWM2hWZF9Vanp0VnpWMllkbWxfUWNmUV9hc011Y3hvUkVvdm51ZlN0RUZOclhENVBRN1A4dkNUUWFDR2g5YXd5ZzRBem9kSTM0WW5hYWRvTkdn?oc=5"
  },
+ "2765df8df750": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "2765df8df750",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】23年理想L8Air版，实表3.3万公里，黑橙配色好看大气",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ySnhHRVByR203N2R2QVN0cmxLZVc3SGVFSEw1djVWdUtNaVBsemJINFY0SENpMXpYaHZfaTR5WEZCLUM3ZllFckFtRjl1RTJ2NGZ0Ykp3Z1Z5UXM?oc=5"
+ },
  "27674889e0f0": {
   "company": "Horizon Robotics",
   "date": "2026-11-27",
@@ -18088,6 +18367,15 @@
   "source": "Electric Vehicles",
   "title": "Waymo Asks Riders to Lobby Los Angeles Officials for LAX Access",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1o3MFcySWxsX0dsY05ld3hueW01X29oNnlxQ0xQLV9zRHFuLU81RDJJUXhWcUJBNTlOQmZQR1JDbXF3Q3NIWm9tZnE0MlRhSnFPdnBrdzJiV25wdmhzUzZ0WWtIQTYzR3hxZHZzT3lkZDZFZFRrdUxpZ1dNQl9vUF85bGxjVnYwUnh3U0o5Q2tZVzY1NHgwNVY4bGFYYTB3?oc=5"
+ },
+ "276c593f2a04": {
+  "company": "NIO",
+  "date": "2026-12-06",
+  "id": "276c593f2a04",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】蔚来ET5T换代要掀桌？月销1.5万不是梦",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTbFItNk42LThkSTR4U1RSRjZwdEItR092aDlIX3V6OWNnUjgxMjRDUkFBOXFHako4dkVsX2c1TFM4SFN2b0JfMG01TnFCVy1mc1lxMHVwY1dmcTQzcXpwYlBEdzRELUlsel93?oc=5"
  },
  "277075b2a10e": {
   "company": "Momenta",
@@ -18170,6 +18458,15 @@
   "title": "特斯拉：FSD在斯洛伐克获批 - X帖子",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVFJtTlpYMmNFclUyaWZScUw1QUVybGFmeFZ0b0FibWU5WlE1SEpTa3YxelZyUjUyRmZkYVNjazFPSkMxQlR0Wm5VdW9VaDFfMGpaNTZpQ1poZE9QWldVZVdOclRrQ1h0QktWZ1JDS3cwYlBKaHQ0T040TXB3RzlRbi1SQUg?oc=5"
  },
+ "2789a9893ecd": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "2789a9893ecd",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "前备厢、续航、智驾怎么选？小鹏MONA L05领衔3款大五座纯电SUV横评+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPY3JlVVVHSXRxNnZkR24tOFAzR01yYkJ2NjRCMzl4R1dUdnJYRVNydk9LdGJudkdrQndBUTBVdGZKcFNfSE9Sa1M4YlMwZW41NEdibWU1RURYMHlHSlNv?oc=5"
+ },
  "278cc016b4a8": {
   "company": "Tesla",
   "date": "2026-11-10",
@@ -18196,6 +18493,15 @@
   "source": "汽车之家",
   "title": "13万配激光雷达，ID. ERA 5X大砍智驾门槛",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ibGswUDI2YnljT1hvVzJMRVpyTE9nd0t2Yk40NWtPc2M4UlAyU0lVOU1vVkJSYll1YVd5SDFIeXhJSTJyZ2trX2FvRWhjYVlnemF4VlhsUjRRUlk?oc=5"
+ },
+ "279e24b5f7e2": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "279e24b5f7e2",
+  "kind": "news",
+  "source": "ArenaEV",
+  "title": "There’s a bigger problem with Tesla’s HW3 nobody knew about - ArenaEV",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblpaUEdhMEJfVXpSYmJsRHl3UUt1U041RlZDblNFbjlZcThrb3VsY1hCTkltZUVOd0g4Vk5SUFZjb2VLUnBReVdFWHZ5X294NDlXV1JIeU1uZ2NISHBzRDJSTGwzSVVua05YRXZRSVkxc2wwSDhjQjJMNVYxVVFCbDM4dVh1UVdjOVVVY0kzSXJPWTN3SGVWeTVESdIBlwFBVV95cUxQaW14NUp6dzRkWnh1WDFtOF9WZkpTV1lGb3lpOWJ5U2h4OFRweVY4UjE4Q2VwRzhFaE4zc3VjaURGYUFQM1JTV0JKSmx0dmhoWlUwUWNuQk8wTU10UHhtMDd5YVVJN3dERDNPMTJreG15LVhuYWhyb3M5WmtXanlObnNjQUFPT2dvZUt6U18yRzVFbUhkWU5N?oc=5"
  },
  "279e6cc4c6dd": {
   "company": "Tesla",
@@ -19313,6 +19619,15 @@
   "title": "Tesla launches driverless Robotaxi service in San Antonio, challenging Waymo",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHZPaVlmYVotcEtTRWZIOEZabEpUYmRYLTJySkVFSU1leWN3VmNYbV9GVXVaM2pfZWh6b1JQTDBjN2pzaG5aR2tlX29ET2d1YVNiZWdQY18yaGxwdGhLUFlkTXBYMmNRV3BUVkxYVm85c25QdEloc1hGcGRieG1sMHpDZ1B2dDY0NkF4NGU4R0hRdVg3T0EtVDkwMmJ0Zw?oc=5"
  },
+ "2a33ab468821": {
+  "company": "Huawei",
+  "date": "2026-12-06",
+  "id": "2a33ab468821",
+  "kind": "news",
+  "source": "Sohu",
+  "title": "2027款岚图泰山12月8日上市：华为乾崑智驾+鸿蒙座舱，预售43.99万元",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMMTlJWG5nSjhQWGNpdEZoUnR5YlZhamMwNHZKSkFkR1kxTDk4aDdHd2ppWEsxakFVcGxmN3A5SU8zWmlLRkVGVXVKNV90WkdoMmc?oc=5"
+ },
  "2a40cba9d2b7": {
   "company": "Li Auto",
   "date": "2026-11-03",
@@ -19348,6 +19663,15 @@
   "source": "shattered.io",
   "title": "Update GPU Drivers Safely: 10 Steps, 20 Min [2026]",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtYmZGemFQYzVIaFdUTzVCYTRuSUxuTG9UTURCTElWeEd2aUNIUUdrejlFOHBfaEJGdHUwOFdaX2l1Q2c2M0Jma0lwUWRSTm5JQUd3YURwMllJdHlEOHdVT0Z3?oc=5"
+ },
+ "2a4cda4e37a0": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "2a4cda4e37a0",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "Tesla FSD HW3 Refund Push as Robotaxi Tops 10M Miles",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZnJ1Z1J5Z3dhSmgyZE1xa3p0ZFRKcWZ6SUR5RkdZa3BSeWE3S1FlbG1iYk9KWDVPV1I4bTM1dXl0a3FJbXhidkZnOHo1MUtqQjc0bUk5S2dCaU02WUdrUXE5SEloN3pueC1WOHFET1hNcnhHc0FHeHIzMnoyQWZYOU9vX1JGNW9Ob2hqM1ZIaXdTczMzMzRhdmwtOU5Pb1BsZUh5U3dtUQ?oc=5"
  },
  "2a558aa9371e": {
   "company": "Huawei",
@@ -19637,6 +19961,15 @@
   "title": "通勤加露营，小鹏MONA L03、零跑C10、铂智3X谁更值",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VODVlVDM4eDctb0wtN05TOXFXWTBFRmVjcDh6bzlRemIzZG9uZnV3djNhNHdxYUhLc1VSMXZPNDNJemNPQWFGVHhiakFFNGRUSUVYaFlKQ1Z4T0E?oc=5"
  },
+ "2b04047b26dc": {
+  "company": "Li Auto",
+  "date": "2026-12-07",
+  "id": "2b04047b26dc",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "二手报价16.28万，理想L7，行驶7.8万公里，1次过户",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2ejI1LXdZX3piSzgyWDE4cEVTYVNXemU5ZnJ6RW1TLVJLdDNkSmxDdnVsR0p2ZHZnVnNxX2FyTWtSS0tHUzJ1N2tPUHhUZGRFUmhMc1FjSEdOVU1LLS1TdlFHekwyOTZOQlQ0?oc=5"
+ },
  "2b04d5fa4c1c": {
   "company": "Momenta",
   "date": "2026-11-06",
@@ -19708,6 +20041,15 @@
   "source": "Automotive World",
   "title": "Einride to trial Nvidia Alpamayo in autonomous trucks",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQjJyeHBLMXA3dVBFTTN3WHlRMVg3NVJkX1RNaDhBcFdOcHpZYk8zemlJV0hiQzlza2hKenNzaDIyckx5VjZ6VGk1OGtzUmJjY2NqNUtkNHBtaFhFRlg3cGE2aHowSVdnY3JlM1g1WlhpRnRiSlBzSEdTU0xzY3FUcjBkRVpGMnZjMU5rNHN0Rmh0Q0g1TUE?oc=5"
+ },
+ "2b0dd5c96860": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-05",
+  "id": "2b0dd5c96860",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "4款方正SUV智驾横评：旅行者7、猛龙、V23、豹5谁更懂NOA",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PQkZZVGE3dy14U0toR3NGWjhTaWZOUHcxRnJNMmNfRWVhaEFKaG5hWk1DSTdIVnJIcWlIWHI3a21QbFlBdUE0XzBRQ3hEQl9nVmJ3bEtvOW80azBJM2tr?oc=5"
  },
  "2b142375f773": {
   "company": "Tesla",
@@ -21518,6 +21860,15 @@
   "title": "前排能放平的大五座SUV怎么挑？3款对比：小鹏MONA L05、理想i6、零跑C10，露营躺平谁更合适+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53THo4eTVtU1dVMkl6Sk9wYmsxTEh6Tkl5cDktczJOYVJEdDJoaEFLeGpMb0dxUEoxQjVzM25aMG5KM2F2UHprUkNHZWp0TlItcEN3MnVfY2FYZ3UwZXRN?oc=5"
  },
+ "2ee6ef3c201e": {
+  "company": "WeRide",
+  "date": "2026-12-06",
+  "id": "2ee6ef3c201e",
+  "kind": "news",
+  "source": "China Daily",
+  "title": "Chinese regions step up push for autonomous driving",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLNmJ6Z0loZE1uUkxsRGRRODBHS3hoekN3VXVsN05NU0l1c2xMY1NOUkJDU1ZCRUU4ZC13YUlCTEtkQmVfVER1LXZSTnFBRzRWdHE1VGF6REtRNlNBeUM3QzdXVnV6UjlNZVRFTHJFSER0dDM2TnEtNmVwNTFIUQ?oc=5"
+ },
  "2eee3958fa00": {
   "company": "NIO",
   "date": "2026-11-16",
@@ -22355,6 +22706,15 @@
   "title": "地平线机器人-W(09660)_地平线机器人-W怎么样 - 热门讨论",
   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE13MDJXNnZSdGdYUTNMSzNHejhLZzBVOVByVkRKTkxucjBSS25sbGNFX3lNR2dmMndETVprWW9wRm9fVzJaYmc?oc=5"
  },
+ "30bdd1be45b1": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "30bdd1be45b1",
+  "kind": "news",
+  "source": "Demokratis.co.id",
+  "title": "California Restricts Waymo Robotaxis From Freeways",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Md2lFNHdhNlI0SGhCczVoQ1hIVFlFcXdFQldjcW9PeU5DeHlRcTNidllDdEZJLTltcmdyN2pkUjVQNElkUTNtMmp5aW53R2hfOXVkSW5HSXdZV1FxLVU2MnYwOXpiSmFSYXFQVVlablZoQQ?oc=5"
+ },
  "30c2efa70703": {
   "company": "Wayve",
   "date": "2026-10-23",
@@ -23183,6 +23543,15 @@
   "title": "Uber Technologies Targets 10,000 Driverless Vehicles by 2028 Amid $10 Billion AV Push",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYURnOE5NSVZZODU3WEpLb2xjT3poUzlXSURWc1hCcVFjbkp4Z3FaYnFMNW5oTjVweUdIZWZ2bGdWNkVsTlZlTVdlQUpoMjRzNTlDS3RsQm0ta0ZubDNLeFd2bGYzSVVlLVg4S014bi1RVDU2b2ljOUs0VV82TUFqMDJjTWtLZEs4d0E2TkFZYTlLd3BuR2NRSElLc0xfbVdHRm5ibTlDRkl1bTRpRWp1N1d4TXB1ZVhyOVBmM0ZqYjhnLVNsRjQxcWZDOUdwZko2QWFUUFZzRXMwOWpZTWc?oc=5"
  },
+ "32780c6075d2": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "32780c6075d2",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "3款方盒子SUV智驾横评：捷途旅行者7、方程豹钛7、传祺越7谁更懂日常+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrTWF5cmtvU19QVk9LTWhOUl9KelNjb1ZITzhZSnFuOFpwLU93a0gzSGNWM1NDcmxrQVUyZ3lYTnI0U2xSblRoUlBfVWNhQ0trMmxVOEFSdEdXaXpVYlhv?oc=5"
+ },
  "327d2ddf919c": {
   "company": "Tesla",
   "date": "2026-12-02",
@@ -23731,6 +24100,15 @@
   "source": "新华网",
   "title": "靳玉志：华为乾崑智驾研发预算从180亿上调到190多亿",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wYW56Qm1yYVBkU2wtR2pCVENaLWxScC16c3liWl9PM2JBa1puRHpXY0tIZGlSTFhSdmxVUkcycW5LYW9SR242ZmtuREo2X19WM242a2JyNW9RWUcwMTJzLTRCaXdVTzBIYTlTemUycWVfdFkzUS1wNS10NkQ?oc=5"
+ },
+ "339390db6c7f": {
+  "company": "Motional",
+  "date": "2026-12-07",
+  "id": "339390db6c7f",
+  "kind": "news",
+  "source": "Seoul Economic Daily",
+  "title": "Chung's Self-Driving Bet: Motional Hits the Gas on U.S. Robotaxi Rollout",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRW5CNUpFOV9zQ0lUdXVuUXNQMk92VDRvOTRjTG5xYTRDUWRWQl84VGVXQUMzdlBNUWZCMDJoY3lEUFVkLXhYWDRkSDhwZEk2b2o0XzZ0RGxjWW9ia01qM2Q1OWhEeDU4SDc2dGZVaXlKRUoxdmZjdHFCaTJYOTI3U0xPT2Z5ekxmSHoxTXhYcVhpMnZ0cWlvZ1pn?oc=5"
  },
  "3393c79ea01f": {
   "company": "Zoox",
@@ -24470,6 +24848,15 @@
   "title": "23.18万起的小鹏G9L、问界M6、理想L6：大五座智能SUV谁更懂中国家庭？+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rVFJoVDBiSXlhcHkzYXRsQmphMjJoR285dmRDLTkwNzA2UGpIc0ZQZnJvVUM5TmprQmlLTUU3TmlaRmo2ZExqMDVKSE45RDExdDZFOC1KeXdTeTNXWjFJcE9sVEo2bGMtTEg2My04WGxyZw?oc=5"
  },
+ "351218a5f4a7": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "351218a5f4a7",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "2026年轻家庭大五座SUV三车怎么挑？小鹏MONA L05、零跑C11、深蓝S07实测+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VM2F3Rm81b0pLNkc2UFp4NmdiVDZnR1VkY19ockYxMkpGcEc2Y1V6cElXSGdCaVQ1YTVlb1J1TFJvSWd6X1hrUWtnZmN5M2R5R0lKdlh1QVhaVVNBcVlZ?oc=5"
+ },
  "351227cae6f5": {
   "company": "NIO",
   "date": "2026-09-27",
@@ -24505,6 +24892,15 @@
   "source": "93.3 The Drive",
   "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXBEaExvYUVicnJHSkstZllZWGtGRWFNN2NBNWZ0ZWtlZDBKMC12ODdtVk90SF9lQVo5UDQ4emhxRlhIQVRrV09lcE5MRjdsN2N0WW5YTjBfSDdxd1BZdFBxNW40SlhLb3NmTGZSaDR3RUtHaUNabXRPZThneE5GdWl0TVVPR3A2OUNUZHNrWGFBaDZMaV8xOTBxbS0zWWt6VXFnd1JUbXlBWnZzeko1U2hwV0lVMWZOUHNSa0pHOXJJNWRH?oc=5"
+ },
+ "3529c2c67f99": {
+  "company": "NVIDIA",
+  "date": "2026-12-07",
+  "id": "3529c2c67f99",
+  "kind": "news",
+  "source": "Vietnam.vn",
+  "title": "Siemens and NVIDIA are applying AI and digital cloning to improve the quality of electronic circuit board manufacturing.",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORzBUcnhSeEQ2dE4tcWRpcm9Hd2NfRXZkY0w0WUNnWGk2cWFYUDRsUURzbFZMUVJUeXl4bnppYkV6cEEtZFZtODl2SzE1R29wa3dFNEdGbUtSRm5qWlZBMUFxRmthN01jSGtfM0FUSVVZbWE2Qy1JNGFyLV9RY0FFN19uNzlUd1dtZ1c3Y3BZZjEzZE5zU1NJel9pUlBESEEwZlFqZ3ptX1ZfMlZTdDA4cg?oc=5"
  },
  "352ebf7118e2": {
   "company": "Waymo",
@@ -25226,6 +25622,15 @@
   "title": "特斯拉无监督版FSD推迟到2027年Q2，仅限Robotaxi运营区域开放",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kUlFEMHN3aVNHbWZVak02SHBkZjNiWHZrUlJpZ1hJdmszakN4cHFORU1ITWNWbE4zWTRfMUgwdkFrR3gzcnhFS2dvWHFNek5mTGZVWnNCTzBLRlE?oc=5"
  },
+ "36bb3db05c77": {
+  "company": "Pony.ai",
+  "date": "2026-12-06",
+  "id": "36bb3db05c77",
+  "kind": "news",
+  "source": "Retail News Asia",
+  "title": "Pony AI Plans Malaga Robotaxi Launch With Bolt In Early 2027",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjlIRnJ5ZFRFRFJQU2RNaWF4VzBhRFFsSGw5ajNJT3BqTHNDM1gzeWZHVDJfbE1pOWxYYjluYlM2eFBLQ3FBR1NBVHFpSGV3V1MwMHRCVERTOWZFSE1jTkhqZlpvNVJ4UUdraUFiWXhYUHVpY3NFRWNtdWZrQXo0LXRVWTJ2RHZiOXNWWA?oc=5"
+ },
  "36ce6fbc5ccb": {
   "company": "Tesla",
   "date": "2026-10-03",
@@ -25702,6 +26107,15 @@
   "source": "CBS News",
   "title": "Video shows Tesla hit CHP car on I-80 in Fairfield; driver says he slept with Full Self-Driving on",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjRWcHlGMjhiVkZGc1lidFNEcFg2bkRrMXRjeDh1RnhDMDF0TFFJZkZiYms5eFJNWElsTzF0SUg5YUdHNnhjaWVvZjdRVGVoQUtQWDJHX0FwUVNhb3RXUGtIZF9va1o2WVpWYllkNDhsTW91aE5tRFpJZllkYmJLdUxBa0NlTExoYkFLUE0xM1BKa25wUFJBVVd3?oc=5"
+ },
+ "37b2c530491e": {
+  "company": "Huawei",
+  "date": "2026-12-06",
+  "id": "37b2c530491e",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "华为智驾SUV车型有哪些？15万到65万，这四款个个能打",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8temQxX2hiNmEyei11SUx6cTNIRUVCWko2RzhNQ1hrRnNOWkxENDZBVUZNbUZEQUg0RkF6dGJUb3JzTWMtSFpwZE51OFp0Q1IwUUhtTTl4bUxKUVRYOFE?oc=5"
  },
  "37b2efc17a46": {
   "company": "WeRide",
@@ -26387,6 +26801,15 @@
   "title": "世界在看深圳的时候，深圳的街头，已经是未来的样子#小马智行 #APEC #深圳 #无人驾驶 #自动驾驶",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVZjeGtCcHRHUHE3eVVfS1paSnpVZEt1NFZacHIyZnlETWNlMU9nbklrOTAxd0VCZ0Qxb3RvSGpBd0R5OGxGWUZ2RzNkdjJBb213VU42R2xUR1hoY19QQUlidF9XRGZIaDNGckgtR21qNndnYlFGdkFKVFdQUWpjaQ?oc=5"
  },
+ "3918b521cf15": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "3918b521cf15",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "三款方盒子智驾横评：旅行者7插混版配华为乾崑ADS 5，城区NCA进入硬派阵营",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6c0NYR1BETkg3WldibVpST3hrOGg4dXZRTm5fNGt1OUVrMTZsR1k4TFdaeHByZ1pFZWJSSXUzTGtpYkdhcGNxNzdGb041WDBNdkxneVJCVXBiRW5xVXpR?oc=5"
+ },
  "391cad63817d": {
   "company": "Huawei",
   "date": "2026-09-29",
@@ -26854,6 +27277,15 @@
   "source": "Carscoops",
   "title": "The City That Never Sleeps Now Has Taxi Drivers That Don’t Need To Sleep",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1ZsT3V4VE5jb2VhNUxidUJnd2duci1OWnY5YUsxc1BJeE5GZW5uS0lwOHNlc2JiOEtxd2RCSTd5V3MtSUxPcE9OOVlyT2pySUMxSTdvc09OTHpoXzVseWpVTlN6T2xfa1BhSTNUN2J1TUlWYnNNNjYxMTdHVGdIbGh5aEVnZGExX3JkS3RidVdnTFBWMzVfVUNLX3dNMl9VdjQ0YUxOc016dw?oc=5"
+ },
+ "3a24ce8e536d": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "3a24ce8e536d",
+  "kind": "news",
+  "source": "Moomoo",
+  "title": "CITIC Securities: Tesla begins domestic rollout of FSD, expected to trigger a 'catfish effect' in the industry",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFpMRXZqM2U0eGVtYjJOS1BoRnNVeWUzVndodjQ2Vkd0Y0tQeGVXTlVtTmtVcnRZYXdiR2k1SUhiUFpSWktoVWZnbjJObmNxcHdIbzZVRUFJck91dFVxeDhVd3h5Zm1TN0plVmQxQlhnN0JwVWU4R3Q1TDZZZ1BwZmpXa3dZdlNGNm9Cbm5qRW1vUjkwakxMRXdJbEREVEI0MlEzUmpVcDRsYWRyS3c?oc=5"
  },
  "3a37ec2c1be4": {
   "company": "Huawei",
@@ -27457,6 +27889,15 @@
   "source": "手机新浪网",
   "title": "道指、纳指深夜暴涨超千点，英伟达市值增超10000亿美元，闪迪、美光科技涨超20%，中国资产集体大涨",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmlDbjEtMWc0WHVTZV9uNDVDZkItMGozelpjNHNVSDhjZTBNUTdmNUR2V2R1anAyc3NXdHU0VUJvNVFLRnJzcUt2SWotcWNPLWViUjFIbVAwSkRxbkpIbTJ3Ti1IcVlPMFBsTHBZd2VmSGVmdml0XzNhZzVSeExfRk1HMA?oc=5"
+ },
+ "3b3bf9254903": {
+  "company": "Momenta",
+  "date": "2026-12-07",
+  "id": "3b3bf9254903",
+  "kind": "news",
+  "source": "WTVB",
+  "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVZZa1NwR3F5ckZNMm5fZGdWTngtMW11d3RqUDlBa2tZN1p3N3J4SkZIX29Dd0hqeW5tMGdhY2NKZ2pWVkJicVdPZW4wSVM0ekVqWU4yVGJheHBKaVJCOG43TTNETTVLd1JNbGx2M1JjNGlqcEUtQ0RncjRwUTMta2dxWEhTSXdoaDAyYmdOQ2RRRWpBUmxwa3hZalRhY1pyd2VlRFI2UUtQczVVQ3F0OXp6Slg2dnJHNGoxN2VERGRXUQ?oc=5"
  },
  "3b40a848671d": {
   "company": "Huawei",
@@ -30167,6 +30608,15 @@
   "title": "Tesla starts FSD v15 rollout to early testers and leaves HW3 cars out",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjJ6bEQ4RXZyUWl1ZVFuWXRPa0J6bFhHT0NFdDBURGhGUTRqeUExWEtYbjU2NFh0MVYxV2x0dXV6UVdLNk9RQ0JfeVhLY1hkVjAxaDR4VkEtaWhOcHFjVGNtUEN2RS1uZ3ZGTmpiR3lOTHhUSGVfNnBrbVEwYm5YTGU5Q1BCTHkwV1NRLXZzSE1VQ3E2bVcyeXhHLTlLUQ?oc=5"
  },
+ "40e959bbb60f": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "40e959bbb60f",
+  "kind": "news",
+  "source": "93.3 The Drive",
+  "title": "Blanche says US is investigating Nvidia ‘because of who they are’",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3ppZGdlcm9aZTJ4RmF6aDAwM0N3QVpuTFdnWUdsMGltblBaVjZVMW00OE5YelZMX0NaTjNfTF82SVZMaTZQcUEzaWM4U0NnRmxGd2pGZ3lKV3RKcExEVXhBNWpWQVBPU2k2ak01MllrU2FYa2Z3UmtQN2VYaHA5WjhrSUFQb2Y2OFZ5VmNLWWdxdF9kSllGV1FjVzJNRlQ1eU1LMlR3?oc=5"
+ },
  "40eb166c3ef8": {
   "company": "XPeng",
   "date": "2026-11-27",
@@ -30562,6 +31012,15 @@
   "source": "WOW-RAK",
   "title": "RAK Robobus: Free Driverless Bus Rides on Al Marjan Island Ahead of 2027 Launch",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tTGRDdllOcFBzdHo5RDdabURJSDVXcHhyNno2UFFFT0RpZkhXT3RjMXVQMkZzSWs0MWN4UEtIQkdVdmMyc3E5QTkxU0tVNDJ3eFJlV3VVeDhJZmx2MGEwT2VjOWZVSDRaMzNiYg?oc=5"
+ },
+ "419e420e7fbf": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "419e420e7fbf",
+  "kind": "news",
+  "source": "BigGo Finance",
+  "title": "Tesla Resubmits FSD Exemption Request to South Korea's Transport Ministry Two Weeks After Rejection — But NHTSA Defect Probe Data Is Missing Again",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ydFczanFENlVMTTAzeDhudkREaDBhcXUtMDV0UTJSZXVBNG82NmI5LUdlYmhIVFBadjJJT0Z2UWRIeXBEckpTbVUyNEhuZDNwcFpHWElFaGFUNHUzRkozUEFNYlJ2NGNGWHkzOTZvYi1YakhRVmc?oc=5"
  },
  "41ace3fe70b3": {
   "company": "Wayve",
@@ -31391,6 +31850,15 @@
   "title": "东风日产NX7搭载Momenta R7世界模型，直面复杂路况",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0cDJQQjFtaHQ0SnJJWkc4NGdYUmh6QVl1dHVWTHotYURfQ0VzRmw4Z0hUMFk3UGpnb0VpaFBxa0xURmNvT013em9PQS1USW41dEJIRDdsVlIxZkFJMTFkV2drbjJHcm9MYkliTHd4Um1kdw?oc=5"
  },
+ "437d9b4b2143": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "437d9b4b2143",
+  "kind": "news",
+  "source": "Peradaban.id",
+  "title": "Waymo Recalls 4488 Robotaxis Over Critical Safety Failures",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WMk9DeXU4X0dzcUUtSFRmZTlCdjFJTUwwZ25HNE1HdG5IZTItVjltWmZPazZWNkR4OHRZbDA0dnVWNXFEZ2RabDJMbXlPTTlLNGd4NEJoUEtVQXl0b2NDVngwdw?oc=5"
+ },
  "438457462c8d": {
   "company": "Baidu Apollo",
   "date": "2026-10-22",
@@ -32174,6 +32642,15 @@
   "title": "40万以上的智驾好的车有哪些？",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iM0FTSTNha1RNTDNxenBPZi1XRlJBY2Z4YzdkeWFsdXQ4UWdwRFZuVWItOXQ4Y09zSnBEWVVuclVPcUtZRnY5VFVDRlA1T0h0elVNTkxVeXEzcU1SdFVZV1U1UlZPTmhCYTBaNnJUal9nQQ?oc=5"
  },
+ "451e0765fb5a": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "451e0765fb5a",
+  "kind": "news",
+  "source": "Tesla Oracle",
+  "title": "Tesla expands the Austin, Texas, Robotaxi/Cybercab geofence by ~56%, highway operations coming soon, says Musk",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMDl6bm9hYjNmQ3dORE9Ma2lfX0lwUm45aWlaZGhuYThfTmdpTkRGY1V0TjlGU0NmWkYyNE5BN1ctUFZ1NHNicHJqSHhRZG01bEpKSnlDVlluYlFfc3FUZzFHMmh6XzBKdW9YaHZGdEhBUXlNTWp6RXJGVGpUMzN6MERrcHcwem1XbzIySXQ5WndtREZ1RWdqNkRmNVBLY3ZVVk1MVnFtdWlLb054Q0Z6dU1rNVNkb3J2aHZlYXQ0WjEweHpqbElWTWRhVDIwWmZ4MlQtT0QxWDZSWjJD?oc=5"
+ },
  "452e4b6aa4d7": {
   "company": "Wayve",
   "date": "2026-11-17",
@@ -32416,6 +32893,15 @@
   "source": "新浪网",
   "title": "小鹏MONA L05领衔4款五座SUV横评：时尚外观与大空间真能兼得？+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yckQ0MDU4eFdDdnJQenlXSW9rU3JxYjQzX2FqS1ZhMDBMX1ptUncwdC0wdnJjUjV0aE8zandIcVAwa1kwQ2JXQnFsUHpCaDlkcWwxUE1pNmxtV3JlY3ZB?oc=5"
+ },
+ "45a4485d4a81": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "45a4485d4a81",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "星海V6 2027款智驾下放10万级，六座纯电SUV该不该冲？3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zR2RlTnNhTV9yLTJXeGk4RHVtdmVtU3AyMjB6M2dOZHNpLUV2d3JtOWhGUGdSYmJjOEtFMVpKQzZRLWpPOXJ3dERYbzV2VFBjeW1UWldvcWJnNWJwdE1B?oc=5"
  },
  "45a5731f1162": {
   "company": "Waymo",
@@ -33847,6 +34333,15 @@
   "source": "96.3 KKLZ",
   "title": "Vegas Fashion Week Returns for Second Year With Runway Shows Across Las Vegas",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1J1SVdXTUtIMEp4MVdsZXd0ZE9mZU5ObnNKVFFJaVhrV3VvUVdNdW9PSVR1NUIyVlB2M29tUV9WcDNYNTk3VkpwZ0NCQnFGQkptWFkxbkVPeFkwR0hzNjgxZ3gzODlLQVVrQlNBaGpSeDh1UENZYVpQczhUSUZtdUp3TlFCblItLUYyVzVZbGR3YXVkeWVvWW5XMEhDY0thenNvZkI1WDJSVUk3NFE?oc=5"
+ },
+ "48ed583dcb5c": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "48ed583dcb5c",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】黄景瑜首试L3级自动驾驶！启境GT7，把概念开进现实道路",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85S2ZrM1pSb3BzdDF2ZDl6eHZpWlNYcVRDVEVwc3NieUxmZmY2aDZ6dVdXcmRvUnlTd1VmX1djZkZQXzFTYXdtWEpPcTZ0dTVrWlB6cFdkRVJFbXM?oc=5"
  },
  "48eeff413e46": {
   "company": "NIO",
@@ -35396,6 +35891,15 @@
   "title": "宝马新世代i3的智驾系统合作方是谁？",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GQWM5bjFyeHpMaEdFN0d1bmJ5N2E0akhvT1RTZFlnbFc4NnRfYmdYX1JSeXlyTnBVLWVWLUtSVzJMaGRPOEh4dHd4d09HeXhDQWtyTDU5TTRTQXlyVXJoSGZHT3hzbVoxY3ZoN2xKdFgwdw?oc=5"
  },
+ "4c1bce9b3abd": {
+  "company": "Huawei",
+  "date": "2026-12-05",
+  "id": "4c1bce9b3abd",
+  "kind": "news",
+  "source": "weekendargus.co.za",
+  "title": "GAC showcases future tech in Shanghai Auto Show 2025",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOTRzVGhlN0xuN19LTFFmUHRDTW16RTFkVTdqSXFMMG1xdC1tUDZfYk8ybW0yNW45di1rbnYzRjlFa3hTT19jbWhRaTdYalVwcWJEOUx5WHRpN094RFR6UDJzbHJ1S2dsai00eDJ6c0hzbV9Vd2h3X0FQMVhad3lzMkdCLXFmSWtEQjVaaA?oc=5"
+ },
  "4c24e4356372": {
   "company": "Huawei",
   "date": "2026-10-26",
@@ -35440,6 +35944,15 @@
   "source": "eletric-vehicles.com",
   "title": "Inside the Li Auto Lianshan Battery Production Line",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYWV4OXJndU94bkhTdXJoWUkyYTdiX210VWt4bnZWckFpUE4xWEI5OXZtaDNRZlQ5WXFZWGFyNUpiTXhmS19YM3FGWDZCOV90OUF3ZUlpTHRUdmh1SVdjWjk0R09QTGlfc0ZoVXNqMTFoVjNaS1F1bWRSS19YWmJxaEdnOW1zUnlCcm9oU3pfWC1iZFBYVXFBYV9SRFNyQnpodExCVG00bw?oc=5"
+ },
+ "4c3ac654eff3": {
+  "company": "Momenta",
+  "date": "2026-12-07",
+  "id": "4c3ac654eff3",
+  "kind": "news",
+  "source": "Wisevoter",
+  "title": "UK, UAE, Germany and Japan Fast-Track Autonomous Vehicle Testing",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMG5IMEZqY2NWMW5EUGgtT0VlZ0REajhJYU1kQ25ocEU0aXhpMFlFdHNmX0htbDA0YktPMEIzTWxOSkVaVkMxd2JRMlp2RHZEc1Z1ZkpGZzI1dFkwNUI4dERhYXBmZ3BMcEt0M0NSZXF3ME93S2dJcEs4V3V4bGVubTlfZFRQNjkwc2JNNlZZMnNwa2x5WFExMm1pZUx6QQ?oc=5"
  },
  "4c3c15745ed2": {
   "company": "WeRide",
@@ -35530,6 +36043,15 @@
   "source": "shattered.io",
   "title": "Robotaxi Airport Pickups: Waymo's 4 CPUC Airports",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNFBMNWNodHdMWDZvTmdFdDY0MFVJZzBRWGV4eHB3QXhFekJWS0MxV1VxLUc1aXF5VjZLMy1rU1ZsVlpiRlVvVGd2R1hMRV9EVFVmcG5CVUFsWDFxdkRtNEVacnFWdFM5OEpSd3ZrZXYycnRoUDc1TGV2OVVWYnByWU9BZ0VWdmxkRFpSZnRjWGg1dkJ2ZUU5NW53?oc=5"
+ },
+ "4c727571faac": {
+  "company": "comma.ai",
+  "date": "2026-12-05",
+  "id": "4c727571faac",
+  "kind": "news",
+  "source": "ShiftDelete.Net",
+  "title": "George Hotz Says AI Is Now Smarter Than Him",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIWDdodWhjT3RpejRkOGFEWHdEb1ZDa3JKSk1HLTN0WjNxOVJzeFhLRl9Wb0Y2Z09OU1lLZ0tJSEFuSF9tUXZWcEJhQ2hjbGtobjB5d2xuZnZyWlp0NUVnUGtBdkFFS3Vx?oc=5"
  },
  "4c7337492096": {
   "company": "NVIDIA",
@@ -36125,6 +36647,15 @@
   "title": "DeepSeek unveils Huawei AI chip tools that may replace Nvidia's",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUVB5MHJLaXJiYnZyOXRRbTNIMnV2WENQZ0RzZDZxMkpTNWFtUU9JRHI2emZxOEh2WVJoRkEyM1l3eHR5WTlmbmdaWnJuMjVJWmg5cmdVeEE0bnBrUlRBeG8zZmQ2UnJfcDhaLW1zWEpVVkFHVzZxNDhlYU1fM2NtTWpwZ1VLNWVNODcwV182M2dIQkZfNjFDdGlsYlMzemdDUW5GU01seXQ0NlFCalRZZTI4U1ltb2tBMEVsSmxaQzV3dVFMTUVLbzhxb3BBX0Z2SThnVGc0TzBTd9IB2gFBVV95cUxOUVB5MHJLaXJiYnZyOXRRbTNIMnV2WENQZ0RzZDZxMkpTNWFtUU9JRHI2emZxOEh2WVJoRkEyM1l3eHR5WTlmbmdaWnJuMjVJWmg5cmdVeEE0bnBrUlRBeG8zZmQ2UnJfcDhaLW1zWEpVVkFHVzZxNDhlYU1fM2NtTWpwZ1VLNWVNODcwV182M2dIQkZfNjFDdGlsYlMzemdDUW5GU01seXQ0NlFCalRZZTI4U1ltb2tBMEVsSmxaQzV3dVFMTUVLbzhxb3BBX0Z2SThnVGc0TzBTdw?oc=5"
  },
+ "4de38aeff791": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-06",
+  "id": "4de38aeff791",
+  "kind": "news",
+  "source": "驱动之家",
+  "title": "14.77万起！吉利星越L PLUS上市：激光雷达、后轮转向全安排上了",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KSlZZa1QybDNIckNEQ2NpdUdCcjdqdngyc3RTNS1UMXE4X3dfdTZQdnZQR1FkR012cFhGREFsYUhyX0lwMVdhRkFJZ1BwSzdaZVk2LTVUNHc?oc=5"
+ },
  "4de4c485db46": {
   "company": "Li Auto",
   "date": "2026-11-18",
@@ -36403,6 +36934,15 @@
   "source": "Teslarati",
   "title": "Tesla Model 3 Highland approved to receive adaptive headlights in Europe",
   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN0lILUJPbk5Sb21Hc3o3V2hpd1E0WnBlQmpDLTNldW4xLVF1bXRHRm01VUFSM2hJVExHZjZvb1FvLWcyakIxbjZQNGV2cTVLTk5fdFhZUDRSa1NLcXA1RzJOVUNIYVdyYnpFcnhyQk9kS0tWdXp2SmhrbXF4aElzcDBwaGNYVHB6ZnV5eEZuc2N4cVZYSEdqZXNITWtQci1GV2VpcnpaTFI1OGpBUF9ZanBDbHV3aU5YY01sUmtQWHlIYnVzMXkxTGdXUFlOWkt0S01XalJMZDcxTzRUZkU4NVB1bzBWaENQNUw3dFFlTU1DdmY5VVNnaWJTRzk5cmQ3QXRnUk9WVW9DX3VIZkVHNGFiNk1MWFpaaEtXdS1B?oc=5"
+ },
+ "4e836d538f79": {
+  "company": "Pony.ai",
+  "date": "2026-12-07",
+  "id": "4e836d538f79",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "首尔市长吴世勋深圳考察：2028 年汉江开通空中出行|小马智行|吴世勋|优必选|亿航|人形机器人|自动驾驶_新浪新闻",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sazJ3RkpuUTZTRnE4UTA5d0FfdUxvRXowRlY0OUw5WkRMeTkzQmt3UXdzTWxNMUNBWW9zZTJUeHhtUW1XNGg1RlZkY3hESW55ME1UMWVLOFFuMXdOTUQycS1oRQ?oc=5"
  },
  "4e8c00ecd8d4": {
   "company": "Tesla",
@@ -37349,6 +37889,15 @@
   "title": "都在测L3，敢对120km/h 兜底的车企才真正入场|小马智行|百度萝卜|比亚迪|文远|L3 自动驾驶|无人驾驶_新浪新闻",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82c21SeTdyVGEwVjRFeHZHcF9saHM2SHBOLWUyZF9OeHdlZEJIc2ZmMzFSR1RkckZqclZNNDdKVGMzamZUUWR1YUsxMjE0LU5HRFV1UlhZTmdGYjBYWmMxTEJJUQ?oc=5"
  },
+ "50934fb2a5f6": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "50934fb2a5f6",
+  "kind": "news",
+  "source": "XDA",
+  "title": "I built a PC diagnosis toolkit with a local 9B model, and it finally translated Event Viewer's gibberish",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3lzYXBHTUFNQ1lGTGM1OG9nMHk0VGxTRU84Rjk3VDBUM2dkWk1xTU9fVmVSSG1YRTdnSXRtUkhtVGNucUdkQ3RTcG5uRUtDYmhTWmNQWUNDQXZ0ci1NVEY2ZDFNQ2pTWUl5TEs2ZlRzNHhwdnlvRl8yRWMwQ19aMWwwSkJmcFJtbm1iTzc0eGVkOWZiTHlEUUYwdnVUMjBZZDRkUWZB?oc=5"
+ },
  "509e758a38ce": {
   "company": "Huawei",
   "date": "2026-12-05",
@@ -38015,6 +38564,15 @@
   "title": "蔚来EC6测评：4.4秒破百的轿跑SUV，到底值不值得买？3个维度说清+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wYVJvNHJONnJMclRwbnpva3BPRXJTVDRBOE9xS0U2ZjNIZXExcjFmOWlBdWNwTnRIdzVSMXVJMXRKYlVGb01sNmtmbW5wVlg5amw3RElHYzU1VU5pbGFzY2N5blBURWJhTXFHWlFwaGpMUQ?oc=5"
  },
+ "522abac281ca": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "522abac281ca",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "极狐阿尔法T7配置价格全解析：13.28万起买华为智驾大五座值吗？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVV0ZwdVBCSzVHZTNkR2lRNFVxbWVDQzhOT3JzLTJ5YTdOdFBxQkpqaTN6WV9rYlBCa1B3cWRIOVkzV25zV1BmMjJJZ0NBb1g4R3ZlVGg1ZkdQYjJMSXln?oc=5"
+ },
  "522c8a6f480c": {
   "company": "Huawei",
   "date": "2026-09-28",
@@ -38194,6 +38752,15 @@
   "source": "BigGo Finance",
   "title": "Baidu Unveils \"Apollo World\" AI for Autonomous Driving Training, Cutting Development Costs with 100,000 km of Simulated Driving per Day",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xZGlhaGM4NG5TdmR4MGxDNzFKa0F2S25qOXpfX3oza2FFRDBYUlZiRnZVM0FrR0RITGZoMk9EUE9vdDkyQ0hoTmdXRFI1MXRCdjhvbmpHUWVJLVgzbk5GYTFpLTZpNFhGaXhxb3FuaDJMekowSmc?oc=5"
+ },
+ "5275d108c322": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "5275d108c322",
+  "kind": "news",
+  "source": "EVWORLD.COM",
+  "title": "Nvidia's China Dilemma: Did America's AI Leadership Accelerate the Rise of XPeng's 750-TOPS Turing Chip?",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcjRpdFhXemk2Z1k3enRkZHhDbnl1SlRqQUU3cmRqeElvZFpDY3VLQ3Y4ZDc3dV9XYXlEYUdTS21VYmNVOEJLWHBYVExjWEtVTU5xMXR3WXVwckVwTzd2RFRXNmUwVXFiSDhsNFRyTHR0ekwtd0txeEo0UjVrU3ZkejZMMzhFSnk1UzN0VWV2XzlVTDhjTDV6S3k3ZDVJT3liY24tcVlybVh2UWpxazNrXzdGVGJpb1ltZ2FEc2RWZEJUMkdSeE9HT0dmVm11Y2hPMUY2TVpTY0FOWTdmdnhRRA?oc=5"
  },
  "52814a9959fd": {
   "company": "Horizon Robotics",
@@ -39716,6 +40283,15 @@
   "title": "全新理想 L9 Livis单车搭载4颗激光雷达，禾赛FTX纯固态首次上车",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fbmVuUU5VRXAtY3laX3ZBOUIwb3pOOXltZnlYZkNnUU5mX241R3VHWmZBNUFhdzFwNjVzeHg3V0RBUXVoU1U2VmRxSEhMQ3lscV9Fd0RJaWpaY2M?oc=5"
  },
+ "5574b6db5dba": {
+  "company": "NIO",
+  "date": "2026-12-06",
+  "id": "5574b6db5dba",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMzd5dThQOHRxYlY3b29uXzNQemFFa2tYcno4d1dmcUZWVWxKTXlHTEVjMHRLelZyUUJIM1lCdGJsdWFMRVFiUzFnRFZ3TURVb2l5VUoxakd5ejlLOFVWZncxRUpHOTZZNTBueWo3V3VQdWZCeW9zTU1lVWVDUzRfTG14YmU0UmNpRXhjZEZaaV9vZUE?oc=5"
+ },
  "557aad8d38bc": {
   "company": "Huawei",
   "date": "2026-09-29",
@@ -40615,6 +41191,15 @@
   "source": "X",
   "title": "Texas is getting rather SPOILED with Robotaxis. San Antonio just became Tesla's FIFTH city in the state. Its new launch zone covers around 274 SQUARE MILES. The biggest opening-day area yet. The service now covers downtown and stretches towards the",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LUWNva3ZTRjZBekQwd3gwRmFZd1lSdWMyNjdpLTV1X0RvSXpNc3ZpY2RqLVFEVm83MXVKaWhJbWZBUnZRRVppNDFvMnhudTQ2akpOSkdxOG84NXFTdjQ3Y2h6ZFByRC1HU2ZPMg?oc=5"
+ },
+ "573b57ff30ba": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "573b57ff30ba",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "车主实测五台车智驾超10万公里，小鹏VLA2.0城区表现更胜一筹",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxbTJpdkJyQlM3RHZubUV0bkx1SXhwWnJwbVVYbFBHZDJuLWNQVWYzMUhCMWpiRnEtczFIMlpLQTd2Ym1lbUkyWndROGs5UDFINmRJOExkWEhuY1ViajhuUGtHNnR4YUR3Q2VVRjg4NWFXdG8?oc=5"
  },
  "573c07dfc522": {
   "company": "NIO",
@@ -42002,6 +42587,15 @@
   "title": "《威尼斯金沙0207》好评推出正式版 抢测10年的经典机械设计",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pU2JXSW05Y3hlejYwTHFsRG9ZaHZjbVRTc0pyOUVSOTlzRzhGUHdyQXhSY0gzLVlaZlAycXRfRU4tWGdiWGo2WWdBdkpGWlVneUE?oc=5"
  },
+ "5a45baf709c6": {
+  "company": "Motional",
+  "date": "2026-12-06",
+  "id": "5a45baf709c6",
+  "kind": "news",
+  "source": "NewsCord",
+  "title": "Motional CEO Laura Major Details AI Overhaul Behind Uber Robotaxis in Las Vegas: 5 outlets compared",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdlEySDRFR1hORG1OaF9YRkFVa1UwU3hHSV9aMlIxbzJYWl9oaTN3ZnlsQVptWkNaeHA0UFZZOExCeU1Id3U4LTNWMXNuTXhDU3A4MEN1RnVFVDRiT29Uc3BZNDIyWGd4RlJUeGdxTm1KTVhZWjFnTVpFdXh4WVdrVTFmdm1ZdEZ0Um5YX0pKN3FfVUtBT2pUWjRScmZ5V3ZPU1BsYUJ4ZHVQdjRfV0dkbkZQdUdWSmcyV2JpcVhTalYwTWpZV2NOTTJEblQ3Wk0xWHdQc3BmZ2RuQzAwd0NwY1lWQm55OE02?oc=5"
+ },
  "5a4a9ef4a2c6": {
   "company": "Li Auto",
   "date": "2026-11-28",
@@ -42082,6 +42676,15 @@
   "source": "Secret Los Angeles",
   "title": "Waymo expands its driverless Los Angeles fleet to cover 210 square miles, but passengers face one major limitation at LAX until the Skylink transit project opens",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUmlXZ2ZVaUp3cWdiOFNwVnA1aEd0WjZmdDVoRVpQR3lDM2tnTC00ZkVFWEIxV0VUc2xFSkdId1FHdnhoNkU0cmRjamdrdllmWDFqRjZDUjBuT3U2R05nWXFqRkJ0eWRnVlZHay1LaG5nOEN3MDBSV19GeG13NzFzdFUydE5lU2pVSlE?oc=5"
+ },
+ "5a7501c878ce": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "5a7501c878ce",
+  "kind": "news",
+  "source": "EVWORLD.COM",
+  "title": "Nvidia's China Dilemma: Did America's AI Leadership Accelerate the Rise of XPeng's 750-TOPS Turing Chip?",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcjRpdFhXemk2Z1k3enRkZHhDbnl1SlRqQUU3cmRqeElvZFpDY3VLQ3Y4ZDc3dV9XYXlEYUdTS21VYmNVOEJLWHBYVExjWEtVTU5xMXR3WXVwckVwTzd2RFRXNmUwVXFiSDhsNFRyTHR0ekwtd0txeEo0UjVrU3ZkejZMMzhFSnk1UzN0VWV2XzlVTDhjTDV6S3k3ZDVJT3liY24tcVlybVh2UWpxazNrXzdGVGJpb1ltZ2FEc2RWZEJUMkdSeE9HT0dmVm11Y2hPMUY2TVpTY0FOWTdmdnhRRA?oc=5"
  },
  "5a7d15e4b3f0": {
   "company": "XPeng",
@@ -42911,6 +43514,15 @@
   "title": "Waymo's Driverless Cars Have a School Bus Problem. Nearly 2,900 Robotaxis Are Now Under Federal Scrutiny.",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR2dKS1Y4cDR6d3UwNVU4ZkdVTGtEWmJPWHpJaE1OTDVOeEVGNThJWjI3R1lidUVRVGlLdUVNTFAxQ2RodmdPcWZrR29lelpDYUhQRGNOUTdvX0lCQ1lzYk8wQW56YmZ2WXQ4VWQzSkxUTXlhQ0NsLVkwLWNDSTVLZkpVLUN5MFlmSElOU21LSGJvRVBSblhSekI3TEJTSTdzVVE?oc=5"
  },
+ "5c0dfb2a6beb": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "5c0dfb2a6beb",
+  "kind": "news",
+  "source": "Crypto Briefing",
+  "title": "AI labs drive up GPU cluster rental prices, Musk notes growing demand",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2hxQW94RkZfSEJHU29yNXRaVTlCM293ZnAxYm1VMkxoNEFvUjZ4LUJfck83UUE4dEt6eWowU204Tkllc0R2dmZSR2RPMUw3S1hjOC0xMERWck5OZ0J0OHo1dGE4NUx6TjBZVDVLMF9MZXVrRWJkeEo5RmNrQUZYQWdySGRlUHpqdW41ZHdJeVh0NnIyRXFYR0tpdFk?oc=5"
+ },
  "5c10aabb386f": {
   "company": "Tesla",
   "date": "2026-10-22",
@@ -43469,6 +44081,15 @@
   "title": "“老司机”搭i人出行？文远知行L4自动驾驶出租车广州小体验",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazFZZ213QzBrX2U0X2RTOTB4LUJYcEF6NGtELVZRYnhjWURLck1HUWhvd1pqMzlBQUFHR2NtaEJmREdGU0hSaDVOWFF5UTFOUUVyOU5GLWRJdTNLTkE0QVQxS0tGRTRzMnQ2dFZVXy1MNEFka3h0MDRGRjV1Q1Z1cVY0WVQ1WG5keE9oNQ?oc=5"
  },
+ "5d19cc5edca9": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-05",
+  "id": "5d19cc5edca9",
+  "kind": "news",
+  "source": "潮起网",
+  "title": "地平线硬扛BIS新规",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WM2dwejhlTFBPOWVvcWU2a3prNjBNVDJoSGdzNHM3M2tJMlJFTWg0WWRGUUlwSjF2WWNvR2VNNmRLSk9sRTFaMXRDM2RjVUFLUnllXzU1MmV1OVlra29WaGRESQ?oc=5"
+ },
  "5d1b8e353d45": {
   "company": "Aurora",
   "date": "2026-10-27",
@@ -43720,6 +44341,15 @@
   "source": "新浪网",
   "title": "华为智驾SUV怎么选才不将就？四款新款SUV横评，30万级那台把四激光雷达做成了全系标配",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfNEJ1djAteElrSWRtdlJXUG9tVFU5eEF1NlVKT0RTRVZFNG1Jd01WU1dpZkE2dUZjTEVWQjVvSUtJcTNWN2syeldkYnZKeWw4d3BBSmd2MDhzc2lqS2U0?oc=5"
+ },
+ "5d921b94f2c6": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "5d921b94f2c6",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】试驾新款理想L8 Ultra 智驾动力续航双升级家用出行更省心",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SVjRCOGpNYUlDbEVQb1BwdVNmNS1GRWhyYWZ0MVJMdHBaQWFVTFBMSTlzSWt6Nm14dWVISGV2MnV2b3M5eVFKa1FicElPQ1RMUlVodndVc25uM2M?oc=5"
  },
  "5d9ccdcc33eb": {
   "company": "NVIDIA",
@@ -45089,6 +45719,15 @@
   "title": "Tesla robotaxis now available in Round Rock, Cedar Park and Leander",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmhVcC1LSWVVeERCQVhyUHhaZFZtT3JLN29JLWttM1ZfOEhVeW91UU9fWkhUZFA4dFhVX21VclFiVWYtd1BMNWpNcDhjVmhiMlBvM01NQy1FaXpCZkpDQm9VUExBNXhTTGVub085YXctM0xkU1BKOVVwVHBvYTA2Qnl1UzV1UE9NUnVmaUlKRUFURUJKOG9Bd0FXczJtNWF3V3c?oc=5"
  },
+ "604e6b72f553": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "604e6b72f553",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "星海V6 2027款智驾版值得买吗？10万级华为智驾大六座3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZVU52V3FmSFFBMDZKVm9ldFlVakI3emwxS1psUExLWU5BTUlvd1pjaGVhVXFFdUJybGREb2VBa0JYSFBCa1Z2dlA5WUdhZ3llVGdSbWRnaFItcVBPdWw0?oc=5"
+ },
  "604e70ea568b": {
   "company": "NVIDIA",
   "date": "2026-10-26",
@@ -45286,6 +45925,15 @@
   "source": "汽车之家",
   "title": "【视频】18.98万起续航超1300km iCAR V27长续航版还升级了什么？",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TR29GQUFwdHJPcDJYcDFTeU9BR1d6VVNPOTA4UGVCYmJBRk16SE1XRHJQSHdJY3dRMG1pdG15X01hUjh0Z29ub1N4QWhHOURyUnhubFAyNWtUc00?oc=5"
+ },
+ "60b55655d39f": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "60b55655d39f",
+  "kind": "news",
+  "source": "36Kr",
+  "title": "NVIDIA Chips Deprecated: Key Updates, Replacement Solutions & Impact on Tech Ecosystem",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAySWRnYjA0UGFSQVg1Znlxb05YUG13bm1YNlkxVC0zcUJkN3R2RTJTRWFGRjFRYjRIQVVrWUkzVUQtel9FeXA4YlRVZlU4VHBKRVdJ?oc=5"
  },
  "60b74dc904c7": {
   "company": "Pony.ai",
@@ -45772,6 +46420,15 @@
   "source": "Reuters",
   "title": "Tesla is browbeating the EU to approve its ‘Full Self-Driving’ tech. The pressure is working.",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdjBuOTVpakJxeU9NUm55Z2xWcU42ellEeUI4XzhuaGdNWWViVkFqSGJwVGg5Y3NPNmFlTFVBdVBiWGh3TmdCbjF1UnhGM00tQXFPSS1lOHB2YVk1d3ZGbnEwMkRuWGJFREdOcmFaZ3VOYm4tTHkydlZEOEJrTGNqVDZHSk5IZFkxSGFHREhFcm9ZamZNU2YxbmRfVVpmYUJwYm5Wc2Zhdm9yUnlZYW1UM2xjcXVtWGNsQlZsTjh2eXBjQWRaSm9OQg?oc=5"
+ },
+ "61bdb760df8f": {
+  "company": "Pony.ai",
+  "date": "2026-12-06",
+  "id": "61bdb760df8f",
+  "kind": "news",
+  "source": "China Daily",
+  "title": "Chinese regions step up push for autonomous driving",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLNmJ6Z0loZE1uUkxsRGRRODBHS3hoekN3VXVsN05NU0l1c2xMY1NOUkJDU1ZCRUU4ZC13YUlCTEtkQmVfVER1LXZSTnFBRzRWdHE1VGF6REtRNlNBeUM3QzdXVnV6UjlNZVRFTHJFSER0dDM2TnEtNmVwNTFIUQ?oc=5"
  },
  "61c200f0bafe": {
   "company": "Tesla",
@@ -46511,6 +47168,15 @@
   "title": "超4.4亿元客车采购大单落定！谁拿下的？",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUHhDbDZSazZJNU9GQmJGSUtySDlLenpuemQxRExNX3lLSEdPYklPMk5pYnl0U2hoTUFpQnJSejRPMVNvOF9CcFVvOUVERnNEU3hmZE41UzZZbDVaUG5VVGV5bXNtTDlUSVhWVlNDc0ZjbmRxNTl2UHkteVdERHctU3p3b20wakhp?oc=5"
  },
+ "6318462c093c": {
+  "company": "WeRide",
+  "date": "2026-12-07",
+  "id": "6318462c093c",
+  "kind": "news",
+  "source": "Shanghai Metals Market",
+  "title": "Guangdong and Other Regions Accelerate L3 and L4 Autonomous Driving with New Policies and Tech Breakthroughs",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVmdkVDFCMGgzZWEwdTZMUHVwc2MzemZHcVUxMmJsOVRnaVZCeGlOR1hBTGEtWHM0YS1BYnJPaGxDbmxra3pHdDdXRE81SHRyc0RrY1N0aE5LTVRwZnVYR3dpVlZ6SG5nNDdWRnYxV0FlOVgteEc4V3MwQ1g4eWszV0FEZkNmMjBzQ3EzN2xYT0VXcEJXay1VVkd2eHZfQ2hNYW5BMUU1UW9pbjM4cmhMMGhpbDdMaGNzVjF1d2VKbkVzMzduU0FBOFFhU3dsaHROYmxEUG51U1N6QUVJTHhaSEQ0ZmNrcGpENHJnZVROVkRHTks3bEpaOFBGNU1GakIwWVg1WU5sYk5oWGxRdnFlbg?oc=5"
+ },
  "631a5e71ca0d": {
   "company": "WeRide",
   "date": "2026-11-06",
@@ -47213,6 +47879,15 @@
   "title": "Autonomous Driving Faces Arc de Triomphe Test",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTV4VWZraWg3bG1PRFN0VU5zc19sZkRla01ZeTl2TzMwVm14MlhaMV9VM3pwOHpvd2gwa01OSGgtbDVQNWlKUnI1TXZaeG8yV2x6RmI0SmtMUTJmQllwTmZpOVRYRzNWcE1VSEZreElkem03OTJ4VWNaN1RyMTA3WWROSU9lS2VlWXNXaTFEcllZQQ?oc=5"
  },
+ "643186db941a": {
+  "company": "Motional",
+  "date": "2026-12-06",
+  "id": "643186db941a",
+  "kind": "news",
+  "source": "TechTimes Vietnam",
+  "title": "Motional launches driverless robotaxi service in Las Vegas",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSmYwbDd4ZVU3d0ZGRTQ5VWZpb2RHNkpmeF9wTkx1Z1pfUFpwOXVTN3BxaDNfWUhMUEVUUjNRQUEydGNXVmdfb096ZFFYVnRWVW1MaWJNcDV4WVFad1l1eFQwclFadTRtb09UVVFONzVqVWoxSFFQbkNmSzVhQTVlYktsUG1iZEo1VFBxcTZWSUJwX2lOOVA0STB1UjVOakswWjJMd0pLa2k?oc=5"
+ },
  "64330a9c3979": {
   "company": "Horizon Robotics",
   "date": "2026-11-25",
@@ -47482,6 +48157,15 @@
   "source": "Waymo",
   "title": "From the road — September 24, 2026",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aS2o2RmFyZkVpQW4zbUE3MWRzTmhka1JldmdEN2RWSTRqNkR3d1lSMlUtTXZIZUFzQjJPRXR0MWRvNjZmZ3E0TlVxWUhTY19yeGtkMzZScEJnVm9iZ0dlcnpFVQ?oc=5"
+ },
+ "64df6516c23b": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "64df6516c23b",
+  "kind": "news",
+  "source": "InsideEVs",
+  "title": "Ford Is Coming For Tesla FSD. So Is Everyone Else",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3akpaM01waWtQYUZOVmpoYTh2QWpwR09IaWxEaG5ZaUVGcVgxLVh0LWtsaFlrc0kyNmgtcUJIaEVMb0RMdnNDWF9WY1FXTTBGYkg5V2ZBR3NUbmZLOGJLRnZRWDhFYUFKWTVzNzNpYVhrdl9Hd2c?oc=5"
  },
  "64e1632531aa": {
   "company": "Waymo",
@@ -47843,6 +48527,15 @@
   "title": "Autonomous truck beacon waiver moves closer to October renewal amid legal challenge",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0lmYzY3VUFxWlVueUZaTURHVC1vT3VDc2NfN3M5ZzAtZWpCNXBxUk52X2dNVllLdUg2amlNN0R3X1dyM0NGUTZiS3dLcFBWOU5zTGN6cjFodERTelE3RW1vRGZBS2w0NjFHSVBfMGJqU1JhUHZlN3hBT1hhSUFlNmNPbXM?oc=5"
  },
+ "65ad508e0d3e": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "65ad508e0d3e",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "XPENG Turing Chip: 750 TOPS and Nvidia's China Lead",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQUg4TE44VGRCajhqOUh0d3NxSUwwU2UtQmpYUVlybG5BMUx2LU1jY0Qxd1ZIckUtZ2RHY0JMNU1HcTZSU01lNFRWOVhnUDdiVXpnOGZYeDItZ09yYzdDZHE1SjdWUjZscUhVcWRoNElsRXVCWHVhVlMxLV9mb0Rycg?oc=5"
+ },
  "65ae47ae4ae4": {
   "company": "Huawei",
   "date": "2026-12-01",
@@ -47905,6 +48598,15 @@
   "source": "Stocktwits",
   "title": "Elon Musk Ally Jason Calacanis Bets Another $1M On Uber — Says Waymo Team-Up Could Steal Tesla’s Driverless Crown",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSTc0N2VLYVlDOHgwVEV4RUpjZjByeG83S25JdHoxZ1ZkaEx0aVZXUXdCeXBqZ0lZRUpaajl3Wm1hUXhQeWdoWXlSRnlreFZpRW40aXpnemEzU2FnTU96NWlEbzNOc3oxNGlyNFR5OG1tellaMG9ac2NNNl9GV25USlNlVnk3b1E4ZnNLQkw3cWc0OWZpdVZxQTdYbzg3cHkycjFSZTJLTDE3Q2F3VXhHNVRLc1ZCbHpkbUJpaXVNcUh1bE5VYmx3dDRZWHNkWTZmcXh2ODlrNnRXeXdrLXc?oc=5"
+ },
+ "65bf35fa3a0c": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "65bf35fa3a0c",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】40万的蔚来ES8此刻值了AEB极限刹停",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0M1hhaVkwSkY2WDYycGREM3Flc0JIT1ZPUlF6LVo5YU9lTzhPMGJOUjU3QWZqeUpwSlRha3JSb0dtaHBRemwxMXhtYTBpV1l0VnBmSGtQVWstWHc?oc=5"
  },
  "65c0553ee554": {
   "company": "NIO",
@@ -49193,6 +49895,15 @@
   "title": "Motional Uber Las Vegas Robotaxi: 4 Ride Types",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3pTdG1kaVV2VHlKSzI2c2x5dkpHYV9VelE0TFFKU1VreGNyYTFxUTVEVTFzOXlUYmRoQ3FMMmlHY2RtdUIta0t6M1Y4ZlB0bFA2WnZYcVIzNGxxcENsVmNKOVBubjl0VEYtUTRjYmIyTDN2OHphakdhWnRRdUhtV3k2REl3RHAzdDk1bWZDekY?oc=5"
  },
+ "6854ba302207": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "6854ba302207",
+  "kind": "news",
+  "source": "CarNewsChina.com",
+  "title": "Tesla’s FSD V14 rollout hits guardrail scrape and traffic violations in China [Video]",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWUZLRzlrTXF4RXE0Y3ltLWpnUkwxTHZhblVUcEZzWE9VMDdlX1BHMFAtaFFMTU1qNndiVnRnZzZzOHJycGd3U096NzcwaDZXTXdTUzE5bFdhNkhncmQ1NG1XSFpGc3lFbklLdVlrR2R5QUxFcWdGaGhrSGV3N2V0OVNlM25tekNyajFlM1NDSWFLM0hvZjQ2Y3RsY2QzdU1EYXBfQUhhWHFOWFBGbGdDSllYQQ?oc=5"
+ },
  "686aaa6cc3e5": {
   "company": "Momenta",
   "date": "2026-11-27",
@@ -49363,6 +50074,15 @@
   "source": "新浪网",
   "title": "彭军从南沙出发，小马智行全无人驾驶里程破1亿公里",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lTEJ1bXczbkYxaVUyRXJFLVNCSmZaNzRkRUwwTEpOajJ2SzVwSG9UemtOOGJPZ05Ed01BT1NjeTQ3YTZDT2lRLWpCZEdvQWNQbktKVDBOS2g0ZThxaUZEZXFmY2dGLThBOFVTSDByWC0?oc=5"
+ },
+ "68c25524a7d1": {
+  "company": "Motional",
+  "date": "2026-12-06",
+  "id": "68c25524a7d1",
+  "kind": "news",
+  "source": "Dosya Haber",
+  "title": "Motional Bets on AI Overhaul as Robotaxi Rivalry Heats Up in Las Vegas",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkt5UWpjSkdxdzMxXzdzb1FMLVpYbUFpckFPdUpHZUdDRHpSYVVlM3ExWGhucGpRRFRiLTRubnlMYVhiT1Uyc1BCZjJrby1ZWnUzbHVDdmttbE9fN3BQUkVFYmk0c19VT3l5anFMMzJMdTliektoeXJfVkJ6aFQzWC1JZE5Sa1ZHVW9BOXZxOFJ0eURwcWc1S0FjWF9KRWpKeURiVkl6czMxM2ZpeHUzT242UQ?oc=5"
  },
  "68c50b7c2d13": {
   "company": "NVIDIA",
@@ -50785,6 +51505,15 @@
   "source": "手机新浪网",
   "title": "AI不让叫了？特朗普持续施压，特斯拉跟进改名SI",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3M3YycVJ6RTlONnpuY3h5bWNkOXZzU2tRTEZUZlBiWV9BQi00cHlQZjVRUVVaNzhIYXdNaU9kQmtYY2RaWklUNDhFcUhEX0oxeTR3cEI4bFZZbWY5SFZ4MllLbE15bnYzR2dTSTJxRk8?oc=5"
+ },
+ "6bd5d5d2c253": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "6bd5d5d2c253",
+  "kind": "news",
+  "source": "YugaAuto",
+  "title": "XPENG plans five new overseas models in 2027",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45bW1IamRmVWhHNWVKdEthUTBSOGJ2dTl1M3BTS2dYWmw3S3ppcE1sMHZTM0lyb05ELVZXQ1NVSWZWbzdQQ3E4MUJXQkRMQzl3MlB3ZnZIbWZKc0tHZGdXVVVfZ29paUZZUmpxTkE2bmpUVV9DY0lnMFNONVpjdEk?oc=5"
  },
  "6bd65e88abdb": {
   "company": "Tesla",
@@ -53054,6 +53783,15 @@
   "title": "Aurora Innovation Gets US Waiver for Self-Driving Truck Warning Devices",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEZXcmQxYXQ3S0NwZVhMbEhyZzB6MjZhY29qZmVnLV9aa3dBYmI2bkpVS0Zweml6VGdJazZxMzVJVzh4ZG1xTWI2S1lWbkItZzVDS3pYNjRwaWtzdkl3cmUxb0pSSkNDMFliTjUwY2ViVXplT3ZVeU16OXdQMlliR3JjZHdEWmhvdmZGS2lyZWhaTURNX0M1VmlmV3dLYlpNcTYwR2x2VEc4WFEwbkVCR3Jiekd2TlVYWjZJTWg3cTZodw?oc=5"
  },
+ "70afa63269bc": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "70afa63269bc",
+  "kind": "news",
+  "source": "93.3 The Drive",
+  "title": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbWxLa20zc3R1NFZzWnpqbjNSYmRybWZJQlUtXzlWeWgzT3RmclFma25LaENuX3ZoVWNCQ1gzZnAtZ1ZQeExzQXpNQkdGV1gwUnZOcUFmZGY4a1VSeGNRVFN3NE1FaXNBcF8yN1JOb2Zja1ZSQmpHNmdyazE4aUcxRld4S3lucW1WaE83aFVOUGU5MUVraDNpemVidjVRTlM1LXc?oc=5"
+ },
  "70b6a4ab2edd": {
   "company": "NVIDIA",
   "date": "2026-11-12",
@@ -54215,6 +54953,15 @@
   "title": "【视频】第二届华为乾崑智驾公开赛，首日报名人数突破10W！女侠申请出战",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PTThqbDYzT3Q1MkcwbXBGTkp3TXo3aEtsR3ZNUURoVUVOckluMEdIRXVwekJwQTlfNW1lZVROZERfQ3F0eWNsVXJyNmlkbjdubUZzOVliYklaYkQ0bm04QlozNUY0QTBES2ZF?oc=5"
  },
+ "73966af2df38": {
+  "company": "Motional",
+  "date": "2026-12-06",
+  "id": "73966af2df38",
+  "kind": "news",
+  "source": "Superpower Daily",
+  "title": "Motional CEO explains the AI overhaul behind its driverless Uber service in Las Vegas",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZTFOaEJOWmtwLVJsX1ZMTlNpX2FxQkxDNzFvVUE3ZmFxZl9GOWphV0s5Z2tLckw4Q3ExdGMzZ2N2Q3ZURUNVaXk0WUtBTmZiZTJKREZUdmR2WnJRY1QxMjgzWWNmamdiaFJYVDVxVDlQVTNWZGxiSm1KcWFJR2xBbEl2MXJSY0hKQkd0eFFUSlVWR3lwUENKUTVNTUtZeE54X2VfcG55YlNuVVFwX2swbHVyUEpmZk91dFR3?oc=5"
+ },
  "7398b9186a42": {
   "company": "Tesla",
   "date": "2026-09-28",
@@ -54278,6 +55025,15 @@
   "title": "Nuro's First Driverless Ride, Full Uncut",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnlyOGJaOFNkSW1lSVZNRFVWR09XS1ExYkp6bHU1Q0lRRzBUSjNkNmV0aHR6UWRTdXJNNGtibkQ2bldfYkIzcGRSdnUxMFZRMW1xU3g5MW5fRnBsSXpldXdTR1czREFfUmFoOGcwZlJpZzZ3V2hHZU9pWGI1X3E4cjlQTGVGY21BdWZFVmRTdElBSE0?oc=5"
  },
+ "73aebf3dc505": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "73aebf3dc505",
+  "kind": "news",
+  "source": "BT财经",
+  "title": "当国产智驾免费时，特斯拉64000元FSD凭什么入华- 科技商业",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15SkpWYTEtTk9Na2Fwc1RqSzRsZWtxdXhrQkpFYlFtTzAxZGhzNkdITDhYQVp0WGN2SVJNUWV6ejJFekU3VkdzUXlaZ1hkS0lvUE4ySHRpRHhYUmJu?oc=5"
+ },
  "73b02822e473": {
   "company": "DeepRoute.ai",
   "date": "2026-11-13",
@@ -54332,6 +55088,15 @@
   "title": "北汽星钽5X，刚柔共生，带华为乾崑智驾的版本十七万起，十一前陆续到店",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ucjhLdXBOR0dUMGg5RmFEU1BhM0NKVk05N3p4QTRHVHdGSURjcWdFT0ZrZUF3VU01aEUzTlpkOGx0TkRsbE5xNVVzN3J3YlVsTzFvSVJjc3lDVFAxcTcwdTFSX1gxb0N1TEl2M1RBRFR3V1k?oc=5"
  },
+ "73d5b47b3e2c": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "73d5b47b3e2c",
+  "kind": "news",
+  "source": "The Lufkin Daily News",
+  "title": "FILE PHOTO: Waymo autonomous vehicle parked during on the road trialling using safety drivers, ahead of an anticipated rollout of the robotaxi service later in the year, in London",
+  "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVzJMcXBmWmV2eE5tdjd6Y1EyTElMU2R3NmRadnpoMy11anRDRk5yZlZDQzBwcE5WRng0d3ctb2RvZ3hmOUtMUWtSdFRFRkROMUh2Mmxid1l1TzZZSVoyYkFhNWs2WjZRaUp3UmJYWXU4RVhuNXpZOUF5OTJfaWhQZDdwaGVkdjlUY2toM2FwVlRqVkZzdzE1eHE3UGhhcGozNFhncjNqSjRRXzJ4Z2F2QTJhYmY2YUtHT29ZTVdTZjBzQjA0SE9tdmVVdnFKTkM4eFJzQTZNeGhObEE2M3B2NVgyOWtIa002dDN3eHBJNnFsWHlfd0xVcWJQbDRnMnBudktBN0dpd2N6c01DYUZfTFFqdXVfNWFVWTEyTEx5b0d3QQ?oc=5"
+ },
  "73d6d410cf42": {
   "company": "Pony.ai",
   "date": "2026-09-27",
@@ -54385,6 +55150,15 @@
   "source": "新浪网",
   "title": "智舱智驾两手抓：小鹏G9L与理想L6、智界R7、问界M7智能体验横评",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YMURFT1pvTzRJRVMyM1pNazN3RzlFbTRwY0cyZ0ZIU0drYmdrd1ZNdzJac285aFNXRUZXM1VVdHRJeUJGZ3lHbWhzbmFGVG9IcTJnZ1pyU09ra0JZQV9DNG05blpUMGpYTEdYcEE1RUd1QQ?oc=5"
+ },
+ "73f234ef6022": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "73f234ef6022",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】小鹏G6 潮酷轿跑SUV，智能出行自在随心",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NXFERTkwaXQ3S3gzRDU4Znc3cnpRUTZpM2o0d2pZM25BTlQ3LWg3d2xTTDA5cEo1TjZ4UVkyTGM5c1o1ZjlYTEVEMHFpOGpydTRKcElEWnZLM0E?oc=5"
  },
  "73fb48624564": {
   "company": "NIO",
@@ -54953,6 +55727,15 @@
   "title": "MOIA America Launches First Autonomous ID. Buzz Rides",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY2FmM1hNRDEzV0c3c2NSVklIUDBPU1VrbmRmNnRLV3lNRzRITUVHUldKcVNYajNSYXJkdTJmbzRGeWt3V3ZrcXlmanBfR2t5cjRKZlU3b2JHbUg3VUx0ejdIS2ZUT25DRm5KTGtzSm1OaEhhQ2Zsb2Zhb0tHMDlnaWhnOGJHLXBvYk1GYkNYVFJRb2M2R3BmamRnN3RMZlJ2a3JlSGc3VnNmcXBtVDdub0s2VjhXSDhKVjFDR1pIQjYwLUpI?oc=5"
  },
+ "75637e38f5b3": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "75637e38f5b3",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "理想i9 Home值得买吗？36.98万大平层SUV3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wdHQzN29GZ1hlcUhxWVprX3VoMDNQLWlwTDFoT09UbDk0aWIzRlF5X1g5NGxOQUtPX2VHZE10THQycVk2UEdpUXNMRGxDYzZjanFlQzNFdXhRaGZwUWVF?oc=5"
+ },
  "756f35661d4d": {
   "company": "Tesla",
   "date": "2026-10-22",
@@ -55267,6 +56050,15 @@
   "source": "Latest news from Azerbaijan",
   "title": "Tesla wins German backing as EU approval of FSD faces scrutiny",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa3NGWGFuQVdPM0l2Zk1obkdYRDI1aDRtTzBldmpoVGNFWE1DZmJpeERlcTNEc0RDVTBsRUdGd2FOTHZtZmNHb18yc3VuNF9CelJkVTA3NXdxbjlGclRLdXFsd3hORkh5cGhmTmFMUTZlamtlWlRVV0ltbDFUYmFVQU1TVmpFTnR2eENz?oc=5"
+ },
+ "76381d9a817b": {
+  "company": "WeRide",
+  "date": "2026-12-07",
+  "id": "76381d9a817b",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "首尔市长吴世勋深圳考察：2028 年汉江开通空中出行|小马智行|吴世勋|优必选|亿航|人形机器人|自动驾驶_新浪新闻",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sazJ3RkpuUTZTRnE4UTA5d0FfdUxvRXowRlY0OUw5WkRMeTkzQmt3UXdzTWxNMUNBWW9zZTJUeHhtUW1XNGg1RlZkY3hESW55ME1UMWVLOFFuMXdOTUQycS1oRQ?oc=5"
  },
  "763a8ad0e430": {
   "company": "Horizon Robotics",
@@ -55934,6 +56726,15 @@
   "title": "Samsara expands fleet platform to include autonomous vehicles",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlltaDh6ZWk3djdoOVcyOVJzbkRCV2JqeFpOc0xXcy1GS19kaWRJQ0IxakpMcHQ2NDgxcjZqdk1QTS1uZXJCdHpvZFBEOFB5M1BUSllscTR5WUFUOFgtUUNtTWRydW5tdkhSZk9IcVBBRDV0Sjd1SW5aYlF1cGRRYnpOaGFkM19ad2x6c3RWZ2ZWZmZSLUtnckxDT0VWSWFiU1dZMjYxY0YxVUk3c1J2SzJkSVBYT0pOLWN3NA?oc=5"
  },
+ "77bbaa182490": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "77bbaa182490",
+  "kind": "news",
+  "source": "Demokratis.co.id",
+  "title": "Waymo Recalls 4488 Robotaxis After California Suspends Freeway Operations",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jSVNtZmk2ZndYMmJVSWZfRnV4NmFCUUN4b0E2ZkRKSkJaSThwdURPeFhPeHd0Yy0zNlAzV2dCNHFJSG44M0wzLWl5UndqUllpaXlNU2U5Sk5tUHhRTVBlajZMSTc1dmc?oc=5"
+ },
  "77bc3cf4d89c": {
   "company": "Baidu Apollo",
   "date": "2026-09-27",
@@ -56428,6 +57229,15 @@
   "source": "汽车之家",
   "title": "【视频】华为电驱+文远知行端到端，埃安Ray7预售12.88万起",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHYjVxYWVkbEtiRGt6TGJJdWJxa2Y5Vk9EY1RRY2pUWmlsSnVja2F3UGNpXy1aV0F4cGNtT2lIWUNac2psZDJxTUYzSkN1RzBKTURBNTE2R3RhdWc?oc=5"
+ },
+ "78decd116a64": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "78decd116a64",
+  "kind": "news",
+  "source": "36Kr",
+  "title": "Will Tesla Cancel FSD One-Time Purchase Option? No, It Won’t Be Removed Anytime Soon",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BMnRfZ2ZPYTVLVGY5T05lVlNkOWdmMDBKTTU5a3lzcElRNnhhNGR1VVozUlZDOTMyQjVmVUgyUjVteEtjWndfNjZGVVNJR3QtM1Rn?oc=5"
  },
  "78df70795a54": {
   "company": "Tesla",
@@ -57346,6 +58156,15 @@
   "source": "汽车之家",
   "title": "【视频】开惯了纯电露营车，再开C型房车啥感受？",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92cXlwMkV4VmVYbVczZm9QNl8wRGNPNmdqNnN5aFZHakNQcnJBb2dubzdoNTR5YnJnanpRY3FfZXlsNHJ5d1I2V1V0ODV2M3Q0OEFzUnVHZktaOVVwMzgzOWc5bTB6cmxGRnB3?oc=5"
+ },
+ "7accb8d4c1b0": {
+  "company": "Pony.ai",
+  "date": "2026-12-06",
+  "id": "7accb8d4c1b0",
+  "kind": "news",
+  "source": "TIKR.com",
+  "title": "Musk Wants a Cybercab “Every 5 Seconds.” Around the Clock, That’s 6.3 Million a Year",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3Fjbi10Q3VRZHdVdWl3ZTR2WUJFYXhqZjNRSFJHMk9ydTFJeDhpdXFuTG1WODRiX2oxME5hSTM0NUZHZmJzM2VmVjRNdVg1c1BZamRuejB6ZFFJdG95VjBWTDBRbEFJZDFqTGUwU2tONlB5aE02MDJ2bVh2QXg3dC16NVNReTUxSDFibWM0UXhkemc4ZEhTMHRzRzUyblZyQkVwYUFneXNDNHFr?oc=5"
  },
  "7ace3a3db2b1": {
   "company": "Momenta",
@@ -59336,6 +60155,15 @@
   "title": "综合1602km续航+9分钟快充：小鹏G9L超级增程与4款热门车长途横评",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03Mmp3S0dCcHZZQjdabnlkQmszXzdMY2ZuSjhoZTByM2ktWXgwcTQ5SmtQazNORUM2TkViTkxEcENqLVRsTDNjdWQyNUVDRUJLV2hRQTkxdXZnY0ttQzBhWW1VNV85WmwyaWFZcFZDYnRoZw?oc=5"
  },
+ "7ec08b011636": {
+  "company": "Pony.ai",
+  "date": "2026-12-07",
+  "id": "7ec08b011636",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "福特披露新一代BlueCruise辅助驾驶系统研发计划",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBId2drMXZzcE93eUlYWm4tZzdVTjdPSU83YWJndktYMmhvQ1dQWnI3V19USkVLMXV2em5yMERoVi1PRDc2X3plLW90VXhYMFlhUk9mQ0JSY3RUUERRODk5MFdMX2FDQ1poS0xB?oc=5"
+ },
  "7ec70cd0faa4": {
   "company": "WeRide",
   "date": "2026-10-24",
@@ -60335,6 +61163,15 @@
   "title": "30万级华为智驾大六座三选一：奕境X9、问界M8、理想L9参数横评+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHR3hrblhpajY5amJuNkViRVVBd0RJT3FLQXJsLVJBcFpmVXY3RFZDWmd4empCczlxdEN3SU40UTZiekZDa0lCMXVJYkhFOUdJMmpHYV9ObG1xVHVuLTBv?oc=5"
  },
+ "80c49a43923f": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "80c49a43923f",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "年轻人的华为智驾纯电轿跑SUV，20万级看这几台",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94a3VLRHYzeDRkUzJXZ05kZFViS3gwbUs0cGl0N3BJVjdPaWNHYXg5cWt1cHdlc2ZvTTFDN2pMNlk0c2ZGdEFTb25QUU56NDdTTUJjUi1qdUNzMGc?oc=5"
+ },
  "80c846427e2d": {
   "company": "NIO",
   "date": "2026-11-25",
@@ -61163,6 +62000,15 @@
   "title": "XPENG to Launch AI-Defined G9L SUV at Paris Motor Show",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTUduY1dWam8xSEsyOHNPMmJlNVZPd2RoQTNKdUJpWkl2N0t6ZXZzTVdzcEpwRlc5NW1yZTZ4MG4wZTI1Y0FvcC1LUVlKYWRyVTY2TnppT1MxVUVxMVNId3l3dW9pWGJJZ3lWNUsxYVhvMjc4bGRqTGZvekZqTk1nVlk4d21ibGlCMUxNMXFOMG9Tdw?oc=5"
  },
+ "828e5aba5972": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "828e5aba5972",
+  "kind": "news",
+  "source": "شبكة تواصل الإخبارية",
+  "title": "4 AI Stocks I'd Be Buying Headed Into 2027",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iWlV5Qm02MmF3M09LTU1uWEJJZlB3VS0xMC1GRDZ4ZmJCemV5eHJvRE1tSm1GRjRDS1FvQnFlUUxFVnBySk95OWg4bUVBYkY5ck1R?oc=5"
+ },
  "828fda71cb5b": {
   "company": "Mobileye",
   "date": "2026-10-28",
@@ -61270,6 +62116,15 @@
   "source": "BASENOR - Tesla Accessories",
   "title": "Tesla Cybercab Australia & NZ Tour: 6 Details That Matter",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVl9BUVZqQ0xLV1d0Q1I1OG9YWHptNkVlaVRBR2ZlYVBsMDBmU3BfanFJaGc1aEZkWmNjTUpYbmQ0dkl0djBKeWJGMUp2WkxHSkFsUnloWHdkWVJ0YTYwQkNaZkZ0Z2NtaV9VUk1BZEZSUnd6WGtob01Ud2otbThvQ1Y5cy1CcjZHOTN6Z1FRb1NkcHc?oc=5"
+ },
+ "82c4dd2ff88d": {
+  "company": "NVIDIA",
+  "date": "2026-12-05",
+  "id": "82c4dd2ff88d",
+  "kind": "news",
+  "source": "VideoCardz.com",
+  "title": "Intel PresentMon 2.6.1 reduces idle CPU overhead and improves GPU telemetry",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHM2c1VOd0pjb0I1c01aeDZobHJPT2RmaFdIY2h6UkJHMEFLQ0F6Y1pIN3BCenhlejJwYnJBWGVkSXQ1bkt3LVdjSDBzN1hGNEVEeUh4a0o1NGpJLUF5Yk4tMVZUYU56OVNrZUx2T2VVS0pjWmFmbzVVM2xxLWhDcnVBYVhyWVpkMDVuRHo2eUZ1TUl2dDZldzV4ZTJjSGJPQUlZeFFB?oc=5"
  },
  "82c6550c7385": {
   "company": "Huawei",
@@ -62054,6 +62909,15 @@
   "title": "Alphabet Might Use Waymo to Destroy Tesla’s First-Mover \"Robotaxi Monopoly\" Premium",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY2FqMmRieE5oLWFFZGdaSnB1SFlEQ2ZnaHZLTC11elRSQmxURmwyRU9Qc0pSQVBEMmN5MkVQeTk1OC1POUt5SVRmRTVXWTdFUE9YNXo0U3V4UGl5VVZKRGdIWGp2RElOeWlSUGV2cC1sLTEzeVZFVTBaRTVmckhFY1luXzhjVkFPQ3d1T3RBbHBzWWtZQW5GYUwtaVJZejVLajU4ZF9RNXZIclItNjlfMWJWN3RHaE5KcXFOeVVJRS00UQ?oc=5"
  },
+ "845ad7bea309": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "845ad7bea309",
+  "kind": "news",
+  "source": "아시아경제",
+  "title": "Chinese Companies Set Their Sights on 'Flying Cars,' Targeting the Middle East and Southeast Asia",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hdW8tZ2NNRlNyODN2SS1iTzh0VlJzVXpFVGJIVDFkZ2xJOTRoellPRV81U3oxS2drejRHOGR2dnVobk1rVXNiSGloX216VnBTaU5DWExYVTRWejBXYW1CNlRsSXY?oc=5"
+ },
  "845afd9b0d2e": {
   "company": "Tesla",
   "date": "2026-11-10",
@@ -62179,6 +63043,15 @@
   "source": "手机新浪网",
   "title": "2026款奔驰EQE SUV值得买吗？3个维度说清真实续航、品牌价值和智驾短板+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HZFd5S1Ntd0FqTWltNFY4cm9ZNGhyTWRmTlhldk9xVkd5ZEk1bUoza1EwZDNpSEVxSmVuNGdpa2I2OC15al9nTmQ3eTk0eEp2a0JVY1dfazlEWHNvWkl1RTRQcXNtWlRPemJNRkZaS0JHZw?oc=5"
+ },
+ "84a18c6cc98a": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "84a18c6cc98a",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "前备厢、续航、智驾怎么选？小鹏MONA L05领衔3款大五座纯电SUV横评+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPY3JlVVVHSXRxNnZkR24tOFAzR01yYkJ2NjRCMzl4R1dUdnJYRVNydk9LdGJudkdrQndBUTBVdGZKcFNfSE9Sa1M4YlMwZW41NEdibWU1RURYMHlHSlNv?oc=5"
  },
  "84a84b6efff2": {
   "company": "Horizon Robotics",
@@ -63539,6 +64412,15 @@
   "title": "Tesla FSD Caught Speeding And Attempting Illegal Passes Ahead Of EU Approval Decision",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFBkcEN4cXlPeDFYczhnbDI5a2JSQVREa0ZSR2w4NVJHbzQ3VURmWXVIbm9hM0NvMVduN0hkLTMtMzZDU1VjSlVuRFh1bFVPZVpSTVgyOXdFN3dsbG5wN2laMzZ5ZEtKTjZmMTQ5SExYMUVPUVdtWUFqYzlYaU96QWp5dENFbnZiRUFibzZsTk9BeUR3TU9QcS1UWEZVTWhoY0R3SVZR?oc=5"
  },
+ "87cf6317dc63": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "87cf6317dc63",
+  "kind": "news",
+  "source": "CarNewsChina.com",
+  "title": "Avatr unveils interior of its upcoming 5.3 meter T09 SUV, launch set for Q1 2027",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1BSd2pjUS1wZk94ejhsTG5pNk1PN0Ezelk4NFlkRUp3UmItdl9BTEtkQ3BLN0E4RVRHT0hOQ2NTdHBkM2tSd1JUSF9lLU5mV2otWGRkWmFWNGR6X2VpX2c1Qm5RQzJ1NWQ3TTd1am5ldHFSY18wMjZhRUFYSjRQOFhIc2tuWGdhS1p6aFNtMS1TVHJGV0l4Q0lZNlVpZlB5eWQ2S2V0Nk1ZQnZSc0o1clh6dC14MUE?oc=5"
+ },
  "87cf705ede76": {
   "company": "Huawei",
   "date": "2026-11-29",
@@ -63547,6 +64429,15 @@
   "source": "网通社",
   "title": "华为乾崑智驾生活圈预计2026年年底支持全国40万个停车场便捷缴费",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oYlh3cnhSeTBVdkhBYjlRdTY0S0JFcVZROUM4Q191T2EzbElHR19fX0JhUDdjVkstS0FpZFVTYktoMWhMSTU4N25YLTJhb2tQcGJGR080cmVDeTA?oc=5"
+ },
+ "87d052c1d02a": {
+  "company": "Waymo",
+  "date": "2026-12-06",
+  "id": "87d052c1d02a",
+  "kind": "news",
+  "source": "AUTO Connected Car News",
+  "title": "Autonomous & Self-Driving Vehicle News: Motional, Uber, Waymo, Pony.ai, Ford, Latitude AI, PlusAI, T2, TIER IV, NVIDIA, whereable.ai & Milliman | auto connected car news",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdDYyQUFybV9JY2FxVFhUQUZIRzVwaENGWG1QZGlJYklYaVk0bThMZjFpcWt3Rl9RcUYzd0VWX1l5czVZT3JOeGZqMk9xdzViczgtTVhEZVIzMGs5aXRGVWljQnEyU0FGYTkxaUZtdzdGWmxWUGVJd18wLXRPMUp1eDJ2MnNLbGI5OGE0SXRBTmkxUDVXMFU3cDRuN0J6YVZzTEZMSGFRZWNNR20zNmxqSENycDZqU1pCVTk4eHFfOXBOQnJGNkhXblltTjFoYi12WkhUTTVwYVltY3hmS3J0VzFWYkFFWkY0WWtTWTZUSlR6MW9tbFBRZGZ1LTAwS1U?oc=5"
  },
  "87d1f9d2b97d": {
   "company": "Aurora",
@@ -63574,6 +64465,15 @@
   "source": "Business Wire",
   "title": "Mobileye Releases Third Quarter 2026 Results, Updates Guidance, and Provides Business Overview",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcTJ2RkYtWl90d1VOWTBqU2pLbmNjbHkwWTZ1UjE5QW9PZ2xpaGVkYWZObTRDQ1dRWHFYRGM3UDBjWGVNLTJMVUtTMWlyOG1heHhnX1BuX0EtQ2pWLXJBeVhaRElhVk1pSXgzendFMHU2X3RqUmpWbE4zYktYbjF4ZlF6RW5NTFZaRGczbkEwS1pidjBFTmh4bVAxeDdJMFM2RHdnV0prSVZyc0RMd29JaWs2eXlsMHNGaThFaUozZXIxaU5TSW9mTGVYVUZ5Wm9zMXNTeTM4cG5KSFJNTVlHaDJUaw?oc=5"
+ },
+ "87dd86d608fb": {
+  "company": "Waymo",
+  "date": "2026-12-05",
+  "id": "87dd86d608fb",
+  "kind": "news",
+  "source": "Teslarati",
+  "title": "Tesla Robotaxi moves closer to airport pickups",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ3ZacVkxQnAzcWxQc3NFZE9FMmozUUdHLVJEUFVfZ2pERS0weGF6a09DRGF0a1JIRnd6RmUxaDIxNnRXU2ZiaHhKT0NUUExCQ3QtYWJxbmhtY1REWTRBbGNlWXVGcDBqekhvUXJ3VXUyVXUydGU0N0tnZ2NxWkNNbUNSeUhMSXJJclcxVjBJYTRFdkpjeGEwRDZTMlUwOFdOckdBZ2RyVnJJR0tzeEVnbHZGakpqY1M0?oc=5"
  },
  "87e5a34f0d5e": {
   "company": "Tesla",
@@ -63917,6 +64817,15 @@
   "title": "China robotaxi services spread but still require long walk to pickup points",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUpMWFNyUU92N1BuckN4QkRtUDV0MkdRdDUtTWowN3VmVWgxdFNTQ3o2cVFiM2o5T1Joc25sS05OR2xGUWYxT3hIc3NGMDMxWEhha0JxNGNOSUlKZWNjTkJVUlF5enhZRnJNWkdMOHppNWo3SVBNa3FyQUNZY2dzV00wbTRQOWRqdG5RR0hJQkdyMFZOZUtWUEtDTmxQNTI1NktyTkVyM1M0X3NzeU5DWTlPNkpjV0N6VndsNGpn?oc=5"
  },
+ "88d0cd4474f3": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "88d0cd4474f3",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "Tesla's Giga Shanghai rolls off 5 millionth vehicle, adding 1 million units in a year",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTRIYUc1bTZfNy1TTHdHcllucl9ZeXRsN3htSjlRUFBIQ1hGZmRrMTZxb0Zta2RlV2p3cERFZEttekxmdW4yXzBzc0JLN2JKTEgyV3J6Q1RBeHI0UHZvdGJJX3hoOGtNMzlkQkdaRjJYY3dHN2NQWmJFY0pNemRLOE1UTmZZLVp4SUE?oc=5"
+ },
  "88d109980bf5": {
   "company": "Huawei",
   "date": "2026-10-22",
@@ -64213,6 +65122,15 @@
   "source": "Forkast News",
   "title": "Cosmos 3’s Robot Simulations Need More Than Video Similarity",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObVhvLWlKVDZPRTNJXzI0bHl6MVFBaENSbVRkaGwwZlVadWFRWmNjVjhDZEp3SkxyTTFhZXdRTXZlbTFsX1pERXlDalN5RFBsY3ZRYnhhUGZnWk1kdGxFN1I5akd1clQ5NzYtbmxzeDU0b0VJV2VHczZrUGlrcUJaTXlWVlhGWUk?oc=5"
+ },
+ "8991597383ca": {
+  "company": "NVIDIA",
+  "date": "2026-12-07",
+  "id": "8991597383ca",
+  "kind": "news",
+  "source": "93.3 The Drive",
+  "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1J4bHphTGNxZTJvNTdlS2lIcXJIRGJPdTIwZGJqRTVpMjdWVjl1RDBsRjE1cnVLQXlYM285dFNldFVOc2lwWUItcF9nSEFvM3ExVlpVWnV4ZlpwcDF1VXZhSk9FUndXTjdEWkZLMnA4MkI4Y2NMMUhVT0VvOThvbVZLNW5uWEg1b25qTUFIODJIYjducFRTTjd3QlRYLVU3RGpORm8taVloeW1lOHVVaWsxZldXZw?oc=5"
  },
  "8994a2b03fd4": {
   "company": "XPeng",
@@ -64745,6 +65663,15 @@
   "title": "WeRide launches global insurance program with A...",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWldwcEM4NHBHMWhhNVZiUkcxaElVbkh4RFBjOHVvaklIUzdlbUFXblZOdnkzLUNRWTd3ODhSVDRLVUVLVUMxT1FpeWMwb0hJMzQwOE9TeDh5Ry0zTDdXSFc3ZGhuVS1iNm14WkRYbS0tMlFfc2ZmYkZXZ1BGak1jYmd6NlZCSUExUjZ6bkhHX185SjYzNkc5V1hoYWtEYnhYcnhzd3R1TW0xdTJPR2c?oc=5"
  },
+ "8a9c532c73dc": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-06",
+  "id": "8a9c532c73dc",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "4款方正造型SUV智驾横评：旅行者7油电同智，猎鹰500与乾崑ADS 5体验解读",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PbGpxNVJ4OEUtVnltcmtVODNMbk14S3d1cW80WjNWS1FZbWliYzJ6a1piR0JNQXF1VWRaejdRT1g1YlpUVzJPZWxZcTZ6MV9BS2VuZUlQSWN1VHNlbGRV?oc=5"
+ },
  "8aa1069f2ab5": {
   "company": "Li Auto",
   "date": "2026-11-23",
@@ -65122,6 +66049,15 @@
   "source": "Vietnam.vn",
   "title": "Technology companies are accelerating the development of self-driving taxis.",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTdQbFd5UGRQejlZUE01RXhaMC1GekZ5X0NhNUw2OUpiVG1Ka1B2eERMOThWN1daVU5odEtLUk5BTTk2b2FlUE1Fb1o0SVBhTkYxdEozSG85c1Q1cXF1X1pYcEZUcEhMZVVKVmMtWTFsSWs3ZTJKS1prM2U0QVJzRDRn?oc=5"
+ },
+ "8b59c923a2ef": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "8b59c923a2ef",
+  "kind": "news",
+  "source": "AsiaOne",
+  "title": "OCBC blocks AI agents like Muse from transacting on users' behalf; other banks discourage use",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kR19TaTlPRC1iZU1vUDYyNFFKam9qNTJRajBWcE1QSHhad1JoNDEzMi1Rc0Z6THN2bDZseDhNU0tpUzFseTBMcGdrbEhzcFBYNHRfYzVpZFV5SzBvd05FX2JsS2hvRXRXVmRMYWNMdXpUNEk?oc=5"
  },
  "8b5e46f83c44": {
   "company": "XPeng",
@@ -65600,6 +66536,15 @@
   "title": "Volvo Cars expands Nvidia partnership for self-driving tech",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWI3dzFjempWM1VIRExTTWZzVkRfMUVQSWNDVlB4OUxyRUZ0dzdwNDI4MTJxckhzSV9nN0pCcFdoLVlaRVlfamV6a3B1Z1BPZmJPSGdSbEI1cWtrc21DWjBGYlFkd0dmYWF0enlPUzhBV09UMUxueldBSWN6N3prSzA1UFp2MTdlWFZTWklMSVdUZk5xa1R6V3R5eWJqY2dpaFhtR0RyWlRIaG9ueUtoS08zTHBzREwtSXNjLQ?oc=5"
  },
+ "8c603b273f3a": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "8c603b273f3a",
+  "kind": "news",
+  "source": "维科号",
+  "title": "尘埃落定！特斯拉FSD正式入华，中国智驾企业会慌吗？",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16TldKVlRUR2pCQS1oRFVPR2tmZ1oyUGpRRGFpaDBvQnRUUjhqY2UtNjZTMEpKUXA5N1ZReEw0T2ZOMUMtVndFTnhFNHZCQXFCY1E?oc=5"
+ },
  "8c61f02cb7d4": {
   "company": "Motional",
   "date": "2026-09-14",
@@ -65635,6 +66580,15 @@
   "source": "BASENOR",
   "title": "Tesla FSD Attachment Rates: 6 Details That Matter",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdU9rVGFBSjNoVzM4a0JYaUtYdjZWMjIxQ1pNYi1zTDB2dnE3UDZMbjJKdmN4eTEwOXJnVXVuOV93M05wVmFoenBnb2NLTnVsd0wydUwtZXVDMXZBbGRDa0FreWtmS0hETkhBc0kwZFlHWHhCS3ZHRS1jUUpBcGtXcHRBYVN5WFdvQ0Uw?oc=5"
+ },
+ "8c7d061108ba": {
+  "company": "Mobileye",
+  "date": "2026-12-06",
+  "id": "8c7d061108ba",
+  "kind": "news",
+  "source": "Haaretz",
+  "title": "Enabling Drones to Navigate and Land Safely Without GPS",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNS2R6WjFNLVNEYi1tNzkzUHdxV1plbC1VMWxHN1VOTFMxTU9YZmQzZ0MwNV80UlFHRlZaai1DZUZic0FIY1BIQzNNLTNmb1pyTEQ3WDV2Mko2YnBYVXE5VnZ5MnFodmpNR3hDeDdFRF9odVotRnlZSGFNcVprXzdGMWZkZ0dldHI3bnVCM0NweDZFMnRETjdCdl9jLXpoTnhXSE1lOXlzMVQxN3JYZU55S3dEUG92alB6cGk5dGswaEpBUERFRzh3bHZOM2hvZTEtMWxVYkxGMFhWVkpWOENIZVdKVkpwQWh6eFhxVWgyeDRnQQ?oc=5"
  },
  "8c80cb854c7e": {
   "company": "NIO",
@@ -65996,6 +66950,15 @@
   "title": "China smartphone shipments fall for sixth straight quarter - IDC",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWjdYR2FnbGhuMVBVb0o3QnVweWlMblpJal91STF2Q0NHXzBISXlxTjY5dV9iY3hUNW5NczlvLU5TeFlqc0pTTVpibGZhUXlJUWdzQXFHS2xUX0F0TWEyQVJzNkEyc0txUFctRy12WWx4dUQ4ZnRGYmJaNm9yQ0VWV2ExSGVwRDZnNWpmek4tdzhyQVNtblVKaE85d0pTeEdWaGl3?oc=5"
  },
+ "8d45c7d7f0fa": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "8d45c7d7f0fa",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "2026款蔚来ES6值得买吗？33.8万起加量2.73万，BaaS方案23万开走+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80cmxkQTlnMjIxVF9hQ2lsdTcteWxlMFFVc3Z0RFVpcUkzd1RYa2wtSWJMWU9DVkxWMnl2cmJNMFhzV2dkOTA1NmZOSEltNnJoZFlQUGRueWo3UjljTy1B?oc=5"
+ },
  "8d4b75398eaf": {
   "company": "XPeng",
   "date": "2026-10-03",
@@ -66031,6 +66994,15 @@
   "source": "Simply Wall Street",
   "title": "What XPeng (XPEV)'s Robotaxi Launch Means For Shareholders",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX1dWQjR2V1R4djZONnVnNTBqQU8tbEhZUVJqWmc4ZEM3R0RsU3BheGdPTnM5RmhMMnJPYlI5eDFBeEZ5LXE5bVVlT1NxZUd0dmVHajZ3aDJ1Q0puZkxYcjdjeFNPeWV6T29fVm42UldRMFFCM0ZiN3ZHeVJraXoyN3RWRXkwWDFaUVo4NnhGSzVjai1raE1oU3V5Y2g0UDB0SlVRRW51MHItMFlZQWh2dGdPOVRQeW5XSUpoVVQ0V1hpUdIBwgFBVV95cUxOX1dWQjR2V1R4djZONnVnNTBqQU8tbEhZUVJqWmc4ZEM3R0RsU3BheGdPTnM5RmhMMnJPYlI5eDFBeEZ5LXE5bVVlT1NxZUd0dmVHajZ3aDJ1Q0puZkxYcjdjeFNPeWV6T29fVm42UldRMFFCM0ZiN3ZHeVJraXoyN3RWRXkwWDFaUVo4NnhGSzVjai1raE1oU3V5Y2g0UDB0SlVRRW51MHItMFlZQWh2dGdPOVRQeW5XSUpoVVQ0V1hpUQ?oc=5"
+ },
+ "8d6343c913db": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "8d6343c913db",
+  "kind": "news",
+  "source": "凤凰网汽车",
+  "title": "跳票长达7年，特斯拉FSD上线即“翻车”？",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CbWFKVDNCREVWVk1teGpKeGU5SXR0M3RUaUtacWgzWFRtUzNBTlJFcjdCelAyY0syUmpsRmdVR0tvSGVLZ1VOQ04zRDc?oc=5"
  },
  "8d653f6ee0b1": {
   "company": "Huawei",
@@ -66985,6 +67957,15 @@
   "source": "Yahoo Finance",
   "title": "How Much Is Tesla’s Robotaxi Actually Worth?",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2xKRmJSRElDbWtPUFpxUm9PLUJocC1QXzh1b0hCc0FnR1VVZmt6dU5IUW9xeUZLX1FwQ1NPRzJLOTVEWUFsdDdrVkJRbzhrMXM3UmxxRHpRdTJWYmNseUVhWUJNUjNmQ25UbU1SV0hweHZuY2RxamRJZXVnalNlREhrUDBWR0t1cWxjZmxkaFVXcWcyQmxVeU1naUdXSC1U?oc=5"
+ },
+ "8f68d446677f": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "8f68d446677f",
+  "kind": "news",
+  "source": "Yahoo Finance",
+  "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9LVngzMWZ5OTd1cEs2RmhGVXBXMDUtakpOUl9IazVQUk5USkhabktLYnFSSGdTTnJUWHdvcVk3YXo2V1BWeVlQU1RRZHFFV1IzRmxHRzlEVzhfSjJ5eHk4MVI3TkQycmRRemI0eFpzd3dqSFVnX18zdmlncGlrX2VnT0tIdFM1cGJXM19XRmI4NWt0bkRBM3kydi1fVHViMGhQUk5aTFE?oc=5"
  },
  "8f6ae91814f8": {
   "company": "Tesla",
@@ -68425,6 +69406,15 @@
   "source": "新浪汽车",
   "title": "小鹏MONA M03 Max值得买吗？15万级智驾天花板，3个维度说清优缺点+FAQ",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsOGJIQzFQWUJ3UVhUNElpSW5RRXN5REdqaGtRTzkxc3RXOTBXRTI0a2QzZTRPZldGaW40N2dEX0p5bXBYOTJFVHZkeXVvNnRkT3h0bDA5NVRfcFEzb09JU1U2VThNMTJnQ2w5aFY5VUlNNnI2?oc=5"
+ },
+ "92461f4896d0": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "92461f4896d0",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "特斯拉FSD V14终于入华：7年等待，6万4没白掏！",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vV3NBcllEd21laFFZSHppelNFNDFQRTRSM2RxOEdSSXdYQmNaRURNZXRBemFvV1kxbmd6SnpZWjdNNThlN1dscEV1Mll5eFBZSVJMSmRKcy14VTQ?oc=5"
  },
  "92515d30abea": {
   "company": "Momenta",
@@ -70028,6 +71018,15 @@
   "title": "长途不焦虑的大五座SUV清单：小鹏G9L超级增程与三款热门车横评+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KajNrWUE4cTBTZ1QzZWlIY2xqR3AyRlAxQ1ZQYnIteG01UzNrcUY4d1dRUnRiVjJOWEhiOV9yWlhtd05tNHlkMDlEX0xHMmIzLWp4WjdnanpWTTZ3dTVMSFlRTTVtaDFaSmVMUUtXbEwzdw?oc=5"
  },
+ "9590ce97c3f3": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "9590ce97c3f3",
+  "kind": "news",
+  "source": "China Daily",
+  "title": "Chinese regions step up push for autonomous driving",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLNmJ6Z0loZE1uUkxsRGRRODBHS3hoekN3VXVsN05NU0l1c2xMY1NOUkJDU1ZCRUU4ZC13YUlCTEtkQmVfVER1LXZSTnFBRzRWdHE1VGF6REtRNlNBeUM3QzdXVnV6UjlNZVRFTHJFSER0dDM2TnEtNmVwNTFIUQ?oc=5"
+ },
  "959a426b71d2": {
   "company": "Baidu Apollo",
   "date": "2026-10-28",
@@ -70045,6 +71044,15 @@
   "source": "Bloomberg.com",
   "title": "China Robotaxis Face Losses as Utilization Trails Waymo, BI Says",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkNnOElING5sMG9sb0QwLTJVaVRTakFUbnVKMnY1bFBkOGRwNWZ3ZkpkR3VEQVJyOGdQTFZhdlo0NzhjQjdFRGkycGdxY0JMckozSlpFSWl1dVd0TWRuV0hKdVhhTFJlMDh5aWlVOEtpcWhudGhKN2dCUFExRURqTEp2Mk1SS0RMLXNGZlh3SXFfSi1uNG1QOVg3WEFKcDVxclhISEJleTJjRFNGUEF0NlprMFA?oc=5"
+ },
+ "959d9d5d0857": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "959d9d5d0857",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "二手报价14.38万，蔚来ES6，行驶2.8万公里，0次过户",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fLUxMbi1wcnQxNWtvVUxEaFI5X0oyOFBOMTZfc3UwS0xxMzhPV180eEc3ZGFYWFFXaGhfOHZ5LUJlb0EyTDZUdHRZWFBteDFIT3BTMXptQnN1a0U?oc=5"
  },
  "959ef6a8d95f": {
   "company": "Waymo",
@@ -70207,6 +71215,15 @@
   "source": "汽车之家",
   "title": "充电26分钟 vs 40分钟，13万纯电SUV通勤谁更省时？",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KZmxGdDgyME1yVHlnSDJ6N1p6bDliRDRybV9PdHRzQzF2eTdjZkFkbjROcXJGbm0wUTRoQUl1akhKaTJ0MDY5Rk1tZk9JQXNrTkY0VXlET0tGRHc?oc=5"
+ },
+ "95f6e774275d": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "95f6e774275d",
+  "kind": "news",
+  "source": "Limapagi",
+  "title": "Waymo Setbacks Challenge Alphabet Growth and Investor Confidence",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rSWo4cWx3VER1dktaX20xd1FZeHJoWTd5R3gxT1czNjJIWnpuSlY5cFgyNVRaaEt4THRMOUY3eWl6QWh4RURhbUhLX2RNQzhhcG9JU1ZJaXVSUGJ4STl3c1NaVVE1V0pM?oc=5"
  },
  "95fb8a7bb5dc": {
   "company": "NVIDIA",
@@ -70667,6 +71684,15 @@
   "title": "Minneapolis mayor vetoes ordinance that would require 'human safety monitor' in driverless vehicles",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2wwclJ0TFdDY0k0OWVNdlYyYjZHWlhfWVdNNHFBVjE3a2dqeXdOVUo0T29GcUVTV3ZkaklxcHZ5eHotNjRYbkU4Rk1FSDhqbHBGT0tfUnF3b0dsRmNFeUx0dVV4Sm9XaUhfR3FhUUxCZnY5NFkyWDdUaEttSTA4TzhWWGczeVd2SDQ4ZVlURXVxQkUxNmtTWUUyb0pTZ3F5RU1SVndwN3NFUlhuSXVyUm1RSm93VG5kRVBicQ?oc=5"
  },
+ "96d8c767c1fe": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "96d8c767c1fe",
+  "kind": "news",
+  "source": "Forbes",
+  "title": "Senators Blast Lutnick Over Restricted Nvidia Chips Reaching China",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVEloSm92bkxuTGVtQ1dic0pOeU1SMnI4T1NpLVVoWFJJV04zZWxkMHUxYzA1VUtwd1VQd01HLTM1UTF5Ukl1VDdMVkRJX2JkMl9EdUFnQzZWY1pHRVpMLWZZRHMwWVJMeTNjVWpLUU1OMEpsbWliaHdQZ2pNZldDbDlyLVUzN2NVd3JKbzhsenB5S0pjQmNhS0Z3Y2UzM0FiX3RhMllCZmQxSUFOalpMRF9QbXJ1WG1GOHhndGtZUHlBeVdabHBGUFRKeVdCUVYxTlpMR0h4WlhINnA3RmR6S1Z6dlNkWHEzNUE?oc=5"
+ },
  "96da3eac8078": {
   "company": "XPeng",
   "date": "2026-11-16",
@@ -70945,6 +71971,15 @@
   "source": "证券之星",
   "title": "预售38.98万起一图读懂新款问界M8车型配置：后轮转向非标配_热点推荐",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94d0plemtteXJOR1dYYU9zZy1GZmpXYnZFVE5oc0pfQXY4T3c3ekp6SGotRWp1TzEtU0RDSENsOV9wbVRYNHFLWVRuQzNFLTEwZXM1RzBxUDh2Vkt4bU5NMw?oc=5"
+ },
+ "976b2dd7e90c": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "976b2dd7e90c",
+  "kind": "news",
+  "source": "手机新浪网",
+  "title": "理想i9配置参数全解读：36.98万六座纯电旗舰，705km续航+魔毯空悬值吗？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VeVlDRElKNDlTZjhKNVU4NGl2dUplbzl3UWstN0NneU1NVkp1cWJDY21nS0ZjaWVKVjl5aEc0UWRMb0pyRGdVUEtsS3VhbVlvbnJ3ZF96VWtzMXJlbF8w?oc=5"
  },
  "976f9d8519da": {
   "company": "Tesla",
@@ -71269,6 +72304,15 @@
   "source": "手机新浪网",
   "title": "28.99万起，把路虎全地形和华为智驾装进六座豪车，神行者8凭什么让5000人12小时下单？",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmT1RhTXJLLTh6TXVIdzU0NkVnNVNuQ19jb2lKMHR6Q2c2U2s3NEI3bVdzZXRva3E2Qll6Rk5vM3dfYl9kaHBFWmVyQklSa3dhemtJajhVYWdWd21TQ1Rxc09Mbl9VU1pfWTV5X1NiWDFsU2gwTTVkVzFJa2RBV0k?oc=5"
+ },
+ "9809396d7c00": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "9809396d7c00",
+  "kind": "news",
+  "source": "Reuters",
+  "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWjJJQ09qeDlrbXpyNWwtYVk3bkZaU0FMaldPbDgxRzBRVlZsLWw2QUR4MGUzSVNBeFZKd1lLMUh2dXRzTnY0dmtHR3luLVNRMk1GaGdlTUE1U1B4N1pnWHNIZHlYVW1nQ25UY29mY0xjd0ZDVlA4RGJENU1tdU1QTVdDeXlEN1l0VFFpMEFtUXRRdFI4aVI2Y0RkQVlpTkxzMUZ5RFZXZnJzaWg4d1MtRTN6aU1sX09pRWFCREt5dmYtUERpTF9PbHdvR0ZzbDhXa0oweGNVQWwwamNs?oc=5"
  },
  "980ab8a907ab": {
   "company": "Huawei",
@@ -72107,6 +73151,15 @@
   "title": "Google’s order for thousands of cars for its Waymo taxi service has left many in the US government worrie",
   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQY1RrT3dJSnRMVnZxazBpNU9NaGJIeUFrenVoZElNMjhXemZqWXAyVWxUN2FLanJrMjVjTENsaGk3TlNQMU9IcDBXOGlXS2k0Rno5YXNfRDNxZEJWUVJoTGdLNmFodVF1TERIRFRYUVJVdHBQYW9Pc1ZoVThnN3JtbEc3X0FxaVMtMnItd2JDVFFocDFWQmNiYUNENjlOSS1tT2N5ZzFseFhUYmp6dUl5UDlHYndJVW9CTF9NV0FVX3FGc2tydWszR1poZFJwdmIyQUJmcG11M2E1di1TLUM1TDNtcTJ5ak4xSFVnNFVRM1V0R0MtNng0aHhEYzFUZ1A4VUVCcjVoWWJkT1BMYWRGOW15YTQ0SUHSAZwCQVVfeXFMUFExMmFSNHZ4MGZnZkJaTkJ5bkdqTzlpUk1sOE1aUGNyS1RVVnlWZzVGNVFpM0xXVnBiRjM3R0Z3SVFsM3ZxTGREb1pSdVVNalVfT0JCMjBOMVlFNzNRdzJNWmxrcXNZeEtBMllRLXV6VUpUZkVqQXdfYVI5S2EtRWhWM3o3ZmxjUFNKbGZsRHhuRHNKYXF5VWl4c0pDSlp5WTNmTi0tNGZPd1VzY0hxMlJqblROYUxOR0ZFZnN2UlJEYnk1VWJZWmJyVGNEdnJOQUpBNWx4SXE4T1cxS0ZNZGZMYkxEU3ZHbVhvOW9LWEN1MTgtY1RUZUJLWGpyX054cWk1SFZBWThTd1MwdlEwb2ZxNGdVUjZlTG5hSVk?oc=5"
  },
+ "99be2dedb09a": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "99be2dedb09a",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "中国官网已改，销售称2-6周内完成开通准备，特斯拉FSD真入华了？",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BYzBTS0JlYTBBTS1qWEEzdVE1VDNOd2NSQVJFaVB6VDAwZHhabWFZdVZvcGpQRXljVTFEajZYcGRiNjBOUFotZ05nQ1pjTjlyaEdNUVlwaVRTTk0?oc=5"
+ },
  "99c914f471a4": {
   "company": "Waymo",
   "date": "2026-10-16",
@@ -72583,6 +73636,15 @@
   "source": "新浪网",
   "title": "理想ONE 2021款还值得买吗？新车停售二手9万起，3个维度说透+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45NGJsem5sNkZYWGV1Mmc4TFdsLWMxTDdiMWlvcGlXa2xmMjZqSDNCLXM0OS1lODZhQmU5d1R4Qm5zUHJpamlSYjNmdXBYRXdTdGNsbF9ib05GLVRKeEI4?oc=5"
+ },
+ "9a8020bc9293": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "9a8020bc9293",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "小鹏MONA L05现身，外观漂亮，轴距2940mm，五座布局，中型SUV",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56eEgyai1xWU9yYnYxM1UxZC1keDRrUTFFUkhzMkVZS3VuMk9oVURkMnQ0d0JmRkF4VFVfYUJWekhEZjFSNUw2QlVQb1Z0TmtwblVXVjc5dERvWUw0Vnc?oc=5"
  },
  "9a80fa9a1f7f": {
   "company": "Zoox",
@@ -73133,6 +74195,15 @@
   "title": "Analysts Question Tesla’s Valuation as Robotaxi and Optimus Face Hurdles",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kcnFRM0tQZXo1OHBubG8yVFNuQkYxdVltQkFzYTlmckVoZS03VV9peTVtT1d1SXN2XzBhbjY2VjU5NTJNbks3NURXTEhFTllFV2tCeXBMTy0?oc=5"
  },
+ "9bfc622b824a": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "9bfc622b824a",
+  "kind": "news",
+  "source": "Yahoo Finance",
+  "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEc5M3JEWFdRc3REMUx5dHBOaWdjcjEyMER6ZDgzWFkzZEo3YmMzM2trSWJTaUNNSFZKbUdrWV93RUdwVk1iVTB4MU9lY25rS3NYaWN1YnpyX2d2VkFMVGptSXRtWmZDV3dyS0Rlakhyb0kzbnQ4dl9RdjNzMEs2TGhOODluV1FRcnkzelJsRzRlMHZHRWc?oc=5"
+ },
  "9c05d10a13b1": {
   "company": "Mobileye",
   "date": "2026-09-28",
@@ -73159,6 +74230,15 @@
   "source": "BigGo Finance",
   "title": "Zunjie V800 brake pedal bracket fracture video goes viral; China's JAC Motors hits daily limit down",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYkt6STJZMGdXS05qX3RRMC1mNTg4bW5KMjA5UmpwMzkxM3hFblJDN2h5aXNGdDZ6aWFOUV94dEdyemNJbE9pbVdMV19nYXhFZktDODQ1elQxdXI0M0FZVzU1bGljYkRGZGxJTmt6NjBBYVV0dkE?oc=5"
+ },
+ "9c0bf65aef85": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-07",
+  "id": "9c0bf65aef85",
+  "kind": "news",
+  "source": "파이낸셜뉴스",
+  "title": "China's Generative AI User Base Tops 700 Million, Adoption Exceeds 50%",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sTl91dkptZHNKVzJjV3N2a3hzRjlDZTdUak1VY3dpSFBsSXFHR3k5dlBNLUlBb0FaXzlQYnBGSHhXVGpzRTRTREhlb0VPcjBjVkNLcE5sdFQ?oc=5"
  },
  "9c14f9ceec81": {
   "company": "Tesla",
@@ -73961,6 +75041,15 @@
   "title": "Waymo Wants 20,000 Robotaxis by the End of 2027—Five Times What It Has Now",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUXR6RTZTcmxpZnhWc0lTeWxsbk9KNGxVUzFrZzdCSE5Gek9OUHFVdnNOdjgwWEJBOV91RE1UT2FtTzJkSGpnU0paN2FxQUU5VnQ4Z2ZQLVVwZ2Q3V3k4LVZqY3JfcXE0MGJIWUZubVdDZXk4UmhPWGxtM0FjRjZBUk1BSEtUY2l4MVdvRS1PbUxVZ28?oc=5"
  },
+ "9d7677b1e6db": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "9d7677b1e6db",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "4款新上市大五座新能源SUV怎么挑？小鹏MONA L05、比亚迪海狮06、乐道L60、深蓝S07逐项对比+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DX1owN0R3ZE41YTV6MjhLUEh0LUlna2kyc0hfYnlqWG1sU1ppcFlFWnVTOGVOUUM1Sk9WZnVoS29PUUJQdWFhM01DcDNMNGN6QmtNMXBZY21GN2RpS0tB?oc=5"
+ },
  "9d7e24a6e8bd": {
   "company": "NIO",
   "date": "2026-11-11",
@@ -73996,6 +75085,15 @@
   "source": "InsideEVs",
   "title": "See How Tesla Tore Down The Model S Factory To Build Robots Instead",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xTkhlWGc5ZzJDSG9WR3QwS3RNN3pGSkR3UVlpM0Z5UFFVUGRhWVBBam96UzVkRGtLNE8zM3NJU20wb1QycWIwTXhKVWdpS3hFN1cwUU9pTTNETThtX0VOWWNpRlMwYU43c0xSdVkyVXBYakhhRVFSOUNjOE9SUQ?oc=5"
+ },
+ "9d93701e61aa": {
+  "company": "NIO",
+  "date": "2026-12-06",
+  "id": "9d93701e61aa",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】120蔚来ES9实战冰雪路天行底盘有神助",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54WE9XQ29kcGhvMVBUZ252N2VKVXVIdWxEeDRpNTdRRlI5bkpjbWRLcWNBVkhVa3Y3WTNnQ3FwTWVSWXhUaXc2YWV3YzJlUlFteFhndEdmclEtbzA?oc=5"
  },
  "9da09003ff78": {
   "company": "XPeng",
@@ -74618,6 +75716,15 @@
   "title": "【视频】理想L7外观，舒适性拉满了",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHcmVhaGhnS01wU0hEQ1dIbUNNYXptTWlTSzNGTjRPWHU1cUZYcU8zLTVpWklhUFRGUUhETVpDdHUtSXRQV3RXb2lGMVZORjl3T1RRUjFqQW9OaVJhQlF1RlBlZERKRC1BMnNv?oc=5"
  },
+ "9f51dcff0469": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "9f51dcff0469",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "理想MEGA Home值得买吗？50.98万纯电MPV 3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aN0RNcTB6NHBUSm0tLTBqbkxUNTVuZ3lvMGlQb2dZbUtZUUpYUHctSkNoMUZDV0dWRlNtaVZxZUVydHlaQWtsN1lYTTVzakJ2WFg1MXpzVW05QXNrU2J3?oc=5"
+ },
  "9f5dd70a6da2": {
   "company": "Tesla",
   "date": "2026-11-28",
@@ -74689,6 +75796,15 @@
   "source": "汽车之家",
   "title": "Robotaxi技术下放！26.98万起的小鹏GX，出行更智能",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13SUtyRmJwZXBRcVM4Q2ZRZFJCQktPZDVvQ0xHeHI0UThoUmVBM3lrZ2FDcVlqVmd6ZHJQNjZCM0FzSVJGUGEtVEoxSjQ3dVlObXItaGRzN2lXOFU?oc=5"
+ },
+ "9f868cdd3e60": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "9f868cdd3e60",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "13.98万起，小鹏MONA L05对比2款新上市纯电大五座SUV，家庭用户怎么选？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YUXNLaGxKVGFMdE5oOTFjR3ZUVWpuWU5SR3ctMWN5dk5GTlBDRzdIOGFhVllTcnBJN3dST1MxVDZLWGljd0w4TFlxLUVGbXNibFI0M01MZEpCUTBqZTdJ?oc=5"
  },
  "9f8e037a0f70": {
   "company": "Tesla",
@@ -76688,6 +77804,15 @@
   "title": "Nvidia, Apple, Microsoft Now Drive 21% of S&P 500: Here’s How Much ETF Investors Own",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1FudTB6d2FnamNIb1lGUTdvLUk4bDg4NWZzdlpWeWw3eGFWM1QxSl9NQ3BGVWdJNDMxUVlxYXNPN2NlZWJobi1OdFluTVIxanZBWGJTVjFnZndQZ3FCV3RseXlOcUFQbmJhUjlFTUwzNFlYekhQMFBZQ2dRSENvOFVMN3hwQ2hMampKWEhnVU1Mb0V3QmtrVlBYNFBZZUp3cTh3bG5lTjF5V3diTWRKNUt4aGNtdmtZcGloaEsxOTZQWEFXZTlGbWVHa3R1Qjg2cDdwTXBR?oc=5"
  },
+ "a3f6a94f21f1": {
+  "company": "Pony.ai",
+  "date": "2026-12-07",
+  "id": "a3f6a94f21f1",
+  "kind": "news",
+  "source": "Electric Cars Report",
+  "title": "Málaga to Launch Bolt and Pony.ai Autonomous Robotaxi Service in 2027",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbm1rQTJwbmtEU3RTWWxMTTdGeHNPN2hTRUd0MDJsNlU5SEpGOGwzZW94UHF1bGtvNWJwaW8xVGZ1VHlRZC02enNvN2NnRFZHb0JMTXdCRmVoeGZaaDF4eDZwUUxOQnlCYnVDVlR5ZGhYSXp4RmFVWlV1ZF92TTN4M01qUHRpbG41S0k4MXRCTlowaG8tRFhMemw5Y1FqSFpaU1J2clF1bWpLQ3VPa0E?oc=5"
+ },
  "a3fa1acc0222": {
   "company": "Tesla",
   "date": "2026-11-21",
@@ -76741,6 +77866,15 @@
   "source": "证券时报网",
   "title": "芯片、光通信，集体大涨！原油期货，跌破90美元",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IeE9EbG1LNEJWX3k2SUFkQkpRb0tIRDdqOGRCbUNFZlFBZ3JMQXBGcV9TNUl6bVNFZDltZG1PdlQ1bXI2UWFZei1WdEVOTHo1NFdVdlZGR1J0TDA2?oc=5"
+ },
+ "a41de94e45f2": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "a41de94e45f2",
+  "kind": "news",
+  "source": "BigGo Finance",
+  "title": "Guangzhou Auto Show Reflects Multilayered Chinese Market as Japanese Automakers Play Catch-Up",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBncnJDQWpTTlowNXZWNHBzUHpURXlWRy14QjBGQ0RKcW9GMTNqNGM4bk1GU3J6b1JvYWhzOUFBb1NBbGNGcmtLTEk4eGRXUlRzNkVSSjgxVVRrTTdEdWQwclpCYXhtcURnVXBOWFJ0aTZadDNTeEE?oc=5"
  },
  "a425b9fa200e": {
   "company": "NVIDIA",
@@ -76939,6 +78073,15 @@
   "source": "电子工程专辑EE Times China",
   "title": "深度丨“预言家”李彦宏预判AI下一幕：智能组织适配AI生产力的生产关系",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LV09fNTR5UVNLRWZpQVVWQUVsLVhaSVpRcUg2Sy1JLUNuS2t0aUp0Z19mblJGMmlHb1hjNkFYVmxZSWFuLU5aUlk4NkQ3SEFlZTRj?oc=5"
+ },
+ "a47522e74c55": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "a47522e74c55",
+  "kind": "news",
+  "source": "NeoTeo",
+  "title": "Tesla Robotaxi Austin expansion: suburbs and map",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmxIa1RXMlUtRzc4SmFpYkhiRmxuVUl6R210Wk5xenNKWVFORndJTVpzN2Z0OXpzU3M0ZVpvQlg0ZFJjbTB0VTQwb0xWSS1qVEthdlNJU0dka3hxeVVUd0pXM3RTdWQ3TkVNZmREZ3M5WEpORUlPY2NESWNFZUdHQVhNRUFqYk11UUFnMTI2SjFreWd6NTMxdnZlQ0ZSMDgy?oc=5"
  },
  "a476420919be": {
   "company": "Tesla",
@@ -77237,6 +78380,15 @@
   "title": "ARCFOX无人德士亮相APEC Level 4智驾技术领先",
   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNMndjc29VdjRSbUNTY1RvdGoxdzdDRFlWem42UGVTTXhORlBVNmlEbmpjYVlRaUtMSUEwOThoNUE0LWh5T2xia2ZYakVjMVZ4dzdnUzNCTms3TWdHd2ltOUwtbmRGY2pFWkJ3WmUwdlIwRXYzcnNWZ0JnMGlvQ1BkZDN1RjJBSW1GZXh6SFdfLXJ1dUU3QnRHeDlUWW5zRFc0TFdJVldSV0hiMDN6ZXZSY1JpQ2RxU1RuMnRORmJKWWNMZ29lX3ozd1REcTU2dGtXZlFRMWtiTnRrT0xFRnA0eU1UZVpkTnhDWElObFlaRG5taWVpdm9hYm1wSTFqUzlLTUFoQ3JPWkpxeEN6azRZWnVPUTVfWmFOZUZfbnZ5WkZLVEI5d3luMi1nRXRYR0tzRjBmU2hpeUZCSGM?oc=5"
  },
+ "a4fff976493f": {
+  "company": "Waymo",
+  "date": "2026-12-06",
+  "id": "a4fff976493f",
+  "kind": "news",
+  "source": "NewsBreak: Local News & Alerts",
+  "title": "Waymo Selects AMD to Power Its Next Generation of Autonomous Driving Technology",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd19qejZ1UzRTNTl6SXBRazdVWlE2T0xsQlQtZUhtOHVOMUl4U2ozNXlxUGs5dTYyeFVDZGUzY0lrUHdEeDVRVXZvcUhXc0RsbmxrWG9UeXQ5RmR5WXFORjB4OTFOLXRhZ0JsQUtycmtvVmEtclBSVEpfSTljZUNhV2QzUGVCQnFVd09CSFphSUlqcjZRMzJ3dVNWTTZYYlZaRVI1Zmx0MjgyVllLMXN3LUt0S3hBeGRRb2VhQzl6V3Q0emxuWjNQUUNDcVBYTGo4aUVmTVdB?oc=5"
+ },
  "a50675450a0a": {
   "company": "Tesla",
   "date": "2026-10-08",
@@ -77272,6 +78424,15 @@
   "source": "手机新浪网",
   "title": "标致、Jeep换脑，Momenta方案上桌",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxTHF3dVhVRG1KNlc2R2ozNTBuOTBCNXhqTHFlNXlGbzFDcFhfNG05SmE1dkpTX2hnTmY2cC1aUnk0SEU3Zi1BTkRFc3poaFFlWEVXeHUyV09ySl8xaDVnU25maS0xQWk3QzJtSTI0N09MeEZtclNWYWY3NzdyZw?oc=5"
+ },
+ "a51eea35d4c8": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "a51eea35d4c8",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "6.4万买个L2？特斯拉FSD在华推送了，但这3个真相有点扎心！",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZTnN4aVJpR2FBeFBqc19KdlJ3TzU0VF95SV85dWpZa29KQkI3YWhfLTRXNHItd29lZkpnUG5RMmJ2aDUyS3RYendydHVBV3RPZk5tMkVPdjFlQW8?oc=5"
  },
  "a521e33c12d8": {
   "company": "Tesla",
@@ -77939,6 +79100,15 @@
   "title": "Tesla Software Update 2026.38.5.6: FSD v14.3.12 [2026]",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEI1VXRycXNwVEJ0WVJQM3dYTGthd0dFYnhZYVliQ0hDV2duRWlKbDYxaUsydzBCc3JpNkNydU10aHhMdm0wZllvMi0yWXdfa1pKU0gzSmpSTEQ5Vnd5X2tRc3JRN2VDai11LVZKYWEtVE5JZldSZVFCME10WUlXdS0telVHRmZzV3c?oc=5"
  },
+ "a6619f08f3b0": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "a6619f08f3b0",
+  "kind": "news",
+  "source": "Limapagi",
+  "title": "Waymo Recalls 4488 Robotaxis Over Freeway Safety Risks",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NT0ZVRFB3RldLblJRT1NJMmpaMnZzQ1dPMDJBZjAwbFE4RS1jZzlGeFJhUHhPR2pJZVJvMEZXUFg0Q0lZTHpzdVpFM1h2RTRJa3hxOVdZMDhrNHpYc0ZVR01YYTJQc0k?oc=5"
+ },
  "a663fc60d3c3": {
   "company": "NIO",
   "date": "2026-09-25",
@@ -78119,6 +79289,15 @@
   "title": "【视频】6万买手动CX-30，配置寒酸却让车主直呼真香？",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GVDNzRGxtRjd1NldONjNGX3hQRFFlZWZPQ3pLRnByU1Y0ek8yMUVLOTEwMUl3WUl2Qk1od2pMN3hIbXd2X25uU2h6b3p1eGVBc3QxU0xmbEtieHhwenFwRmtMNEt6N3FQTnc?oc=5"
  },
+ "a6a6f5883511": {
+  "company": "Wayve",
+  "date": "2026-12-07",
+  "id": "a6a6f5883511",
+  "kind": "news",
+  "source": "The Lufkin Daily News",
+  "title": "FILE PHOTO: Wayve demo highlights UK push as countries vie for autonomous vehicle industry gains",
+  "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQLVdQejAybWRHTURHT2RHMU81dkx2YUVqemxuT1pqWVd1dXR4cTdSalpyLWdVQ3NaWGlkdG1aaU4wUjJpQzN3NF9mUEkzSHlTU2szUENxZmVGMmNsVVZaaUVMMTJBNTFaUTl6RllFcEJvaHlwdDg0Mk9QS0VrdXVFTFlsSURjZzRFb0xzSER6WEhEVzBQN0xrTkNjQnJQUjhRLXY3eGZSUXF2N0xycENPMS10WUs3YzFMLVlDTXJqMnZXcFMzRmg5MThYVFFCakVxcF9ROGlqUmZ1LTVHaWRDclNJZUd5QnBRR2lmNE4tZlpTMEQyUlNPOXdSQUw3THV0MGgyclBCMUFqVWJ1WlNwVDFjLVU4aGlmWXRGVjZR?oc=5"
+ },
  "a6a73760be7e": {
   "company": "Horizon Robotics",
   "date": "2026-10-01",
@@ -78181,6 +79360,15 @@
   "source": "新浪网",
   "title": "刷新25万预算清单：小鹏G9L、理想L6、极氪7X与问界M7横评+怎么选",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZ1BmUXBkelFuSE1VRHRoeF9uR0pJN1pFZkFmMVVTWDk2dWRCUW9nRlRwaUNCTUUxREVVaWp4eDhCU1JRdktrbkNYWEk5ZllXS0g3bmYydXBIWkFMWGF4dG9LYWZSZWh6QTlJNDFHZWpZZw?oc=5"
+ },
+ "a6c3df586fbd": {
+  "company": "Momenta",
+  "date": "2026-12-07",
+  "id": "a6c3df586fbd",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】20万内插混还二选一？NX7：智驾和大电池我全要",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QeUZEcFpBOU0zNnFwMzJhNV9DNFJydERYWTc2a0Y5M3pMajRIZVJVMFc3S25hQnVzN3dQdE9pd2VUR2NEejFXdW1NaGM1cWtOYXRjWE5pcFhwaGRxTlpNY2k5Vklwd1laSlJr?oc=5"
  },
  "a6c693bde6a6": {
   "company": "Huawei",
@@ -78379,6 +79567,24 @@
   "source": "Gizmodo",
   "title": "‘It’s Like GTA’: Musk Touts Video Game-Like Update to Tesla FSD",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGRmbnJ4T09sVkdkeXlzVDAxeTNMcEV3U25PTmFUNjVKbVBDeFZianB2dXlQSUpQT2JsYlhBa2oxTklvaU1NUXRSVDhXWGpNQnBXczhfekEzOTRfVTE1d2c0Zk5OMmdTXzY0Mm5kMVI1c3Bpb2J5aHAtaXMyWWNFc19lb2JxQ2Y1bWFxUWdyN05UamZx?oc=5"
+ },
+ "a72a1d9688c9": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "a72a1d9688c9",
+  "kind": "news",
+  "source": "EVWORLD.COM",
+  "title": "Nvidia's China Dilemma: Did America's AI Leadership Accelerate the Rise of XPeng's 750-TOPS Turing Chip?",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcjRpdFhXemk2Z1k3enRkZHhDbnl1SlRqQUU3cmRqeElvZFpDY3VLQ3Y4ZDc3dV9XYXlEYUdTS21VYmNVOEJLWHBYVExjWEtVTU5xMXR3WXVwckVwTzd2RFRXNmUwVXFiSDhsNFRyTHR0ekwtd0txeEo0UjVrU3ZkejZMMzhFSnk1UzN0VWV2XzlVTDhjTDV6S3k3ZDVJT3liY24tcVlybVh2UWpxazNrXzdGVGJpb1ltZ2FEc2RWZEJUMkdSeE9HT0dmVm11Y2hPMUY2TVpTY0FOWTdmdnhRRA?oc=5"
+ },
+ "a72ccb5d44fd": {
+  "company": "Pony.ai",
+  "date": "2026-12-07",
+  "id": "a72ccb5d44fd",
+  "kind": "news",
+  "source": "WKZO",
+  "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa21hRWVVWUF0QmNHby1aNmxkbWYwcGMzdmtCUlhWZm52ZHN4Z3c0ME1SazRXRVFZSzdxWlh6M2ZNTWRoUnhsczdsMW1RRm1rSFlSNUw2SlppREZnMUNJSE5hbDZ0SXdhNXF3OHNrTFpQckE0SE1JU3B3ZFNJdXZJVlVpMlU3akRrejUxc25BeFMtTzl1U3BjZHhqaWVPY2lKV3NuTWJLdzFzS3o1VG5GS3lrR0l1UENqTFhFYmNPMA?oc=5"
  },
  "a7327c34e612": {
   "company": "Huawei",
@@ -78721,6 +79927,15 @@
   "source": "36kr",
   "title": "中国公司全球化周报｜阿里国际站前两季度GMV增速均超20% / 镁伽科技获近2亿美元融资-36氪",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsQTVqMHlBdmNaQkZ4TXQ2VTBSNklrbWhsekU3VFQ4TFhnQm1rNkFiT3YxTDVpUE50bmJQVHVKalVHSXFQeDhaUGFpV1V1Rk0?oc=5"
+ },
+ "a8055294c890": {
+  "company": "Mobileye",
+  "date": "2026-12-06",
+  "id": "a8055294c890",
+  "kind": "news",
+  "source": "TIKR.com",
+  "title": "Musk Says EU-Wide and China FSD Approval Could Come “This Month.” That’s a New Front Against BYD",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHBhUlRKSTRYMDdneklnRlhrREZLWW55NU1pVzF6aFdhX21PUEo3ZXZpRjFDWnNDOWpFdGt2NlNGLTg4bE90Ri1CcEVDYjdvbWppZ3g4THlBMkNaSjc2dTBEckx1TVBTSVJWdU8xb3Z4aHdIYndSQk04OWItZ3hCY01ST3FiVFV6ZEZfYlBudEthUVJvRm10dnFOeGppb3B1N1hPNVB3MGpCTFk0Q1Q2eVJkcU83OFB5Smc?oc=5"
  },
  "a80784f32b52": {
   "company": "NVIDIA",
@@ -81017,6 +82232,15 @@
   "title": "二胎家庭20万预算，理想L6和风云T11哪个好？3个维度说清+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93eUpfaHZ5Xzg4OGZXZm5ybEVjVTYtN29STlFRZnBhTjhvZG1NQXhSQ09aWWNVZEFVZ3ZaYVlTd2w5ZmVkTjNUWWRQM3E0eHdrUllLOUVtSnU2Tl9iU1ZrbzdvdnhPS2JpRXpsdm51bzBadw?oc=5"
  },
+ "ad3e06eaba31": {
+  "company": "Momenta",
+  "date": "2026-12-07",
+  "id": "ad3e06eaba31",
+  "kind": "news",
+  "source": "TradingView",
+  "title": "研报掘金｜华泰证券：首予Momenta“买入”评级及目标价484.13港元",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aWmJSb3Z3OHZhT1hHb2pBV0ZIRUFrN05keUFrdE80YmthbmIxRm9aYlYxaWFUSkxJUmRxalN3R2VBbzFLNkd6WHBiSTltRUxQVWJCblQ2Rk96MnVuLVRmMjg5NWNUelp0a1E?oc=5"
+ },
  "ad51a26ba3f9": {
   "company": "Pony.ai",
   "date": "2026-12-03",
@@ -81611,6 +82835,15 @@
   "title": "神行者8对比理想L8、智己LS8：30万级新能源SUV的全场景实力之争",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkRndWbEFYQmw1c1FhSFVhMVhaeElNc2tueGRrVTVWejQ5ZGdVbWp5X2xvcnlqTmhvZUJlRWs1Um9GLWhFQVFIOXpBcFRVejRUbFlqV1dhOS1NeUNGeWtoTGRzNlNCRGRpOEJPSV9rOEp5UQ?oc=5"
  },
+ "aeb32d5155e1": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "aeb32d5155e1",
+  "kind": "news",
+  "source": "WSJ",
+  "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1c2TFFwM0EwYWFKMHBCNkJYbXlCM24wbmxBSmJjeEtRY1lTWVA1bDQ5UUZGaENsRDFpdWJOWWxqNUpWLW5TNHJQUFY4TGdCSkhZQmZQNE8xRnM1X0JsZTEzM25UMWJJa3dVb0lCSmZDZjV1V09Yb2FqdGxxdmN5ZjRUYnZHMXJ3Yi1BbkJCYw?oc=5"
+ },
  "aeb51df1e9ad": {
   "company": "Zoox",
   "date": "2026-11-20",
@@ -82097,6 +83330,15 @@
   "title": "2026 智驾第一梯队谁才是真王者？五大品牌技术硬刚全解析",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yVWFXRmxKNGVHX3hVbG5QVHhKU2Y3TF9DWUR2TXJfRC1JV2Y4VXR1ZlFBeEljTDZGNDhPdF9kdWlWQTZxc0VrbVJSZ1FhQWhic0FUeTBEUnVYbmM?oc=5"
  },
+ "af8d67faf9e9": {
+  "company": "Waymo",
+  "date": "2026-12-06",
+  "id": "af8d67faf9e9",
+  "kind": "news",
+  "source": "Electric Vehicles",
+  "title": "Tesla, Waymo and Zoox Get Path to Driverless Airport Rides in California",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0RHYnA2cTZXaFNtNmNIVGFVcXVJQkZuQy12Z2tLeHpndGM3NEh3N3dnM3lwZGc1SkZ1cEkzZkhFRzJHcmdTNUpLTGNsVzlwZEZqQ0N3MGcxaWRQSnRfUHlpOElsQXVaZzV2VGJJTFNoN2VucVBIUHlfLWdSZVFnZEEtRE43eFB0T2tkODhEZUpSX3hOSVlXcmxPcjFUOXh4S0NfXzMzc2ZmQQ?oc=5"
+ },
  "af9480d3f353": {
   "company": "NVIDIA",
   "date": "2026-10-25",
@@ -82312,6 +83554,15 @@
   "source": "ManilaShaker",
   "title": "HUAWEI WATCH D3 Priced in PH",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZjVNbkU0akZVeVlBeThVT3h1aWZER1gzX0hwV1lpcDFzamFQSk0tUlhVLVctSFJjV21zc3E0YUhhN25neXU0VFVSNGlFSFlRRHBZa21wV0hYQWNMNHZTbGFQTXo?oc=5"
+ },
+ "afdf49992d07": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "afdf49992d07",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "GAC expands battery swap push in Thailand with goal of 20 stations by mid-2027",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14MWtzMDF0SExfTzJGY0kzUVM0X1pvaXJBekVqamFXZXZLVU5id3kxUTNXYXNXenVISzd3NlFtNkVpTzU5ei1ZbWp4bnJoNVNuXzQyYk1kckZRejdQZHplQ2FoejE5cTRqb1dJeEhHWDc4TDNram12U2dHOA?oc=5"
  },
  "afe4c2b57a84": {
   "company": "Wayve",
@@ -82537,6 +83788,15 @@
   "source": "新浪网",
   "title": "28.99万起全系156项标配，FREELANDER神行者8如何将豪华、智驾与全地形一手包揽？",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00VjgtODRyblJablhaMmxXSk5wMldPRWFFWDdCdE1XR3JtczgycTBKd1hJaldwRmN6LWgxSTRWYnVaMlRvWUlNeUdteTl5ZFJNR0pwc01mZDF4NnoxNFJkaU1CWlRScmx3akZmNXVLekJielhIU3p0M1NnclhrSTA?oc=5"
+ },
+ "b049b180416b": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "b049b180416b",
+  "kind": "news",
+  "source": "BASENOR - Tesla Accessories",
+  "title": "Tesla Begins Rolling Out FSD v15.0.3 to AI4 Vehicles",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFhaUnB3aGJMRUUxUnE2SDZvdFZBYkUtU2EzWFVwanpTdzFYS080S1o0WFFEcW5GTlVRVkU0VzU3cnJZSmtZSEJIaWI3bVJwb3ZKOHAzRXdpbVYzN0N1dVJHYkZuT0lmZTYxMTN4RUR4aENpVk4wV1lFV3owc0drN3lyOE9oR1NzTFRmZU5UZ1o?oc=5"
  },
  "b0562ed1659d": {
   "company": "NIO",
@@ -83141,6 +84401,15 @@
   "title": "Automotive AI Intelligence Brief – November 26, 2026",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnVCQ3pWYnN1MzhXeGtFMTk5R0dEQnFEbnVRbHJCc3MxRzB6dnFVQ3Y5Z2JSNWZwNGZTUl84VWVNTkQ1dkFja3ZkUHNRbmIxX003UGpTZkF4TG0wNHNRSVZxLUQxSG1YVlJWd2JVWEp4NWFXVldfbEI5V0RCWlNVUUF3dzNiNk15QjlWUnlWM0o2UDR1cHM2Qk9GSDBSTWkyVm5vag?oc=5"
  },
+ "b1bcb108b45e": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "b1bcb108b45e",
+  "kind": "news",
+  "source": "36Kr",
+  "title": "Elon Musk Confirms Tesla HW3 Vehicles Will Not Receive FSD Upgrade – Official Scam Admission",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OaFlyYk1HRXd3WEVaSTc1bVlwTkJQdWV1STVFQV9IOFFwWXh0MTF5dklUcXQxRzc4T0RZMnhIWmR4bzhndmxZMVNFbFB1UFU1VEJJ?oc=5"
+ },
  "b1c4b5137b68": {
   "company": "Tesla",
   "date": "2026-10-17",
@@ -83545,6 +84814,15 @@
   "source": "36Kr",
   "title": "VC的钱，正追着智驾“老炮儿”跑",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52WjRJaHIxTVAwdVVKQnVpSUkyUGVzc25RclM5REE4TnRuUUcySVdoSGt4aThERXJZSlZMcFZjem94NUhQa1ZPV0NKWWp6QQ?oc=5"
+ },
+ "b2a1a027259d": {
+  "company": "WeRide",
+  "date": "2026-12-07",
+  "id": "b2a1a027259d",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "Tesla FSD HW3 Refund Push as Robotaxi Tops 10M Miles",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZnJ1Z1J5Z3dhSmgyZE1xa3p0ZFRKcWZ6SUR5RkdZa3BSeWE3S1FlbG1iYk9KWDVPV1I4bTM1dXl0a3FJbXhidkZnOHo1MUtqQjc0bUk5S2dCaU02WUdrUXE5SEloN3pueC1WOHFET1hNcnhHc0FHeHIzMnoyQWZYOU9vX1JGNW9Ob2hqM1ZIaXdTczMzMzRhdmwtOU5Pb1BsZUh5U3dtUQ?oc=5"
  },
  "b2a1e5e7a1ab": {
   "company": "Tesla",
@@ -84023,6 +85301,15 @@
   "title": "Huawei’s car unit joins CATL’s 2,520-station battery swap network",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQjhlaVIxVEk4UHJUeFF0WVA3M1haUElrRWlERWJVTzJGQV9BQnFjWTBXYTRIY2ExMVJKVVhOUUY2MzhvUUdMSHhqNTUxTE52U1ZJZkNhUWgzc3gyZWVIa3dTNXBjREhnbkRzVC1zVVEtYjZxQWxYQW04NHhZc1lHbmN3?oc=5"
  },
+ "b3be63f4595f": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "b3be63f4595f",
+  "kind": "news",
+  "source": "PR Newswire UK",
+  "title": "From Major Cities to Local Culture: Petal Ads Campaign Lifts Chinese Searches for Lombardy by 150%",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcWVQOHpjVXhBbzNGMFVGcFdKMG9zRWNzQTFCMUwtbFhyaldiQVJhREFBWm9zMy1KVzNlX3Y0VUJxOGRFZ1lCOV8xWDFsZ0NxQTc2a1ZoNlhYVWtPTmVYQThmZzI3SzdyVUpPVHhLelBWWUNnbnBNVTJQdnhSRkxneUFQNlQzLTRnV1NuVk5nWlVXYzBwZ3Z6bmFPd0pRWHVURldWU282WmdqeEhZVzdyZWh1OFBSc2dPSmZscHU3SUdlUlJNZk1scmZxQnREMi1laVhZNVhxdzVMUkdWWHpud0h0XzRsWTRpeWc?oc=5"
+ },
  "b3c0adc1b36b": {
   "company": "NVIDIA",
   "date": "2026-11-10",
@@ -84058,6 +85345,24 @@
   "source": "Trucking Dive",
   "title": "Charger Logistics plans to buy 500 autonomous trucks using Aurora’s tech",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWhOSkVpUjdLRXhNN2F3R1B0WnZXcGVvQW1HdmQ0djAtelhnck5TbzVnSGptUWtZRXQ4U0pxdFdrQ0k4LWNTZW5yTm1RSS1WUEdpZUd3dWJCdzJlUjVzMnVrQ2gxR3VVbl81bXgzWWluWml4bzJPTmhYTDZ6Tjc1T0FkQUNMYlRxTEdkM3JRR2tKaXVmWmtsOXBnNzgwZjJoek9TR0d1ZTFGQ3JVSHI1b1FhQQ?oc=5"
+ },
+ "b3cf2bfcf954": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "b3cf2bfcf954",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "2026 Guangzhou Auto Show wraps up, next edition set for November 19-28, 2027",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0U1X1UzRGNSbmpSTUh0WUczX3ZSVlNmS3VVRkdIMFkwV1hhVGVZaVJmeXoyQ2lkV2pFZDlzWGJwMGtOZTBHQ2F3blVyM3RvRzhodmlyZ0lSNjYzcnRkbElxVlh1dTZJd1M2NFBZcFE5VFlEZXU0aWxfNkVvM0Q0QWctYVBrX1ltLWNxVVZmaw?oc=5"
+ },
+ "b3cfaa698d15": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "b3cfaa698d15",
+  "kind": "news",
+  "source": "cwibc.co.id",
+  "title": "California Restricts Waymo Freeway Operations Over Safety Risks",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OY2xGZ09YLURaOWd0bUgtS28zMmdfQm55cWRnWVFkVmZTeWVtY3BvMHhTSTBhYi1qV3FQRm9xNlRXYTVGLWpTZE1WZlA0VkNIQ3lrS3NBMFlSUnRKMC1vendEQ3FmRndzWllkYw?oc=5"
  },
  "b3d71468574d": {
   "company": "DeepRoute.ai",
@@ -84986,6 +86291,15 @@
   "title": "不到30万选带华为智驾SUV，奕境X9、问界M7、阿维塔07三车横评怎么选+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PZTIxWURHOHd6NzZGamVtOUZtOVB1WFNXeW02ZXROYUpuNDFvTm02a1BMOW0xMDAwRlRMOE5QNUFfT05rU2E1QmtSWXowSFlENi10RmctVmN1SkZqOG1V?oc=5"
  },
+ "b61838a775ee": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "b61838a775ee",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "蔚来ES6新款2026值得买吗？33.8万起BaaS仅23万，3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10UmVXVGNzZ05FOXdnckVQdTkweDRiQXBwSWFWSjMxU0owVTJOZVM5ZDhjR2t6MTZOY2ktZWtTeTVIVS1vSzRFbUE3alA2dWFCa1dTUzBJTHd2Q1BWMDVz?oc=5"
+ },
  "b622549b4bbe": {
   "company": "Waymo",
   "date": "2026-11-09",
@@ -85210,6 +86524,15 @@
   "source": "Aju Press",
   "title": "Korea could be physical AIs Taiwan, Nvidia Korea chief says",
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0ydkRmQjRBNVBsQlZuQnhJc3hMNm53aTE3OWRDTWYwb3VGRFY4WDVCa281a3l1bnJJX29IUWdrOUR1dk4wZzQ0d0VQSEJZMDlScUJvV0dDRdIBV0FVX3lxTE0ydkRmQjRBNVBsQlZuQnhJc3hMNm53aTE3OWRDTWYwb3VGRFY4WDVCa281a3l1bnJJX29IUWdrOUR1dk4wZzQ0d0VQSEJZMDlScUJvV0dDRQ?oc=5"
+ },
+ "b6916216e7e4": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "b6916216e7e4",
+  "kind": "news",
+  "source": "Traders Union",
+  "title": "National security issues may drive focus on Nvidia and its CEO, Michael Kao warns",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXVtSEFMYWxnb2lwS1pHMzVVZnpIN2t5eVk1OTBqM3VwYVZnY09jdGMyWkhjOXVhTDhlVVl0WHhzQ0NmT3FtWHVETXVCeG0waUhxbzRFMUd5LWt1UGlvOWtBbzZaQ1BIakhYajgwa0dMVDR3Zzc1S1JKcjE0VUNvTUhDdS1rYnVvWnRyVXUyRQ?oc=5"
  },
  "b694859f4a0c": {
   "company": "Momenta",
@@ -86894,6 +88217,15 @@
   "title": "Mercedes Expands Nvidia Partnership on Autonomous Driving, Building Next-Gen OS With Level 4 and Robo-Limousines in Sight",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTWFNJNUpkMUhuY05Ra1JGTEM4NEd1YXZDc3ZPRlN2eHQ4ZmJVRmpILS16dVpDYzg1ZTlmYXhuOURmeXpDdkhFV1dNeElLSWRwa1Z1M0VmWGVHaWlIM0drS3pHWFRna09QNzZ3TGFfYWtXamZMc0E?oc=5"
  },
+ "ba97c3b2e3e1": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "ba97c3b2e3e1",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "13.98万起的小鹏MONA L05领衔，2026三款大五座新能源SUV谁更懂年轻家庭？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwTzI2elVhc09KLVpWRi1XWTVoODBXbmdtSVNYbEZ2clhRQXViUFI0V2Nad2IycUtKWWloREhDclVrV3J3dkdsRUt5UjhVRkw5OWVNQVdzNGpoT2U5eVFJ?oc=5"
+ },
  "baa8275c6df6": {
   "company": "Waymo",
   "date": "2026-12-04",
@@ -87109,6 +88441,15 @@
   "source": "手机新浪网",
   "title": "30万级家庭SUV全能之争：理想L8、问界M7、神行者8谁更无界？",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13bnR1Y0RmNGE4NDNqbW16dWxqaWgwWkNqaGVkRGRRcHdqdS14am9pd3FTeEpodExXY1JEZHJrZkx4dHZFeG51YU9QdXNFeXpTbTBmQkd3VDF5SHNQR1poV3pFdU1pWERLTjZQYm8ybkpnQQ?oc=5"
+ },
+ "bb45c8bcf5ab": {
+  "company": "WeRide",
+  "date": "2026-12-07",
+  "id": "bb45c8bcf5ab",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "特斯拉FSD 入华后，国产车挑战同款“智驾纽北”路线|埃安Ray7|工业和信息化部|文远知行|特斯拉|智能驾驶_新浪新闻",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUlpNZ01EZjNjUkVGMjhHQkhuU0RqUVlfVGZWeUNUOTBWakpzdkJsdXlESnNKaXRsQWs2aTlwb2ZPcWM4NmN0OU1JeE1ramlzNmxGSnEwTjNndnFUTTQtQnZqaw?oc=5"
  },
  "bb4805f4da2f": {
   "company": "DeepRoute.ai",
@@ -88010,6 +89351,15 @@
   "title": "四款搭载华为乾崑智驾的新款SUV深度横评：从ADS版本到激光雷达，谁把“全系标配”做到了底？",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmdjgxSlkzMUNDeEJ1NExiSXhoS2ZacjB3eUpldkVZbEhtWDgwTmhRLXF5bXV0S1NiemEtQ1hvUUJXNDRjNm9FOHo0Z21aZkFxZmo5bkk3Z2dpMnVmUHA4?oc=5"
  },
+ "bd6e1cb7b7eb": {
+  "company": "Li Auto",
+  "date": "2026-12-07",
+  "id": "bd6e1cb7b7eb",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "理想ONE 2020款增程6座版还值吗？3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZEQzcTA5enRkVnlvQ3pEblY5RjB6em5DTmdKSlRwMnk4VUlXRlhBbFdjNm9MM0tod3V0RldpODdxMjRKUUpoU2NnSDVtVDRhd1c4UFl1Q0ZJNUQ5VDJB?oc=5"
+ },
  "bd6ebb653b99": {
   "company": "Li Auto",
   "date": "2026-10-22",
@@ -88478,6 +89828,15 @@
   "title": "405 KZN homes get a head start on fibre, with a catch",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlNrel9sUjhKa0YtVkE2bGRnNnowV2tTaGRrRTI5QnpqVnN6NlY1T2VQa1VJOGtHNE11UlVmMW1KOUx6UF9PMUhCYXZLcVRGYU9tNU54U3M2eEJEb2JRRmEwVEZoSmp1ejFtd0R0eGhWVmk2UWNPbVkxaGhHd1VLaDFETQ?oc=5"
  },
+ "be3b5f0cb416": {
+  "company": "Li Auto",
+  "date": "2026-12-07",
+  "id": "be3b5f0cb416",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "15万级带按摩座椅的大五座SUV怎么挑？3款新能源车型横评+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhWmpTNkhNY1VMcjVoUS1Kc3B6a1VGc0JNZ0lCYXZySS16bUZuTkg5RlpBZEdoSEpVQVIwemE5VUwxTkMtaUxodkVScjlFV05nWU43czllMk1iLVlPUGFZ?oc=5"
+ },
  "be3de72316ad": {
   "company": "Tesla",
   "date": "2026-09-22",
@@ -88594,6 +89953,15 @@
   "source": "Simply Wall Street",
   "title": "Asian Growth Companies With Strong Insider Ownership",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbmZlSUEyX0MwLTRiYUVTYy1qMmZkN1NmNTB6b3VnOU1hS1ljOWx6a3N4NDFmSENvNUtTNWhOUXhqcnRoVDVBYk9nLUlnVjdTNkhJb0RNaG45d0hkMjUtdmpLM3RDY0pMVy11NFh5ZzRZeENDWHFqUU80OXpEc1JtZzY3OHI0SHpnV3lzLUNTVzNnZFRmWkJfUWR3S2NZckVVdXFyWnAtbHFyd3FpU2xLOUFWUmZhdm9NQks5bkFDX2swZm10enppSXd2QTREZS1VTE1sSDlqYkFFd9IB3wFBVV95cUxOQWhqWVF5UGt2Mk1XaVB1eTFzcjJYSzBMenk0VUFpLWl4em0zdTZWaGlpZ2hmX1JaLTMtZy1sUENhN2FPeGxXdmVqdENMc1l5UGxJYS1SZHhhTmZIVS1uVkJfVS1HdjFnM1NVUV9qTmZHaXRUSkVmOEZ1dWdmQzIzNDRuWDg0U1c3QU5rdlduS3gza0hVQTdTNTJON1ZjNXdXZUxnbDZGam9zYlNFQVpjek9WdnRUbkQ0cVNxR0k1OFJJeFo4YmRWSTZvUkdnbzlmQ01xTFFuOHI2VV9Ja204?oc=5"
+ },
+ "be6d4797f4c6": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "be6d4797f4c6",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "15万级大五座新能源SUV怎么选？小鹏MONA L05、零跑C11、深蓝S07三车横评，空间与智驾谁更懂全家出行+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wb1hXVnhoX1NzYkgwdkFmZXVSdmdtVnJuVV8tNG90SUE5bzNiSExmcGNhQkhobUlHWmFSY01TYnNGdEI0OTBFYklGcms5WXdQamZUSkVqclpxem0xY0JZ?oc=5"
  },
  "be6e5dc24b9a": {
   "company": "Tesla",
@@ -90746,6 +92114,15 @@
   "title": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5"
  },
+ "c2b2d353920c": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "c2b2d353920c",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "特斯拉FSD买断多少钱？2026年停售倒计时，3笔账算清该买还是该订+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02eWF6cDA0RV9YWTR6WWt5a01yODNFazRhZEtyLU9TRmJpamZLTjh4RmVwTUp2dzNxTC1WZHI1ek95cXd1M3Nlc0hPc3FoMVJQdy1wYkFmeXdnT1pOMHRB?oc=5"
+ },
  "c2b3dd9bb0a0": {
   "company": "Momenta",
   "date": "2026-09-26",
@@ -90844,6 +92221,15 @@
   "source": "汽车之家",
   "title": "【视频】Momenta R7 +豆包AI，这是一部全智全能的凯迪拉克XT5 PHEV",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CRkpOVWc3bUZpV001Nzk0Z3hnbmZvVTJpaWt4VFBqNVZMekhPa3RVWVVDcVZVYWVuTmVtYzV1b0RlbkxZU0Y2SG5rY0pEUXpUaDBNZkF3aVpMWXM?oc=5"
+ },
+ "c2f5a6c106d2": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "c2f5a6c106d2",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "15万级就有14点按摩？3款大五座新能源SUV座椅横评+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9icjNBXzJ6NGpIV0Y3NThFek9nRHQ0QnRNWmZzcTlFZ2x1ZVZTcXFORUJadi1IZU5wa3V2Yk5hSU1RaWV5QjVZT0FfQzE2aHR1VVdUUWlRY2NCNVRpMWVn?oc=5"
  },
  "c2f6773910e7": {
   "company": "NIO",
@@ -93527,6 +94913,15 @@
   "title": "Humble Robotics founder Eyal Cohen: self-driving trucks should be built without a driver's cab, and regulation is the real brake",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ka3h4UEdFT2dGcnpXZlYyYlNBUXRnNlQwa2lzaTFCWDNETHRnNDBLM2tkS3NBSmNRSkZ5ZE9qZzJtTTVULWMzbVRfd2ZDVHFsY3pjWnFMZFp3U1U?oc=5"
  },
+ "c8d7ef2e37cc": {
+  "company": "WeRide",
+  "date": "2026-12-07",
+  "id": "c8d7ef2e37cc",
+  "kind": "news",
+  "source": "Yahoo Finance Singapore",
+  "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORnhfcUdodmFRZG1vNjRuMVRyU0s2VEZFYTVOam1rV2w2Vmcta21ueVpOck1RRHZnUTBLaUljVGRIX2tXVjVZU0VhZUFMTkdVN3VkR0Rzc1dXWklzUVBMdTJGSzkxWnV2Q25fTUpRVFlkaDlfMlRLVi1sQzZtSmJCUURfUm82a0U?oc=5"
+ },
  "c8d8e1a46be3": {
   "company": "WeRide",
   "date": "2026-10-27",
@@ -93616,6 +95011,15 @@
   "source": "Top Gear",
   "title": "Xpeng L03 Driving, Engines & Performance",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nSXNyeTFFNlQ5NjdxWUIxU29TcXp5VnVMMlRoWGJBM1VMU3NpU2F1MGhVZmdST3MyaDg2Q0tUbW5ZeV9rd0RGZmtsVExJNmpLdWptcG84QjF5bjBWUXdfUHlLOA?oc=5"
+ },
+ "c8fa3a23cc7f": {
+  "company": "NVIDIA",
+  "date": "2026-12-07",
+  "id": "c8fa3a23cc7f",
+  "kind": "news",
+  "source": "News Channel 3-12",
+  "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQalgzbjJXRFNUWkdBbno4STQyMm5tZHdfcTktbERneDhoRFdnX2N1enJkTWNGTFIwdEdGMnBNeUtBRTExclo4S0NfMjBGUDNBbC16dEZSeE5LSmR2amxzMkcwX3dfTXJSc05QRWV0dXZQVHE1U2VFT3p5MXQzT1M2SmpZemwyTWxEOWZ3cjhwS29vMnJYcExEMTMtR2xkSnhEUTB2TTJaQldWUTFiNXRUSGFKcFREMXpyRlFCVVcxUGZvRGlOVFFFaVlIOVBGekZ5RGp6d3JsVzNSbTBjNEtRZGNHVGgyc29DSjlBYWwxU1VwcUprRzUxRVNWU3Q?oc=5"
  },
  "c8ff957d7c3c": {
   "company": "NVIDIA",
@@ -93805,6 +95209,15 @@
   "source": "新浪网",
   "title": "小鹏MONA L05领衔4款五座新能源SUV：近4.9米车身+87%得房率，年轻造型与大空间真能兼得？+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBReTRBWm81Z2JlN2Rmb2dGNzAxa215aDZKU3hnZ3dEaXJxbGxmRE9VWjVtTDNZYXl3SUFaTU5YU0lVc0R0cWVDSUZ5YmtEajdUc3AxM1JvUW5LQUQyUE1j?oc=5"
+ },
+ "c976130907f8": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "c976130907f8",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "智能车机评测：2026款理想L9 Livis",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XMjlGaTROSmNJeEpMZ18wNXBQYU5lLTUxaFAzaHVNMTVvWnZLSlpGLVVvbzZGOFZpWGZiNHIzZTRuU2N2WlhSUnAyLVpjMWp2VHhXRUd0UE1JQ1Q3eHc?oc=5"
  },
  "c9761fbf3e2e": {
   "company": "WeRide",
@@ -94228,6 +95641,15 @@
   "source": "TweakTown",
   "title": "NVIDIA GeForce hotfix driver 621.35 fixes bug that can noticeably reduce SSD lifespans",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUXpJLXJtZDN2eS1qdFI1RTRORWtRd2JydThzM3FFZlRnYjQ5QTJKSThISmJmd01uR1Y4T1JleGdPX0tUOGhzc3NLQk5JTzVZMUtOb0FOUVZHWGJJVkJfRWxRN2V4cVBuNUlFTGI4QzBBbUIxTjhoWHRhZ2cyT08tVmhRZkxZRUFFa19MaEFvZXExTXp0Nzdkdnd3S09qakUxZTF0RzRKb0VQbHJJOXFzekZEcDE1RHJaVEdpRUVvdjUzT2VCNGZFaF80eEhVYV9P?oc=5"
+ },
+ "ca4bedcfc2de": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "ca4bedcfc2de",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "问界M6参数配置全解读：23.98万起的华为智驾SUV，8个版本怎么选？+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9waEhqY2VVMXpxNGFOSkZWQWhmTGtjZG4xdXBEbE1ibkxybjlVV1hKUWhPWnFWVlpxR1o4SHpfR2UzWXNjSVN5eWg4NGl3V1liTXpIMVBWTFRnVFNGcWlJ?oc=5"
  },
  "ca4d3757d352": {
   "company": "Huawei",
@@ -95111,6 +96533,15 @@
   "title": "Nvidia GeForce hotfix 621.35 fixes SSD write bug",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1NXaUl1d2JRNHFRek1LTl9PcjUtU3RyblVSV2h4OWRBbVFNQm5RNk5BUFlZS28yWlA1T3daU2d6a1RFN0JRMWU2OWVYejdFLUxvaVhRekliT2xCQzRtMjdZSW5VRkI0NVd0NjN2QmVzaHk3dkpQN0FBOFRKQXlOQTc1MUsxX1RZVmtSSHNrR0s?oc=5"
  },
+ "cbe19e266a1b": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "cbe19e266a1b",
+  "kind": "news",
+  "source": "AsiaOne",
+  "title": "Xpeng's X-factor: Tech first, car later, Lifestyle News",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tbzdWRlYwQ1JFSndET2N6d3JJa0p4dnBXa3VOZmlTOW9JMDVINTYweG1pRUhBUWppVl9qWjNtQmc1ZzdLUXFIaHJVZVBjZTI2MkkzaWF6cFBlaE9CQ3dxYlQ1TTRMZHNScVRzblVtbzBfTlJfNC1sX3dR?oc=5"
+ },
  "cbe1bea06481": {
   "company": "WeRide",
   "date": "2026-10-29",
@@ -95137,6 +96568,15 @@
   "source": "汽车之家",
   "title": "【视频】26年小鹏G9MAX725续航",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84MFpDYUFjNTJXbExTZjZqenFqVUFZWWo1dzQ3WWk0NEY5a0NmT29wZE9WazJjQzc4bkFpclFvR2s4TXJwZmJpUFp5OVg4ck5vaGF0VExNT1pwSEk?oc=5"
+ },
+ "cbe80b719829": {
+  "company": "Motional",
+  "date": "2026-12-06",
+  "id": "cbe80b719829",
+  "kind": "news",
+  "source": "TechCrunch",
+  "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbFFWUGtjeUl0OThWRDdIQm4zZUpKTkZTQWZwOVJreGFJenlWWEhObnlaQ09HWmxGSC1NaWZVYzU2QnY4bnVQeGJmSXNENWlzQ2taNThzSXl1RC15RVZDTjdpeHRqVWh3Tk5kRnBPZzFHYnA5OUxlY3gya3ktU3FyOVNSX2EyZDVQOW4tQmZOQWhWQ3pRTDNaY1NMQzhoVV9Za3RGVlQzdm9hUGZxcEd4TDFnRzZESTM3?oc=5"
  },
  "cbe94493204a": {
   "company": "XPeng",
@@ -95840,6 +97280,15 @@
   "title": "Driverless big rigs have already hit US roads but three challenges are slowing expansion",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjJkQXNtU0ppVFk3bW44X1VzZEV5SV9UTUpfTWw5WVZPOUpfUHZjRl9ULXNQdFNBeGQ1ekVxbzNSVVhpMkRMSUFwb282NXR1R0lMaFBSMTJDczVwZHZvYjhPc0FrUnE3Tkk5NHVCVzNrdEN4WFVnd2tZWXpfTmJwZURicjFVaXhZZmZpZE1JdWVfR3VyVnBIemtWTnN2c3pzNVpxRG93TE1FTmNKZFE?oc=5"
  },
+ "cd0f9c2bf9bb": {
+  "company": "Wayve",
+  "date": "2026-12-07",
+  "id": "cd0f9c2bf9bb",
+  "kind": "news",
+  "source": "Macon Telegraph",
+  "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPc1BuRkxib1VvSTdmREg4eFhUOEtLOGFyTGIxN0NkSkNIeGlMZFV1eXpVOGlQM2I3UU1qTXYtWTAyZVJEamlxa2R1cUV3MDUyYVVzTVlCa09EaldWNUVqVUpXR0tCaUxG?oc=5"
+ },
  "cd136adfbb02": {
   "company": "XPeng",
   "date": "2026-09-18",
@@ -96461,6 +97910,15 @@
   "title": "中国智能驾驶四大核心供应商竞争态势深度解析",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GQkRrdUlZa0R2dHdYVFZGY2VJc01CVmI5eHNaU0xkZGtTM0NVRkxuQS1mYUEzVkgxNEVzV1IxRzkxX1d3bDQzQ2IwYnRUb0NZWUlVZjNBXzJVZ00?oc=5"
  },
+ "ce4f95b0e0a9": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "ce4f95b0e0a9",
+  "kind": "news",
+  "source": "shattered.io",
+  "title": "XPENG Turing Chip: 750 TOPS and Nvidia's China Lead",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQUg4TE44VGRCajhqOUh0d3NxSUwwU2UtQmpYUVlybG5BMUx2LU1jY0Qxd1ZIckUtZ2RHY0JMNU1HcTZSU01lNFRWOVhnUDdiVXpnOGZYeDItZ09yYzdDZHE1SjdWUjZscUhVcWRoNElsRXVCWHVhVlMxLV9mb0Rycg?oc=5"
+ },
  "ce5426447a25": {
   "company": "Huawei",
   "date": "2026-11-25",
@@ -96911,6 +98369,15 @@
   "title": "2027款蔚来ET5T值等吗？5米瓦罐+三激光雷达，3个维度说透+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jcW93V1FZOF9KQUpYSWR6V1dZQ1VjbEZKUkphY2pDdW9NSmEtdVIxb1VqdzNncFVXWF81WjJYWXFMWnBMSnF2c054blBjby1sZWtHZG1qbGdwc0JKcXBz?oc=5"
  },
+ "cf8b0217aba6": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "cf8b0217aba6",
+  "kind": "news",
+  "source": "Globes - Israel Business News",
+  "title": "Japanese cars post biggest Israel sales drop in a decade",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObFkyQXNISV9xN1RYQXg5TVowYnJkLWh3cGk2WlctT0NSbXdjY2pxNjZGQV9TS2FBR19GME1sNEI0cWo1OEs0X1FTZHZDbWF2S0hCeXRSTTlDS0tKdVozRS0zVHdFYjNUcUc3ZE5lc1lFeFFicTV3MTMxcTdiNldLb0FOSjFUN0pBaTNKa1djdlVNMi0xVWoyMk5tT0xKWEY4alFNdg?oc=5"
+ },
  "cf959f7240b9": {
   "company": "Huawei",
   "date": "2026-12-05",
@@ -97342,6 +98809,15 @@
   "source": "手机新浪网",
   "title": "小鹏GX 2026款智能旗舰值得买吗？全系图灵AI芯片+5C快充，3个维度说清+FAQ",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5N0VFS2pGc1JkQ1VWNVZFSU03c2RqQjNGN1VPVnFNYi1wYmlnckRjbF9xRnM4Wm4zckJXd05FZ2Y4RDh1aWxfNzRObkdJWkplU2tSdnpJS0k3VWF6TnF1NmhGbDhNTmdRdTQ5dnpwVEdCelZHOEVkZzVyMzZ1N2s?oc=5"
+ },
+ "d082fc1afcb8": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "d082fc1afcb8",
+  "kind": "news",
+  "source": "36Kr",
+  "title": "Can Delayed Tesla FSD Disrupt China's Auto Market? Key Impacts & Market Outlook",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zYnJoX1I4ZEl4eUhhVWZVSGRqanVjWGMyWUdXT1Ytd01vbTl4LXRKMlplSjAxUWpfZE40dVR0NW5EUWNWTV9abXlTSy1yc2RVT09V?oc=5"
  },
  "d08785f8d470": {
   "company": "Huawei",
@@ -99611,6 +101087,15 @@
   "title": "综合1602km+可加92号油：小鹏G9L与4款热门车长途横评+FAQ",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRdFQzOC1nS0cyNHI5T2VZNjZwdmJBbUY1QlFjZUxzUVlxc1VLVC1WbllvRm53T2F0UDl3ZWpDZC05RlN6UVA5VG5SczhLd3RIbkwtVFJXZDMtWUdydUxV?oc=5"
  },
+ "d58b3efe224a": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "d58b3efe224a",
+  "kind": "news",
+  "source": "The Australian",
+  "title": "‘Special’: China’s Elon Musk’s big Aus promise",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZDlGLUdBanp1ZDNDYkpvbEZqRjQ2RHJRZlNsTHlSTFJMa1p2LTAwb1RIc1AtcE9TdjFVaThKN2s1aVdrQ1lEekxoUjZ2ODNuS0tBM2xVdlFlbVVnTV9RN2FibFc0SThXYnluX0VsQ2s4NnNGMkVjN2l3bnNVY2Y3akVhRVJKZmhhNVdMdmJLcjJxUmZsdGo3VXV0ZkdDR3h3NEVHOVFLMVd3SE5BSEZTU21keUcyaUxkTWdrcHpqQU5Ib2JwWEotaG9RRnh4WU1scEo4eG53d25iMmJXZmRGWWhQM1ZQaGY3Z2duM0Vja08zalBhSGVmMHQ0THYxcG91clA5ZmNKMjQzZVo0SUdta3dSRnU5MkU?oc=5"
+ },
  "d591eb3ce0e1": {
   "company": "DeepRoute.ai",
   "date": "2026-10-12",
@@ -100168,6 +101653,15 @@
   "source": "Automotive News",
   "title": "Bosch to separate auto-parts unit as Chinese rivals gain ground",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZEdxci1IUFdYVlRDdVRmRTJvdE1RMXNsdmxXeU5Ccjg2bWh3MUVab0dRZWV1U3hhR1lCeXRPQUpJUkk3ZkRmVkxqUWhfejA4YzRyRF9xbFRGYzZIcWl3NEpvQll3OUM3VFVBdzRpNzN2QzlBNzJMOFpxN0praTUtRzRpYzJfNDZEYUNhVw?oc=5"
+ },
+ "d6f34b531104": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "d6f34b531104",
+  "kind": "news",
+  "source": "Benzinga",
+  "title": "Tesla Wins 7-Year Battle Against Short Seller as NHTSA Rejects Major 2.2 Million Vehicle Recall Petition",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMzhzdjdBakNRZWhqMHF4RHdGd2NVak9wdi10clUxeXV4M09kS213bV9CQnQtMnZuVFNhV2pROXg0aUJiQ3B5cU1FTVdZdE03Uk50ckxJdURPemI3d1ljMzRMcXZqbUU2R3JsVklYRC1rdksxT0pQSmNKUGJEQnRSNEp5bXBLOEpVckZVYzBoRmVJVlZ3NERBSVU4UzQ4dTQwWkVqcXNUZ0JGOHlINHloZHJpSUktalNpeHZGWHZ4cnJmemZuT2xTWTVHN3hta0JVbEw5NGVGOU5wYUpKMVBjbnpB?oc=5"
  },
  "d6f4acfc8c64": {
   "company": "Waymo",
@@ -101123,6 +102617,15 @@
   "title": "Waymo selects AMD embedded processors to support autonomous driving expansion",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjd3bEhWVmxOZWNjaFJKVjZ0R0x6UlJSMHBqMDBKdVRaVlpzaDUyN0Z2R1N2alFoVk9oT1JHVVIzQWYyZlZieXhoTGlNS2tCLXBlRnR5NmxpOFVXemhoMHhSMXFaMTNKbVV5TktrUG5QU204WHZkZTZfUVV1NGZjSGRFc2ZrSzR5ZFZLZ2Jnakx0WmFuUFppMWxaeDFCV0E?oc=5"
  },
+ "d937536f4990": {
+  "company": "Pony.ai",
+  "date": "2026-12-07",
+  "id": "d937536f4990",
+  "kind": "news",
+  "source": "RUSSPAIN.com",
+  "title": "Bolt targets Málaga arrival of Level 4 cars in early 2027",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTDlGNEJ0V09RQ2pta1AxX3h2MHVyUVpqZU4yQS0zTHcwaXFlYXlwWENaQTdFYnA0ZThhNjJGeFA2SXdpQVkydk44bndMT3Y1N21DY2ZxdWEwb00wM1MweHo2elQtVjhQWHdBMmEzRlhLQl95V0FZeXBoS0ZSMnkwVU5ydzN4NzFfMFhUMExWT2luSHk3TGc?oc=5"
+ },
  "d93a225318eb": {
   "company": "WeRide",
   "date": "2026-10-29",
@@ -101680,6 +103183,15 @@
   "source": "新浪财经",
   "title": "智驾硬件、座舱AI与底盘智控，四款三十万级增程大六座横向评测",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWTd3aW1ET3M2b1Nla2xCQlYwRnA0M3V0Z3Qwb0VEVndMdmZxMGVaaWsyb01ULXFuLXJrYVE5U1h6UjI4dVZZajZ5MnhHTmpnUld2eTROVE04bGxuUk0tRk5WVGdUcDhydmM4Nlg5S1NTRDI3SmhzdXlRWGc1czF0Y0RPVXF6MUU3eHdoVFMtTnVnUQ?oc=5"
+ },
+ "da362fcde8c5": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "da362fcde8c5",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "岚图泰山12月8日上市",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hT01La1RRemN1ZkRTN1JsWlRZREtUTnBibWppLUxoLTV0UGNTNXU1YzFadEFGamUxV3NGcVBwVUw4OXV3V2NVbTVwYmNzeGc3WjEyZm9oSVB2S0k?oc=5"
  },
  "da3735014530": {
   "company": "Motional",
@@ -102581,6 +104093,24 @@
   "title": "Elon Musk admits that Tesla Robotaxis have a 'cat problem'; and one which Google’s Waymo does not ‘agree’",
   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOFFUZWdBVm1CZFNRRmJYek10Q0xLNlV1TlByX1ljYmpUZWs0T0RMS19NQUppdDR5Mm44T0lSX1E3dlVvakdnNTAyTEI2NmVhVFM2S0ZVdE56c3VldzV2Ni1nYnl2ZmxFcUxfMXdLZ0tCeUlFZVdHSWprT0JUc0RObjNSZExUYWx6WUU1WjlMSHpVdkNGcFJhYjQ1Zzcza3p1NWQ5ckdDTjdfUGEyTTNxRDVWQWRKa1ZLaUxKYzAyS1hCMFJWSjhIcVd2MkItMGstZFJDZU9maUVPaUFZb3JtMFM0R2QwSTVJZ01aQVFIdi1YelJMNFRLTXJKY3FiU2hLTUx5WmhXT2dEY2Q3SG80cU1IM1ZSd9IBmwJBVV95cUxQTFc3UmtLMUlQSHp4M1NoYU1nY3BYdXZ1Zl9qSTBWaFFjMTZoOHlGZk5PdWhldkRPRW80Z2VVcmNxbm5Wd3BnZjQtNlhmZVpWQkNFX2JrTGlTdjJRNnhOaG9zVU5jZzhBR0xKQXotaS1seHN4UnkzU1d1cFJXZWd4blI2N2ZXT1dUYWdJVVZwVVBfSnByQjB2ZVM1dUtOOTJOZTVNVXBmWmlPRzNybkRUWVZ5Z295QmFZVktkMWRqSWt1bmc4LTdJZzNTSWgycDRuZ1IyUl9NYmZPN3BHY0tPZFlXZEZkTHZkVXAtdlRxVEtFNk9VU3BoSENtZWNqUkpkeUVya3VkSUVMZ0pqeTF0QzBQeU5jZ2xTV0lN?oc=5"
  },
+ "dbc3bfc00127": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "dbc3bfc00127",
+  "kind": "news",
+  "source": "盖世汽车",
+  "title": "特斯拉上海超级工厂第500 万辆整车下线",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82c2dnX25qMWs0LUZ2UWE4N0l3SmJXdFQxRFVEU3VWRnczU2kzN3RZdTNjdEM1WkRhMUJ1dnhQTmRCN1k2cWlhNE1KZTZRWnZD?oc=5"
+ },
+ "dbd08a93872c": {
+  "company": "Momenta",
+  "date": "2026-12-06",
+  "id": "dbd08a93872c",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】东风日产NX7上市，全系大电池纯电320km，限时价11.99万起",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GdWR4Qk1MU0RiM2FfU1dsM3R6RmNNVEhGRWRsdzJ4ckJCMFdwNVpzUXlJRzJjdVB5eXVnNVZmQXk5X0lqTHZXNnNNR3pPMFFHbll2b2w5eHI3T0E?oc=5"
+ },
  "dbd73de61d9f": {
   "company": "Horizon Robotics",
   "date": "2026-12-01",
@@ -102922,6 +104452,15 @@
   "source": "www.tmgm.com",
   "title": "Gold retakes $3,650 as Nvidia news drives rally ahead of US PCE",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM1dxeWJ1LVlOU2VZN21seUN0c0hySnZPVU5SaFRvYktlbVVrSjMxbHZmWk1uUWp3RWpoQUpaVnE1Z0dFeVNiT2Vwc1Z5NTVnN2RYSXZ0WFhFWFpfOUpHYlQ2N2ZWd0pXOFVjN3FjTUdLU1ZyUTdhVGk1RlBHdExDVDZXNWRCbGc4Wnp5V3YtVzdFTThPeXp6ZzBMb0FYaDlYOXdXNlBoQWhTdV8zbzNPNXZXWnczZGJBSUt2Q19ITzZ2djJZNXFUMnBOYXQ?oc=5"
+ },
+ "dce0855b4f62": {
+  "company": "Momenta",
+  "date": "2026-12-07",
+  "id": "dce0855b4f62",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "艾尼氪Ioniq V限时9.99万起值得冲吗？3个价格维度说透+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55QlBVcmlpdzRTNnN2ZkFGWUxjclFuUV9yM0hET3JUMy05a2N2bTN3MGZabXE1dWVHdEZNTm1QTHVWVkdSMlFvN0Ita1h3d1FJWFhESEFiekJ1SGZzZUJ3?oc=5"
  },
  "dce160f1d89b": {
   "company": "Tesla",
@@ -104750,6 +106289,15 @@
   "title": "暴雨天问界M5车主偶遇小鹏P7车主现场看两小时华为智驾",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNekh3N1BXZHEwM0s4STdxakVMbTUtdzNVQk1JZlRBQUppYkRkR251NHhKY2t5dWtDTW44UlVYUWVVNnZBSFlZenZnM1NndGo0WnJWS2ltTTNQM1pVQ3pQelRwU0k0cFdEdkdhSWNqOC16MWE4UVRtRUVHWkEtWTIxRQ?oc=5"
  },
+ "e1080bdae5c1": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-07",
+  "id": "e1080bdae5c1",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "深蓝L06 670Ultra激光版智驾值得买吗？3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSC1KeWJJa256WGJFS0U0RlZYcWFxZnRwQ2RwNlJmb0tMSWtkaUlYN1BlZFkyeGxJd0t1aUh3TmU2YkFZQmUzaGUwVjRHaE14MmtFUVNWMENBekk5TG9B?oc=5"
+ },
  "e10ca9032405": {
   "company": "Li Auto",
   "date": "2026-12-03",
@@ -104885,6 +106433,15 @@
   "title": "After Building Two 20-Billion-Yuan Valued Companies, He Leads Sharpa to Re-Open the Path for Real-World Robotic Application Deployment",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyaUtyanFlY293cVkzT3loY3U3ZnJqdF8zWm1qMnVzN2VrNklLTkVuR29CWTYzd25EOUN4X2Q3ZTQwd1pZSTNSYUZzZUhUdkp3STB3?oc=5"
  },
+ "e156d95db409": {
+  "company": "Huawei",
+  "date": "2026-12-06",
+  "id": "e156d95db409",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "四款方正造型SUV智驾横评：从猎鹰500到华为乾崑ADS 5",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwdE1URk1VUzdVOW4wMVVzN2NRQ3NNbGRFeW9rM2pNcnZheVpaRTJOTm5mN1JjX3IxMDB0UHhuYWRWYlZORTF0SWwzblhqeFBBZHE2OUJhanRDeDBiZE9F?oc=5"
+ },
  "e15a42e8aab8": {
   "company": "Tesla",
   "date": "2026-11-06",
@@ -104956,6 +106513,15 @@
   "source": "Reuters",
   "title": "SpaceX, Tesla earnings to test Musk's AI spending ambitions as merger talk grows",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdi1oa1VDTm0wMUJualVQRU5ieHFCQmFCejlxdEx1cEM3am1WaEV4LVJwRGVab29QU05IUl9fYzhsaFFFSk5hVGtTZFFLNGNOUVNFMjJ4RkE2b2RCdVJmN0t5UmVBeWpPb2ZwMThLcVRkVENsdFhRc0JOUml0Z3F3MFg5bDhsNmZrX2tuS1ZkRFl2elAzd0p0ZDlFb0E1MF9malVCZXhEZnJqRUFYMUxFNDV5ZmRrZkYxZndkWGthUEpPQVdOTHAtMHBVTQ?oc=5"
+ },
+ "e187bcb42f8a": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "e187bcb42f8a",
+  "kind": "news",
+  "source": "bsinews.id",
+  "title": "Waymo Recalls 4488 Robotaxis Over Safety Failures",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xRFlDQ2ZTdWdvMHcyVXo3dVdDSEJZZFJiUmtPeDIwc0xqbjV1Ym9OV1VQMG0wdmhjT01fbWh4ZVp0bkVTVTVGN0U2V055dUcyckp5WTIxakhRT1RnbkFTTA?oc=5"
  },
  "e18d815612dd": {
   "company": "Tesla",
@@ -105262,6 +106828,15 @@
   "source": "手机网易网",
   "title": "美股芯片股、光通信股深夜大跌，ARM跌近5%，英特尔跌近4%，中概股下挫，比特币跌破82000美元",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVG02LU9Nb2dTeEl4Q080U0xxYnM4UXllVXZFVjVmTkNqUWJHSEoxakN6VGcwbEhDVW5vTlhQVnhYRFZhMC1rY0FBWnlaOEVZWVR5QmgxUFJncG1lczNVOVA3VlJjTGVTMUxmUjlzb2V3a2trYk1XeGdKZkY1dVVNa0tfV042YnhWVmdN?oc=5"
+ },
+ "e250af28e38c": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-06",
+  "id": "e250af28e38c",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "方盒子智驾横评：旅行者7、哈弗猛龙、iCAR V23、深蓝G318的NOA/NCA账本",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PZGd4UkJaX0V6WXVrRlY2ckZRV2RGV1gxOVJMTWY3cUhpZ3paNGh2NUpKbWpLX3A5WTVjdEUwSDRrTkxGSUhoc3VpcUxVUW5MQ0lfQUdRTldPdHotb004MTNoMUJsd2xucWZhNldKSWh1dw?oc=5"
  },
  "e2515d5e9b0d": {
   "company": "Tesla",
@@ -106001,6 +107576,15 @@
   "title": "So What’s Going On With the Cybercab?",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUJMd19lM3pPQmtHcndOMmlUUThWWGhsbFA2R1d2WjA5QVhPaV9vY1VPT0dleERRbmRRYzBtakJVX2RwRmpJcmFuS1JCY0dsWFhVQUIzcHFHc0hZLWdiWEhUWWRUXy1NSlZkTk1HV1oxNlcxZVAtZ2tIOUJIb0xhbmJNVQ?oc=5"
  },
+ "e3e74bca7712": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "e3e74bca7712",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "2026 Guangzhou Auto Show wraps up, next edition set for November 19-28, 2027",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0U1X1UzRGNSbmpSTUh0WUczX3ZSVlNmS3VVRkdIMFkwV1hhVGVZaVJmeXoyQ2lkV2pFZDlzWGJwMGtOZTBHQ2F3blVyM3RvRzhodmlyZ0lSNjYzcnRkbElxVlh1dTZJd1M2NFBZcFE5VFlEZXU0aWxfNkVvM0Q0QWctYVBrX1ltLWNxVVZmaw?oc=5"
+ },
  "e3ec488ecd66": {
   "company": "Horizon Robotics",
   "date": "2026-10-21",
@@ -106163,6 +107747,15 @@
   "title": "奔驰迈巴赫S450值得买吗？3个维度说清智能、设计、动力+FAQ",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0MUl1ZkpVclprS29HbnRSWXA1THQ2a1AxenFGdThPMTU3NWdxeFpRaHVScU9SVFNreHJwREx2T3R4WEE5T0dhWk5WRGdGY0pNTmFubEpQUl9tT0RDYnB5dDAyNEI4TFFRV2lBWGtNYjlsQQ?oc=5"
  },
+ "e441365d3fef": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "e441365d3fef",
+  "kind": "news",
+  "source": "The Boston Globe",
+  "title": "Self-driving cars are coming. And they will change Greater Boston even more than you know.",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYXEwQm1kWjhkNXU3SDdvTkEzbzVwYkRuVm5OdEplVHZsVk5YaEhVTHZ0S2poV3UwZU5NLWhhX3UwV2MtUkxrZmpOMGp2MUN2M0tlN3d2Nmd3aG5fR0hUc3E2aWlKT0k4VGRRUmxpU25ucFRQR1U2ZG9vcHJYWkswaVpmMDE?oc=5"
+ },
  "e44848177f8d": {
   "company": "Li Auto",
   "date": "2026-10-06",
@@ -106216,6 +107809,15 @@
   "source": "KVOA",
   "title": "Hands Off the Wheel: Riding Inside China's AI-Powered Cars",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGE0YU1QVnVsZDVQY0dYME95Q2M2TjVERmtCQjdWRXk3OE42RFJqc0FNVTQxQjJ1RkM1OUFCYzI1bUx0QjRjT09aV3JuTHdmWmJXQm93X1lmS2hwbVZHY3FZWXVSTzROWk9kUGhiNThjQ1hZVUUzVWVyTWVDTFRsY3BuMGY5XzNFLXRUeHVpMmRZTVR2ZTllWlZIY2U3WHN4enNFbmJCUEo5QjhTZER2OXNOUGlyZ2RBaEpmVVBQeEZiUlBzY1BhX2xhZw?oc=5"
+ },
+ "e45c54c88cb5": {
+  "company": "Waymo",
+  "date": "2026-12-07",
+  "id": "e45c54c88cb5",
+  "kind": "news",
+  "source": "cwibc.co.id",
+  "title": "Waymo Recalls 4488 Robotaxis After Freeway Safety Failures",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WbDJ4MnJ4c09CdUFSelJTZ01XN1lfXzVyVng0bkp0eVZPNTYtYnRCSXdlN0RRQzRKRnVYUXY3QzlKSzdOOVV4WVQxRkJjTzlhZlBfeG9qbURTdm9lYjlPMGZ4V2xyMXVzMWhiNTR3?oc=5"
  },
  "e460490228e9": {
   "company": "Wayve",
@@ -107314,6 +108916,15 @@
   "source": "证券之星",
   "title": "Robotaxi同题答卷：文远知行押注AI基础设施，小马智行死磕自动驾驶_公司新闻_财经",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GZ29PS2R5bDE0U2p1OW1OZU85SXRRenlheU5WT014THJiRmM4MTRRN1NaRmRoUm1ZS3g0MHppNTZCSGZ1V3l2eDM2OXFxZ0FMdW5yekRhbnBIVTBwVm1jRA?oc=5"
+ },
+ "e6cd9ed6eeba": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "e6cd9ed6eeba",
+  "kind": "news",
+  "source": "TechNode",
+  "title": "XPeng to open YOYO robotaxi service to the public this month",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREd4Zld0WWI3azRIbENHQ0tIcjRyZDFFQ3diUkNKdTVhTVRuZS1Jc2JrWmZxMEVGOGNuUTZiTmNhYTg1VUUyU29YWG5YcFNFUFc1Z1ZhMUloOFRfcWFheGJnakZ5OGpIVEdGSXptMUpldXBFVmN1UWllel83RjlTbVY1T2RQN3VKRTdhV0s0Z2NNNVJac2dtMg?oc=5"
  },
  "e6d3fafbd520": {
   "company": "NVIDIA",
@@ -108530,6 +110141,24 @@
   "title": "四款方盒子智驾横评：旅行者7、哈弗猛龙、iCAR V23、深蓝G318谁更懂日常？",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTR19GSjg2ZktCQ2FramJKb1lMV1FXbVFfZ0RRdDBWM2Y4WDNmZjlNeWJVM3FnWDd2NXRDZ0Z2QVRWM01UQWhhODNJSHpXM1MweXB3blhKZ3RjampSS00w?oc=5"
  },
+ "e8ffe450d2a4": {
+  "company": "Motional",
+  "date": "2026-12-06",
+  "id": "e8ffe450d2a4",
+  "kind": "news",
+  "source": "AUTO Connected Car News",
+  "title": "Autonomous & Self-Driving Vehicle News: Motional, Uber, Waymo, Pony.ai, Ford, Latitude AI, PlusAI, T2, TIER IV, NVIDIA, whereable.ai & Milliman | auto connected car news",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdDYyQUFybV9JY2FxVFhUQUZIRzVwaENGWG1QZGlJYklYaVk0bThMZjFpcWt3Rl9RcUYzd0VWX1l5czVZT3JOeGZqMk9xdzViczgtTVhEZVIzMGs5aXRGVWljQnEyU0FGYTkxaUZtdzdGWmxWUGVJd18wLXRPMUp1eDJ2MnNLbGI5OGE0SXRBTmkxUDVXMFU3cDRuN0J6YVZzTEZMSGFRZWNNR20zNmxqSENycDZqU1pCVTk4eHFfOXBOQnJGNkhXblltTjFoYi12WkhUTTVwYVltY3hmS3J0VzFWYkFFWkY0WWtTWTZUSlR6MW9tbFBRZGZ1LTAwS1U?oc=5"
+ },
+ "e901874261a0": {
+  "company": "Waymo",
+  "date": "2026-12-06",
+  "id": "e901874261a0",
+  "kind": "news",
+  "source": "Stocks Down Under",
+  "title": "Waymo Eyes US$140 Billion Valuation as Robotaxi Competition With Tesla Intensifies",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVGFhZ29FMXVjRWJmalFVZWdSb0l3LXVMaFlpRk1ER3dpQnBwNlBuUUlKdDBxNlJtRUxQX1B1VU1mbkhXZG1TWkpFM1ltcFQ4dEQxRjNhTFU2RTFMYmU3Y2F2VjVQWG14NlpRRFgxVER1SEJyWVVjcjVoSTM?oc=5"
+ },
  "e903263bc929": {
   "company": "NVIDIA",
   "date": "2026-10-16",
@@ -108917,6 +110546,15 @@
   "title": "NIO's William Li: No Blind AI Labeling, Long-Term Gross Margin Target Raised by 10 Percentage Points",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRZlF4bmZIM1FpakZtZjdiMG9mcE5UNF9tdnZicnEzUXdMZU9OVF9FUEUzZjQ3MEFacE1wMnRZLTNOLXhDdFVBX3RVVEdPcGpEWDdmNHFsQzd1d3JXSHBaYlR1VXdGYm84ME9FLV8wOEV4WENycnc?oc=5"
  },
+ "e9b7ec13a283": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "e9b7ec13a283",
+  "kind": "news",
+  "source": "36Kr",
+  "title": "Can Delayed Tesla FSD Disrupt China's Auto Market? Key Impacts & Market Outlook",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zYnJoX1I4ZEl4eUhhVWZVSGRqanVjWGMyWUdXT1Ytd01vbTl4LXRKMlplSjAxUWpfZE40dVR0NW5EUWNWTV9abXlTSy1yc2RVT09V?oc=5"
+ },
  "e9b95abf9a10": {
   "company": "NVIDIA",
   "date": "2026-11-19",
@@ -109015,6 +110653,15 @@
   "source": "Accenture",
   "title": "TÜV SÜD and Accenture Accelerate Certification of Physical AI in Automated Factories and Warehouses with NVIDIA Technologies to Drive Manufacturing Productivity",
   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSmNacnFXMEJQR1RaY2xPZ2dmb0MzMTBUUkhmWUdUUVpQTk52QW9sVV9VbHAzTUNvVnBfS2RUQlpRMUtMZlF1T202a3Q0V0ZWY09FZFdMc0Z2bWJweGtodkFJX0dCYjlLNnlKRTVORVNEem9xLXh3d2hQTjRDcXA4MWJSYlZEcnZJYk9OV0dRcWlmdzl6enY4RVg2TXJHUjR0N0VYUVhqQXYtWHU0UFJDSVR4S2Q4dmhlVWY2YzVvLUJqMkF2LW1tQ3FOamNmRWI0cC1FS3oxY2FBOXc2ZlplX3A1ZlBrci1XUjM2WFhzNUdqVzNhdkZSZmhFNzV3SEoyNVhkTlJubDN5Nm5JSHNUa0xqeVBxYkhEV2xWZTVaZFJqNFNYaFlzZA?oc=5"
+ },
+ "e9e4334b1a41": {
+  "company": "NVIDIA",
+  "date": "2026-12-07",
+  "id": "e9e4334b1a41",
+  "kind": "news",
+  "source": "93.3 The Drive",
+  "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajRvRW5NVkZrSWtmMHJYMmRWSExmNUJOWVZxSW5FcEhBZ1lyWFM2dXpMY0RYc3hGVWViRkVyOWtrRHZUaVFsTWVuS3BlbThsMko5UlFZbm5IQnhaTWhmLWh6bURQN1dYUEZwWUZIZlRmb2Q3WXZwOGRxc3pPbkhNdGJkREliaEVtR1FzY3RVWTBqOVV1dVp0Y1V5c0tlaF8zY0E?oc=5"
  },
  "e9e5f1aea45b": {
   "company": "Motional",
@@ -109898,6 +111545,15 @@
   "title": "文远知行2026财年前三季度营收6.67亿元，Q3营收同比增88%",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uWEU3MTlZamViaV80Ym9kQVpPSXVob245cWh3RDEyOERKMDV5cXdFd1FaeW1JTFlxMmcxYjB5TkQxMVhCZWdfdjFvdWc3QVJ0SXZ1eVJWSTUwa3VrRWc?oc=5"
  },
+ "ebf9226addee": {
+  "company": "Li Auto",
+  "date": "2026-12-05",
+  "id": "ebf9226addee",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "理想MEGA Home家庭特别版值得买吗？50.98万降5万，3个维度说透+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTlVOSnpVRUJGT0xxVW1zczNqTWM5S0p1cHdsXzhMMHdTNzJiZUp4REdMZ2t4Wll5X3NfTXVqNTZPS2xDb1N2VmZHTUw3OUQ3TkVfU29xNm5DRkUtei1B?oc=5"
+ },
  "ebfd8eaadbce": {
   "company": "NVIDIA",
   "date": "2026-10-23",
@@ -110258,6 +111914,15 @@
   "title": "Waymo launches fully autonomous ride-hailing service in San Antonio",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmlLSy1KRlg4OTdsaGJlZ2xnRlh6S0pwM3Z1UnQ1bDZLQVRuSzVZS2xTb0ZxNnhqRmN5Ump5RHJpYmlEaElvcWlCNmN0TllpQnF5TUp6WEtzOE53NXI0bTRfbEpmV2RITWc2Wm5UT0dvYVRzMm41VFFUeWpfS3ZXRE5JdVFCUUlXN25rUWdyODZkcy1kUmJiXzlMblZlZDl1dlRYdU16cVlma0pfYmxiLQ?oc=5"
  },
+ "ecc39b3dbdf8": {
+  "company": "Huawei",
+  "date": "2026-12-06",
+  "id": "ecc39b3dbdf8",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "BYD opens China's northernmost flash charging station, extreme-cold charging takes only 3 minutes longer",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMzd5dThQOHRxYlY3b29uXzNQemFFa2tYcno4d1dmcUZWVWxKTXlHTEVjMHRLelZyUUJIM1lCdGJsdWFMRVFiUzFnRFZ3TURVb2l5VUoxakd5ejlLOFVWZncxRUpHOTZZNTBueWo3V3VQdWZCeW9zTU1lVWVDUzRfTG14YmU0UmNpRXhjZEZaaV9vZUE?oc=5"
+ },
  "ecc3cbf6d2d7": {
   "company": "XPeng",
   "date": "2026-10-19",
@@ -110266,6 +111931,15 @@
   "source": "手机新浪网",
   "title": "小鹏G9L对比极氪7X、理想L6、智界R7，补能速度谁更快",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvM3pFNEotUXFfRm44a3I1N2lXWEFBSTFRb3RZQmE5SnZQU1AzSHI1RHV6SXZLaXlsdTdRN180TW9ySkoyeWdTVkl0MkViWWxoQmF2ai1jSmt5X28zRlVV?oc=5"
+ },
+ "eccc300e9c5a": {
+  "company": "Tesla",
+  "date": "2026-12-07",
+  "id": "eccc300e9c5a",
+  "kind": "news",
+  "source": "英为财情 Investing.com",
+  "title": "特斯拉FSD入华，自动驾驶“最后一米“谁来补能？挚达科技(02650)机器人团队历经十年研发迎来自动充电产业爆发窗口期",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96UnA1b2djVE05VHBDbHYzY2plOUVfYy1lVXVucnVHbjhFRHZFQTdzS0p3NXNVeDlVaExabkViZ0l5QlBkQTQ3MDhYQV9fb3JKV2U5YXNEMHB0bjNNM0pXa2pURkZtaE81SUt1UDN3alQ?oc=5"
  },
  "ecd4c8ba77a6": {
   "company": "XPeng",
@@ -110411,6 +112085,15 @@
   "title": "80名特斯拉韩国车主因非法破解激活FSD而被移送检方，查扣21台设备",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMW1LRmR4MkJjQmxpNnlmWC1LMEVaejhTcXBpQ1BQRjNaRzViRFpNQU9MUHpfQjc5SC1mdV9ReEUxV21KMG9LYVZ3RGJtNjFkbzVxOTZXRlFUVUJOTjBQWU8zbENRQzhQRExfbmltaTNSUlB2N1dUelViWTg3bTlVOWhkNHBxNVRl?oc=5"
  },
+ "ed2996d61137": {
+  "company": "WeRide",
+  "date": "2026-12-07",
+  "id": "ed2996d61137",
+  "kind": "news",
+  "source": "BigGo Finance",
+  "title": "China's Guangdong, Shandong, Zhejiang and Chongqing Roll Out Policies as High-Level Driver-Assist Supply Chain Nears Volume Ramp-Up",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zNVd2U3ZYTHVxYjFMbk9qV2NPV3hsMXotM3owcVc5RkRSRjdzdVVMd2hZaHJvUjNYaDk2Wjg0U1piYnEzdjVfYVA4NEdyckl3MFZYTG1TMUM5QlYyak40VHZfRHZzaFBudFpFZ3d3Rk5aeFh6Q3c?oc=5"
+ },
  "ed2e234f2c0a": {
   "company": "Li Auto",
   "date": "2026-09-30",
@@ -110446,6 +112129,15 @@
   "source": "TechNode",
   "title": "China’s robotaxi push puts its business models to a new test",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHpSOURsSUFDLWw2aGd1emIxWHJIaUd3T3JWa3hYcEYzZ2p1UlRvUDh4UGpXM0p5SFhoc3pNNXZfUGRkYkg1SmtRSzhvbW9ZSy03TnBYRFlpLXliakpvWW9BNnVtYXQ4c29IQllONDc2bldNeVFEZVZaRHRJWlI0bmFUdlRBRjhkbFVKazZmUHlOTjdYRlRR?oc=5"
+ },
+ "ed3beb1ec7fd": {
+  "company": "Li Auto",
+  "date": "2026-12-07",
+  "id": "ed3beb1ec7fd",
+  "kind": "news",
+  "source": "36Kr",
+  "title": "NVIDIA Chips Deprecated: Key Updates, Replacement Solutions & Impact on Tech Ecosystem",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAySWRnYjA0UGFSQVg1Znlxb05YUG13bm1YNlkxVC0zcUJkN3R2RTJTRWFGRjFRYjRIQVVrWUkzVUQtel9FeXA4YlRVZlU4VHBKRVdJ?oc=5"
  },
  "ed42fb41b1fd": {
   "company": "Motional",
@@ -110626,6 +112318,15 @@
   "source": "CnEVPost",
   "title": "Pony AI partners with Bolt to bring robotaxis to Spain",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BWE9UaGxMY0tpdzg5X2hHTlVVZlVzYU1jX3ZsNlNFT3FCdUJqWllITF93TWZCTnhhN3luWkFPb0Z0M2ZTLThUaTRQSmhKOWxOdmt6N1RXUjZaYy1HVFFfSVF6NzIyR3FYc28tVTduc2ozNVZIS09Ba1ZR?oc=5"
+ },
+ "edb25db80619": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "edb25db80619",
+  "kind": "news",
+  "source": "hi-Tech.ua",
+  "title": "XPeng Prices IRON Humanoid Robot and Targets 50% Profit Margin",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEdCMWNZaUJHQ2xQQmVHTERvcl9IMFIwS1ZpZkVKcThqSDV5MkNOalpBakFOU3VycWVNUGZnLVFWWnY2WllnODRKWXo5SUpRUGctNEVUUHNrcG0tay11UWZHY05RYk5RcmFjMlJXUlJwRkJIUmhndmFraUtmM1VuODI2bWx0NjZVWEdUSQ?oc=5"
  },
  "edb9c9e576ba": {
   "company": "NIO",
@@ -111509,6 +113210,15 @@
   "title": "奔驰利润率下调至2%，推40款新车引入Momenta智驾",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SklUWnJ3U05YOTBncWdzYkZjVGNQWW1wM0JqaS02V0R3UUEyYWN4X0JQUzQ5TlpPS2k4V0hGMHBLZWJYeElpZ25BV2I2d3M5a3RqRVpGRDJhQzI3Zl9kdjdoX3JGVFluU0U4?oc=5"
  },
+ "efab0b65327a": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "efab0b65327a",
+  "kind": "news",
+  "source": "AUTO Connected Car News",
+  "title": "Autonomous & Self-Driving Vehicle News: Motional, Uber, Waymo, Pony.ai, Ford, Latitude AI, PlusAI, T2, TIER IV, NVIDIA, whereable.ai & Milliman | auto connected car news",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdDYyQUFybV9JY2FxVFhUQUZIRzVwaENGWG1QZGlJYklYaVk0bThMZjFpcWt3Rl9RcUYzd0VWX1l5czVZT3JOeGZqMk9xdzViczgtTVhEZVIzMGs5aXRGVWljQnEyU0FGYTkxaUZtdzdGWmxWUGVJd18wLXRPMUp1eDJ2MnNLbGI5OGE0SXRBTmkxUDVXMFU3cDRuN0J6YVZzTEZMSGFRZWNNR20zNmxqSENycDZqU1pCVTk4eHFfOXBOQnJGNkhXblltTjFoYi12WkhUTTVwYVltY3hmS3J0VzFWYkFFWkY0WWtTWTZUSlR6MW9tbFBRZGZ1LTAwS1U?oc=5"
+ },
  "efab88d4c512": {
   "company": "Li Auto",
   "date": "2026-11-19",
@@ -111869,6 +113579,15 @@
   "title": "Li I9: Li Auto's new flagship for the Chinese market",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcS05MHBjd2RfRjFuSVRFOWp2ajhvZ2J4WXdnYnh2aHhDQnlZN3p2NmZrcERzYzUtWTlQaUlhZ0tyaG9fOE1FTzMtZjd4M08xVl91NS1KRm5uRnFqbjRBT3BUak1EOGsxTEtpRXMxcjF5cVZfVEsxVWZtR3FycEtfcQ?oc=5"
  },
+ "f07ddf794f3e": {
+  "company": "Horizon Robotics",
+  "date": "2026-12-07",
+  "id": "f07ddf794f3e",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "ID. ERA 5S智驾值得买吗？8.99万起配城区NOA，3个维度说清+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pNmt0U0dsTTZDWEpXYWpJS3hpU2dma1JoSnZUNVl2QVJKNG1tb2VNaVBNTGJsUjY0M0tNeGU5Rzc1d2dReHdjci1OcXU1aEQwMlJXOW5NNnZYbU4zSzZj?oc=5"
+ },
  "f08123cd8ac3": {
   "company": "Huawei",
   "date": "2026-09-25",
@@ -112219,6 +113938,15 @@
   "source": "GameGPU",
   "title": "RTX Video HDR Analog for AMD Radeon Works in Chrome, Edge, and Brave via the WebGPU",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSko2aG9SSjVSbkxmQlZTb19BUkdEWVB6SWgyM0prTWZLeTdIRkxnU3NBUGpjX1laNlNoNTVvak14QnZDUUtfd2xxOVpQWTFYRTVvQmJTMGNIS21vWXUwdVhaOUN3YkVIanhBVGlDZ1RmcW51STJhT1BlYjBodGtndzNNYWFJeFRHc3R6MnlDY3hnRWlsR2xTemhtbXViVmR6OFpZU2ZqNXhpYlJSYmlTZVpHRjA1UWI5?oc=5"
+ },
+ "f19295d41b3c": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "f19295d41b3c",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "13.98万起、87%得房率，年轻人的大五座该选谁？小鹏MONA L05对比三款热门新车+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yV1E0dWVsSHRTZGtwaWFnUkpRcm5DOW9kWnBuUnFBNjdjNmduWC1JN3NaSmRMVWs1VHVpUHFrTEx0RTdaSWo5X3lfRXVPRXJRcVRWeWo4QnI1Z1dTTWhJ?oc=5"
  },
  "f1974a5bdeba": {
   "company": "Waymo",
@@ -112633,6 +114361,15 @@
   "source": "手机新浪网",
   "title": "方正造型SUV智驾横评：旅行者7、猛龙、G318三车对决，谁把NOA跑明白了",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Zb2Z4dVdPSkQ4QklWZll1NXhWamRaTV9UWl9iZHY5b19tbjJPSmRZTU5fVDFTRHpod0V4b1FmX2dMeG55bndzbFpwQlItR0tSX0JXMnh0VXpmN1I2V2VUeDE4OWtPNVNoVDNSbThBTnBHZw?oc=5"
+ },
+ "f24da2e6e953": {
+  "company": "NVIDIA",
+  "date": "2026-12-06",
+  "id": "f24da2e6e953",
+  "kind": "news",
+  "source": "The Business Times",
+  "title": "Singapore’s next growth strategy must protect its hard-earned premium",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbFU4S3B2SXFIeEI5S3RxeWZYcEtwNi1QRXZtRGhqWEgyNEIySDFlOVFRcld3cnRxM1czLVZQZkxRQnVsdmJHamo5VUkzMkR6cWpOUTItSnRLMi1jVHlTNkpEYTZ2TW9lQWJFVEZvVVVqclVwZzVJbU1NUVd4MGtGa2NzbE8xSXluNjUyUTRxYnJlRnVENi1DZUo4NVppS25nVUhRcHRvRmI0QkNmd2RPVFhNeThqNGhoOFE?oc=5"
  },
  "f2510d7a1f08": {
   "company": "Huawei",
@@ -113948,6 +115685,15 @@
   "title": "小鹏MONA M03 2025款值得买吗？3个维度说清安全与智驾+FAQ",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95QndCQjNGMGRaWURVUmdRVFU1aVlDRmRzZW1pTmY1eFRvR1dWemFLVEVkN1VSSkRhdFd6TjlFOGdYbk9GR0xVR0lxbnFZaTJBdHh6V3FGQlp3Wk9ieDR4amtrc1BycEUyenJVYTM0Y1ZjWjVuLUlzMS1aZklhNlU?oc=5"
  },
+ "f4cf9b19e86b": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "f4cf9b19e86b",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "35 款中国车在德国测评，蔚来为何包揽了前三名？|ADAC|蔚来|中国汽车_新浪新闻",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wY0E3U2VyaEFPVkRmRlZoUThMRXhXN05CWFdJak9jbHJJanB3eWw3amNZMG0zaGFKNEVqNnJ1M0RHOEp1WGhSbG9iX2VRb01uRl9aZzNmVTlnemloTTVoYTZmaw?oc=5"
+ },
  "f4cfe0c53220": {
   "company": "Li Auto",
   "date": "2026-11-25",
@@ -115100,6 +116846,15 @@
   "title": "Stellantis And Wayve Take Hands-Free Driving Tech To Turin",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbG9TWWUxSnZZaUh3SWJsODlXRS1uRWpHMFVpY1VqYUFfYUpDR0pxcjdpZUVOTGdBWkd1UjFZSjBrSm80ZnliOUVsTDlxZ3l2anpVZ21VWlhvMEpjMzdSckJYT0tBNEhqdzJkbUJqVnhfWTRMeGxoYWtrdFlUMHlPdXJKazhTX1NCVDJiRlhn?oc=5"
  },
+ "f741080e779a": {
+  "company": "NIO",
+  "date": "2026-12-07",
+  "id": "f741080e779a",
+  "kind": "news",
+  "source": "CnEVPost",
+  "title": "GAC expands battery swap push in Thailand with goal of 20 stations by mid-2027",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14MWtzMDF0SExfTzJGY0kzUVM0X1pvaXJBekVqamFXZXZLVU5id3kxUTNXYXNXenVISzd3NlFtNkVpTzU5ei1ZbWp4bnJoNVNuXzQyYk1kckZRejdQZHplQ2FoejE5cTRqb1dJeEhHWDc4TDNram12U2dHOA?oc=5"
+ },
  "f7421f224f88": {
   "company": "Aurora",
   "date": "2026-10-14",
@@ -115712,6 +117467,15 @@
   "title": "Aurora Sets 2028 Profitability Target for Autonomous Trucks",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUpIbi1LbGlZV1F6UHJyV2lfYjJHRG1lZ204ZjI4My02LXpCZWNGeWdwT1dGSnozXzBXVkdWU1o5aVVlaGpldUc5WG52bkRrN3c4ZF9HclQ5b1NzY1FWQ0hrRVNOMGJNX1dqdGRCWGVXMG8zc1FWTVAxUU9lRWlqemwydFNsck5kb2xmR3FfVVk2c1lKdjhN?oc=5"
  },
+ "f88f3f3855bc": {
+  "company": "Li Auto",
+  "date": "2026-12-06",
+  "id": "f88f3f3855bc",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "3款座椅按摩大五座新能源SUV横评：小鹏MONA L05、理想i6、智己LS8 NEO谁更懂家庭+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtNGt6RlJ0V1g0Wm1kNUhyNDY2bkJqVXdaOWRmT2RIOXJ4VGp4RWt2WVZvV3FvalI1VUo4NjRHNjFneUJfd1NhbEYzNlN5aVR6NVUxSlQyQnk2d0dsZ3NJ?oc=5"
+ },
  "f89156d856fd": {
   "company": "Tesla",
   "date": "2026-10-05",
@@ -115747,6 +117511,15 @@
   "source": "Yahoo Autos",
   "title": "Tesla Changes ‘Full Self-Driving’ Name in Europe Following Regulatory Pushback Over Accuracy",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnZ5UEQ0dWVFclpmNFViQ1ZEbWlfamE3dEx0b3pBRnJIaDlWaTlRd1piT29mcmV0djlGT01ZeUQyb2pUdHI0TE40c2VodkpNcVp6S3VLYk95U1VERUtpTkVkLXdib3dQb0JMSTE0Z3ctR1pFSkpEV003M2xSbXFSZW04ZDhtQjM2S1czNjBoREhvYzRHNGcybG9lanFiYXBzejR5cg?oc=5"
+ },
+ "f8a1481a2381": {
+  "company": "Tesla",
+  "date": "2026-12-06",
+  "id": "f8a1481a2381",
+  "kind": "news",
+  "source": "CleanTechnica",
+  "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTVFUzFOZHJEMUFGZ3hJVmpLQW1CQ0RHYXgwcXBNSUxSVHI2UkQ2WEhuRHh3RUVGSkNRWGhReFRJSXBrb0N5SHVySlMzMzFmNXR5T0paVmFCNmVJY011cGJtb1N4TjVxQ0V2aWpXMnFwak12Q0RRZ0dGR2xpMldNaE9sRUtMdmxnMENvZ1BkaE5YZG5iRm1BbjhiWFR2Zm9MMGZmZXNib1dBMmxuaEE?oc=5"
  },
  "f8a4cae2c232": {
   "company": "XPeng",
@@ -115954,6 +117727,15 @@
   "source": "Windows Latest",
   "title": "First AMD, now Nvidia: your GPU driver could be quietly wearing out your Windows 11 PC’s SSD, and Nvidia hasn’t even admitted it",
   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5HMW5rcXFNWDA2cG9XMG5ncm1KSVAzdC1oOFZPMWtMbUsySTVmWjF6emx1M3A0d0tSc1pkT2lrX3pwOFV5S3VoRFZlLXZyZTQxczhSSi10c0w0cDZiQWk3bTlsT0V4VlpFaFZtTUlGMVpRY1ZFN2J1VnlqMkY5VGVfeVNtYUxlZnptc3BVd3hpVnFZZDRqeDI1MkxjSUhia3Y5THVJeGcxcVhSNUhFOXY0ZVY0bFYtdDRwU1gzeDlyWGFXVEV2SjdpdTAzYjVUX0V4LXQyUi01b2ItRTB0TkVCN0tJcmE1aUZZSy1SZC1YY3lZS05Taw?oc=5"
+ },
+ "f93020d45c5b": {
+  "company": "NIO",
+  "date": "2026-12-06",
+  "id": "f93020d45c5b",
+  "kind": "news",
+  "source": "汽车之家",
+  "title": "【视频】路透社最新报道：蔚来汽车明年会有大动作ES6和ET5T恐销量暴增",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xTGFMSWVhZDdfNFRJZnJ0VGhqdFpMS1oydmJRSlhkZTRvY2loTGQzdEdobmJ5WkRqTlVGMlRSWXN5US1kOFowRGJpbGVQdVVGcVJTa01TRGVYUU5MSjhmX0lLdlVHQXFfdDRV?oc=5"
  },
  "f931ac637916": {
   "company": "Tesla",
@@ -116360,6 +118142,15 @@
   "title": "Waymo Reportedly Plans to Put 20,000 Robotaxis on the Road by the End of 2027",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0drNEVPVDg0UXBhUTNDV1FVRi13VDdRUXN2UlQ4TkxXSXBCX0hFcjJ4RzNNczg3VkVONDk3bVNGV3hBMzZTUjN5RUFGaUVCT3l3VGZKQ2RaMENlMVpMdXBpdWJFbFRzNjc1QnpzeXNqLXA4VWFheFVOZS1PbDliMlNqM1dSZjNJM2JuRURWX3FyTUZGY3JDMHlINDdPaHdYV2tJSUhQZDB6bjA?oc=5"
  },
+ "fa444a37b9cd": {
+  "company": "Huawei",
+  "date": "2026-12-07",
+  "id": "fa444a37b9cd",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "方盒子智驾怎么选？4款硬派SUV横向盘点，捷途旅行者7把高阶辅助驾驶带进15万级+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3RmZUNEdkRWhyS0tPUDROV3l1dl92MXRubWdRa1l6MzVyNUQzaEdmM2c0bHlxVnZQeUJJTWM2ajdqbHJucHMwdnVhRGhoZjdTRUJycFFQVHFnSDZDRGlV?oc=5"
+ },
  "fa4ef27afd68": {
   "company": "Momenta",
   "date": "2026-10-20",
@@ -116692,6 +118483,15 @@
   "source": "shattered.io",
   "title": "Tesla FSD Hits 1.74M Subs as Buyers Demand It [2026]",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVW1mRTNxLXBoQkt3UnpuM05sbGliQnJ0cnZpN3lsdlJBWS03UWtTaXBvTHhTdWEyNjE3bDlwS3BLaHJhSlhPTjFzMHc4XzkycnhXZ2s2RWJzUWVqM2poWG52OTBaS2t5VVVvU2RnWnNWTGtnLVJiaWlLeHpONzNTaGlva2o?oc=5"
+ },
+ "fafc9c37043b": {
+  "company": "Pony.ai",
+  "date": "2026-12-06",
+  "id": "fafc9c37043b",
+  "kind": "news",
+  "source": "AUTO Connected Car News",
+  "title": "Autonomous & Self-Driving Vehicle News: Motional, Uber, Waymo, Pony.ai, Ford, Latitude AI, PlusAI, T2, TIER IV, NVIDIA, whereable.ai & Milliman | auto connected car news",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdDYyQUFybV9JY2FxVFhUQUZIRzVwaENGWG1QZGlJYklYaVk0bThMZjFpcWt3Rl9RcUYzd0VWX1l5czVZT3JOeGZqMk9xdzViczgtTVhEZVIzMGs5aXRGVWljQnEyU0FGYTkxaUZtdzdGWmxWUGVJd18wLXRPMUp1eDJ2MnNLbGI5OGE0SXRBTmkxUDVXMFU3cDRuN0J6YVZzTEZMSGFRZWNNR20zNmxqSENycDZqU1pCVTk4eHFfOXBOQnJGNkhXblltTjFoYi12WkhUTTVwYVltY3hmS3J0VzFWYkFFWkY0WWtTWTZUSlR6MW9tbFBRZGZ1LTAwS1U?oc=5"
  },
  "fb09faf7a2ba": {
   "company": "WeRide",
@@ -117665,6 +119465,15 @@
   "title": "Tesla Renames FSD to ‘Tesla Assisted Driving’ in Europe",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlk0cjUzcGpUMldKR0xFUldFa2UxazctTjZZMG5FYkk3M0hwQzdzUHRoMU9QZ3pUQzFiMVJmbHdiSkdkOVh2T1psSjRhci1ucmU4UlNjbFJWMTZxaGtDNTBOOGpqM3ZubHRsQmR3c2lQbk45OHdjNTNuaUxCendMMm1SenJnM2dvYkdWR3F4eVZEZVJMWjFJ?oc=5"
  },
+ "fd42b9d5289e": {
+  "company": "NVIDIA",
+  "date": "2026-12-07",
+  "id": "fd42b9d5289e",
+  "kind": "news",
+  "source": "The Korea Times",
+  "title": "Hyundai's 2-track self-driving bid risks losing control of software future",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQTRkdXRtVVgyU2c0OU4wZHhCbnVLdnhUQjFtOEtva3NFQXZFTkZrZGlzV3loYmFBSGwxV1BMUDdwLUkxajZ1Zl9yZUxUdFhEeXVnMEtNendUM0xDM0pTeVpubVZIUVVyYjNnY1lLMktLWVRtaHEwQ0luV0g4VGZxUnphcEtkN1kxZDdRT2JmUU5QLU44emFhWVpnN0lnQUxTWnY0ZkpwN3NhTkJmWjZDNlB1bzNfQ3doMHAwcVJ3VjVHR2JRX1ZqWEJzVkVCWEXSAc8BQVVfeXFMT0E0ZHV0bVVYMlNnNDlOMGR4Qm51S3Z4VEIxbThLb2tzRUF2RU5Ga2Rpc1d5aGJhQUhsMVdQTFA3cC1JMWo2dWZfcmVMVHRYRHl1ZzBLTXp3VDNMQzNKU3labm1WSFFVcmIzZ2NZSzJLS1lUbWhxMENJbldIOFRmcVJ6YXBLZDdZMWQ3UU9iZlFOUC1OOHphYVlaZzdJZ0FMU1p2NGZKcDdzYU5CZlo2QzZQdW8zX0N3aDBwMHFSd1Y1R0diUV9WalhCc1ZFQlhF?oc=5"
+ },
  "fd4434cab0dc": {
   "company": "Zoox",
   "date": "2026-10-02",
@@ -117673,6 +119482,15 @@
   "source": "Dainik Jagran MP CG",
   "title": "‘I Have to Buy My Dad That Lamborghini’: Indian Techie’s Silicon Valley Journey",
   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTNIWTY0YWF5RW1vMXZFUVNYaGdZZUJfcGlNMm9XWG1jMy01QTFGdUZUZlQ3TFhNNFlrWlJITUJqQk5NRUJHOWZrZGNvZXhmZHZBSmtqUF9lM1duQUlIZ21MNkw5TWVEVGNQVzJSQXdrWEIwV200R1JETWtkaTFQaDdtdkhPTVR5WXRKVkp3R21kYnZmU2VvR09Hc2N2NVpxMFFkMElMRWNjVzVtel9KNjJUM2pfdW9UaTJ0X0lGeE8wb3BwYTZub1F6LURRdzNSWkE0ZVp0WTZjWXc?oc=5"
+ },
+ "fd57e847a690": {
+  "company": "Baidu Apollo",
+  "date": "2026-12-07",
+  "id": "fd57e847a690",
+  "kind": "news",
+  "source": "WTVB",
+  "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcVZZa1NwR3F5ckZNMm5fZGdWTngtMW11d3RqUDlBa2tZN1p3N3J4SkZIX29Dd0hqeW5tMGdhY2NKZ2pWVkJicVdPZW4wSVM0ekVqWU4yVGJheHBKaVJCOG43TTNETTVLd1JNbGx2M1JjNGlqcEUtQ0RncjRwUTMta2dxWEhTSXdoaDAyYmdOQ2RRRWpBUmxwa3hZalRhY1pyd2VlRFI2UUtQczVVQ3F0OXp6Slg2dnJHNGoxN2VERGRXUQ?oc=5"
  },
  "fd78d8f99510": {
   "company": "Waymo",
@@ -117727,6 +119545,15 @@
   "source": "证券之星",
   "title": "比亚迪大汉/大众ID.ERA 8X等 2026年第42周(10.12-10.18)新车预告_热点推荐",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Sc2ZfdWh0QzJSblNwblh5eWJGcEFNeUt0UEkwUEl4TUZLa3VEVVRrRW9KaEI2WEwySkQyWVAtLXFEZzB3Wnl1akQ5WWhUaHFXUk8xdGtwM2Rvc0R2UDd4TA?oc=5"
+ },
+ "fd9806b3f862": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "fd9806b3f862",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "13.98万起买AI大五座，空间和智驾能兼得吗？小鹏MONA L05对比3款新秀+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByLVdhTTFkXzZkS2wzdDRVYXByYm56NldBNS16QzZ4UjNSNDJfT2N4WU44VGlKOW95R1FHcHlScGVuQ2xvRi10eGJrUFp0TFhaZnJtc2JqNG15aWpacEl3?oc=5"
  },
  "fd9868bedd79": {
   "company": "Tesla",
@@ -117862,6 +119689,15 @@
   "source": "grafa.com",
   "title": "Pony.ai launches driverless robotaxis, targets 1,000 vehicles",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUxlYVpIS0xjSThkS29iZ0QzYTJCdEVLSmtub1JLekdJWkpPMEMtY21fdlNwbkxINUpGV2ZPM2VnSDRrVEoyU1ZCdmtHNlpTdUhOVVQ2YzV6d2kya1NhV25nQ2xoeXEzZDd0c001RVhOOE5PdlVodE5DZ2t5aFY2OEh0Y3ZKZVd4ekFjSXJDS2ZtSWY4bDdUUC1iYw?oc=5"
+ },
+ "fde7701a6630": {
+  "company": "XPeng",
+  "date": "2026-12-07",
+  "id": "fde7701a6630",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "13.98万起的大五座SUV，前排座椅真能放平？3车横评+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IT19DS1FxODI4emxMTFlNVHZxRXVWNFk0NGw2TkdCU1pIa0JZTkFmLWs1QktwdU1kdEx5dkxVeXNiZm5xUEdYRW1wbHBaX3E1dGZqanlBTUt0ODFWcmtJ?oc=5"
  },
  "fdf6b195ae4a": {
   "company": "NVIDIA",
@@ -118213,6 +120049,15 @@
   "source": "supercarblondie.com",
   "title": "A self-driving 2025 Tesla Model 3 Highland encountered oncoming traffic on a very narrow mountain road and its response was extraordinary",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRW5RVHFHNnVtb2cxTUkyWkYwdV8tQXVEazVMbnlmVDZrd3RHbG5ROExGTDdFZmtndmdPcW5paEtwOGpjSjJTWFB0TDNjc1BHMURQTjJnVWQtR2c3aHNrZ2YwOFpfRkJJWUJVVlBWTXpPYi13R2JlZlFNTkdhajhma3FvQlY?oc=5"
+ },
+ "fed945b14424": {
+  "company": "XPeng",
+  "date": "2026-12-06",
+  "id": "fed945b14424",
+  "kind": "news",
+  "source": "新浪网",
+  "title": "15万级AI大五座新选项：小鹏MONA L05与三款刚上市纯电SUV，谁更懂年轻人+FAQ",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wZFVnZWVoQ1FRY2h2TDdFNDF5eDNOQzBFc2VmM0RrOS1saFZMT1Uxa1diSC1sT3FvVHJGbWlob0x3bktoemNkNmEtckV1S0hBOFJRMzVUbkZ2TEZ4OTFFTWt4VWRfVTMwU0dXZGloNjllc0Z5dTYzVExveVRpOVk?oc=5"
  },
  "fedf363faf1f": {
   "company": "XPeng",
