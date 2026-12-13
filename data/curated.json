@@ -16,24 +16,12 @@
   "code_url": "https://github.com/ASGuard-UCI/safedrive-vla",
   "id": "2610.20609",
   "published": "2026-10-14",
-  "score": 53.1,
+  "score": 53.0,
   "stars": 38,
   "title": "SafeDriveVLA: Navigation-Conditioned World Model Dreaming for Conflict-Aware End-to-End Autonomous Driving",
   "topic": "vla",
   "url": "https://arxiv.org/abs/2610.20609",
   "venue": "CoRL 2026"
- },
- {
-  "citations": 1,
-  "code_url": "https://github.com/ShivaTeam/AutoVLA-D",
-  "id": "2611.12382",
-  "published": "2026-11-09",
-  "score": 51.3,
-  "stars": 52,
-  "title": "AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA",
-  "topic": "vla",
-  "url": "https://arxiv.org/abs/2611.12382",
-  "venue": "NeurIPS 2026"
  },
  {
   "citations": 21,
@@ -48,11 +36,23 @@
   "venue": "NeurIPS 2026"
  },
  {
-  "citations": 6,
+  "citations": 1,
+  "code_url": "https://github.com/ShivaTeam/AutoVLA-D",
+  "id": "2611.12382",
+  "published": "2026-11-09",
+  "score": 51.2,
+  "stars": 52,
+  "title": "AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA",
+  "topic": "vla",
+  "url": "https://arxiv.org/abs/2611.12382",
+  "venue": "NeurIPS 2026"
+ },
+ {
+  "citations": 7,
   "code_url": "https://github.com/lmb-freiburg/orbis2",
   "id": "2607.15898",
   "published": "2026-07-01",
-  "score": 50.4,
+  "score": 51.0,
   "stars": 33,
   "title": "Orbis 2: A Hierarchical World Model for Driving",
   "topic": "world_model",
@@ -76,12 +76,24 @@
   "code_url": "https://github.com/yang-luvu/Scene-Adaptive-VLA",
   "id": "2610.24590",
   "published": "2026-10-17",
-  "score": 48.8,
+  "score": 48.7,
   "stars": 5,
   "title": "Scene-Adaptive VLA: Efficient Autonomous Driving via Dynamic Layer Routing",
   "topic": "vla",
   "url": "https://arxiv.org/abs/2610.24590",
   "venue": "NeurIPS 2026"
+ },
+ {
+  "citations": 2,
+  "code_url": "https://github.com/daehyunwe/FrozenDrive",
+  "id": "2606.20110",
+  "published": "2026-06-18",
+  "score": 48.6,
+  "stars": 10,
+  "title": "FrozenDrive: Zero-Shot Text-Guided Driving Scene Generation and Data Augmentation with Parameter-Free Frozen Diffusion Model",
+  "topic": "world_model",
+  "url": "https://arxiv.org/abs/2606.20110",
+  "venue": "ECCV 2026"
  },
  {
   "citations": 3,
@@ -94,18 +106,6 @@
   "topic": "e2e",
   "url": "https://arxiv.org/abs/2609.26792",
   "venue": "CoRL 2026"
- },
- {
-  "citations": 1,
-  "code_url": "https://github.com/daehyunwe/FrozenDrive",
-  "id": "2606.20110",
-  "published": "2026-06-18",
-  "score": 47.9,
-  "stars": 10,
-  "title": "FrozenDrive: Zero-Shot Text-Guided Driving Scene Generation and Data Augmentation with Parameter-Free Frozen Diffusion Model",
-  "topic": "world_model",
-  "url": "https://arxiv.org/abs/2606.20110",
-  "venue": "ECCV 2026"
  },
  {
   "citations": 3,
@@ -136,12 +136,24 @@
   "code_url": "https://github.com/ZhihongCui/MoLaRx",
   "id": "2611.10720",
   "published": "2026-11-07",
-  "score": 46.1,
+  "score": 46.0,
   "stars": 0,
   "title": "Locating and Repairing Domain Shift in VLM Trajectory Planning",
   "topic": "vla",
   "url": "https://arxiv.org/abs/2611.10720",
   "venue": "NeurIPS 2026"
+ },
+ {
+  "citations": 4,
+  "code_url": "https://github.com/KELISBU/CCFM",
+  "id": "2607.04451",
+  "published": "2026-07-05",
+  "score": 45.9,
+  "stars": 5,
+  "title": "CCFM: Collision-Constrained Flow Matching for Safety-Critical Scenario Generation",
+  "topic": "safety",
+  "url": "https://arxiv.org/abs/2607.04451",
+  "venue": "ECCV 2026"
  },
  {
   "citations": 2,
@@ -166,18 +178,6 @@
   "topic": "vla",
   "url": "https://arxiv.org/abs/2612.04922",
   "venue": "NeurIPS 2026"
- },
- {
-  "citations": 3,
-  "code_url": "https://github.com/KELISBU/CCFM",
-  "id": "2607.04451",
-  "published": "2026-07-05",
-  "score": 45.3,
-  "stars": 5,
-  "title": "CCFM: Collision-Constrained Flow Matching for Safety-Critical Scenario Generation",
-  "topic": "safety",
-  "url": "https://arxiv.org/abs/2607.04451",
-  "venue": "ECCV 2026"
  },
  {
   "citations": 0,
@@ -300,11 +300,11 @@
   "venue": "IROS"
  },
  {
-  "citations": 45,
+  "citations": 50,
   "code_url": "https://github.com/QwenLM/Qwen-Drive-1.0",
   "id": "2609.00111",
   "published": "2026-09-01",
-  "score": 37.3,
+  "score": 37.9,
   "stars": 590,
   "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
   "topic": "vla",
@@ -312,11 +312,11 @@
   "venue": null
  },
  {
-  "citations": 12,
+  "citations": 13,
   "code_url": "https://github.com/groundingpi/GroundingPI",
   "id": "2609.39601",
   "published": "2026-09-01",
-  "score": 37.1,
+  "score": 37.4,
   "stars": 457,
   "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
   "topic": "vla",
@@ -324,27 +324,27 @@
   "venue": null
  },
  {
-  "citations": 15,
-  "code_url": "https://github.com/XiaomiAutoL3/DriveZero",
-  "id": "2609.06055",
-  "published": "2026-09-05",
-  "score": 36.8,
-  "stars": 155,
-  "title": "DriveZero: End-to-End Driving Beyond Human Demonstrations",
-  "topic": "e2e",
-  "url": "https://arxiv.org/abs/2609.06055",
-  "venue": null
- },
- {
-  "citations": 38,
+  "citations": 40,
   "code_url": "https://github.com/H-EmbodVis/SimWAM",
   "id": "2608.07468",
   "published": "2026-08-01",
-  "score": 36.5,
+  "score": 36.7,
   "stars": 220,
   "title": "SimWAM: A Simple World Action Model for End-to-End Autonomous Driving",
   "topic": "e2e",
   "url": "https://arxiv.org/abs/2608.07468",
+  "venue": null
+ },
+ {
+  "citations": 15,
+  "code_url": "https://github.com/XiaomiAutoL3/DriveZero",
+  "id": "2609.06055",
+  "published": "2026-09-05",
+  "score": 36.7,
+  "stars": 155,
+  "title": "DriveZero: End-to-End Driving Beyond Human Demonstrations",
+  "topic": "e2e",
+  "url": "https://arxiv.org/abs/2609.06055",
   "venue": null
  },
  {
@@ -408,6 +408,18 @@
   "venue": "RA-L 2026"
  },
  {
+  "citations": 1,
+  "code_url": "https://github.com/rai-opensource/vernata",
+  "id": "2608.06919",
+  "published": "2026-08-07",
+  "score": 30.2,
+  "stars": 24,
+  "title": "Vernata: Self-Supervised Learning of LiDAR Point Representations",
+  "topic": "perception",
+  "url": "https://arxiv.org/abs/2608.06919",
+  "venue": "IROS 2026"
+ },
+ {
   "citations": 0,
   "code_url": "https://github.com/wangwen-banban/EMPIRE",
   "id": "2608.22449",
@@ -432,16 +444,16 @@
   "venue": "IROS 2026"
  },
  {
-  "citations": 0,
-  "code_url": "https://github.com/rai-opensource/vernata",
-  "id": "2608.06919",
-  "published": "2026-08-07",
-  "score": 29.1,
-  "stars": 24,
-  "title": "Vernata: Self-Supervised Learning of LiDAR Point Representations",
-  "topic": "perception",
-  "url": "https://arxiv.org/abs/2608.06919",
-  "venue": "IROS 2026"
+  "citations": 15,
+  "code_url": "https://github.com/ASH-2046/SUV",
+  "id": "2608.03084",
+  "published": "2026-08-04",
+  "score": 29.0,
+  "stars": 34,
+  "title": "SUV: Future Scene Understanding as Video Generation for End-to-End Driving",
+  "topic": "e2e",
+  "url": "https://arxiv.org/abs/2608.03084",
+  "venue": null
  },
  {
   "citations": 0,
@@ -454,18 +466,6 @@
   "topic": "prediction",
   "url": "https://arxiv.org/abs/2607.06957",
   "venue": "RA-L"
- },
- {
-  "citations": 14,
-  "code_url": "https://github.com/ASH-2046/SUV",
-  "id": "2608.03084",
-  "published": "2026-08-04",
-  "score": 28.0,
-  "stars": 23,
-  "title": "SUV: Future Scene Understanding as Video Generation for End-to-End Driving",
-  "topic": "e2e",
-  "url": "https://arxiv.org/abs/2608.03084",
-  "venue": null
  },
  {
   "citations": 2,
@@ -532,7 +532,7 @@
   "code_url": "https://github.com/PolyU-VCLab/OSWAM",
   "id": "2610.35850",
   "published": "2026-10-26",
-  "score": 22.0,
+  "score": 21.9,
   "stars": 27,
   "title": "OSWAM: An Effective World Action Model with One-Step Action Generation",
   "topic": "e2e",
