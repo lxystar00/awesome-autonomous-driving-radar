@@ -2,7 +2,7 @@
 
 > A **curated, auto-maintained** list of ~100 high-quality, open-source autonomous-driving
 > papers from the last 6 months, plus a daily industry tracker.
-> Updated 2026-12-20 · 1,404 papers tracked · 49 curated.
+> Updated 2026-12-21 · 1,403 papers tracked · 49 curated.
 
 **Selection rule.** A paper is listed only if it (1) is primarily about autonomous driving,
 (2) has public code, and (3) shows at least one strong signal: accepted at a top venue
@@ -112,132 +112,132 @@ with a per-topic cap. See [`scripts/rank.py`](scripts/rank.py).
 
 Latest 14 days of news, official blog posts and new open-source repos from tracked companies. Full daily feed in [`daily/`](daily/).
 
-<details><summary><b>Waymo</b> (209)</summary>
+<details><summary><b>Waymo</b> (202)</summary>
 
 - 📝 2026-12-17 [Beyond the Crash Test: What Being a "5-Star Safety Organization" Actually Means in Practice](https://waymo.com/blog/2026/12/fia5star/) <sub>official blog</sub>
 - 📝 2026-12-10 [Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale](https://waymo.com/blog/2026/12/swissre220milestudy/) <sub>official blog</sub>
 - 📰 2026-12-19 [FIA gives Waymo's whole US driverless operation five stars, not just its cars - The Electric Viking](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYY3cyN1JUdHdsYmNIRHJ4clZGbVZNdEZnYnhQcjRtalU5bFFwS0s5cVVwTzI1aVp4Y2Mw?oc=5) <sub>Howl.link</sub>
-- 📰 2026-12-19 [Colorado Lawmakers Target Waymo Ticketing Gap in Denver](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdmphTzBFUEhRSFpZdGNMcHc4ZkZKVUVZSmFsanZiZ3hpZTYyN0pobEpSdDJ3ZEdpOXloWDNBWEVyMW4weHpxUzB4eHZkaVZTakN3R0xZcTB3UmxRelRXeEZPbmNTaThDNHhHOFUwTjhQeHFzNEViMGI4aVE0QmpwWXZzZGUzaV9xNU5Yb2Q5NXNyRWdDU3RQUFdhekdQY2I1TllfaWlB?oc=5) <sub>Hoodline</sub>
-- 📰 2026-12-19 [Waymo could bring fully autonomous rides to Philly next year](https://news.google.com/rss/articles/CBMif0FVX3lxTE1FOHFPMGxZR0JmUWlfS000WHQ4c2RFckRPdWkyR2FWTWtrOTRtYXpUc3lkZmFmY3ZRSTEwVzZDT0FjZEE5UTZtWTJaMi1ZUFlhTlJsMHJUTjZpSTRscmlJNDFnMnNwVUVxXzQyX2laNDZZdjZ1eWVZMXNnSExLdUE?oc=5) <sub>WHYY</sub>
+- 📰 2026-12-19 [Waymo Lobbies New York to Revive Robotaxi Plan Hochul Dropped: Report](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmgtVnN0QVJsSWtZM09BdlV6Q1lpcGFrd1JHeVk5VGNuWjRBUXl1SV93NmlrX0t6MkZiWTZucUdlcDZoS0hLLUhBRXRxYXZ1Ynh6bE5kYWZxeE5GbEFQMjY0MkR5Q1JpMjdGajR6a3ktU2RWbnB0VGpEcUtTMlZZaHhxU05vNnpQQVQzOWFrcHRHdWNxYUluNzV5RVZqZllxUEVNOWhvSQ?oc=5) <sub>Electric Vehicles</sub>
+- 📰 2026-12-19 [Waymo Filed 1,113 of 2026’s 1,375 Self-Driving Crash Reports](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjVhNzh5OGZEYThjLXZFNXVUY1dwR0w2YWYyQ0VfTFAwbmlCM2hsc0dPcF9DMXA3SkUwRzlWR2xZbkNnSDRmRG54V3cxSkFUOTJvT1NIQ29uWFRzanZOUnRTUTAyVFl2NGx2Q0RIaGlTNUs5VmZMVEhOOWZaVnRRa3hkMUp6Tzc1SDBpSk93?oc=5) <sub>FourWeekMBA</sub>
 
 </details>
 
-<details><summary><b>Tesla</b> (335)</summary>
+<details><summary><b>Tesla</b> (315)</summary>
 
-- 📰 2026-12-20 [AI Über Alles (Conquers All)](https://news.google.com/rss/articles/CBMickFVX3lxTE4xYUhKZnM2V1FxWVhIWkFRcXhhcFlfTklZQktuQldXa1p3MXg1YkN5ZnA2UHNrWVBjd25rUzJmVUFzWkxIdE50UFhhZ3N1YTdfaFhPb3p6S1ZoZkxMQ3I1T2h1T1FncW9hNjhvQm01ckZVdw?oc=5) <sub>CleanTechnica</sub>
+- 📰 2026-12-20 [“开着同一款特斯拉，为什么只有我不行？”……FSD为何在韩国受阻 [Why&Next]](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvSmF2VS01d1kwVWVkckgtRnJGcUJYV1BDbVdwM2R5cXNZemFGdFcyYW5QWjQtVWc4WUs3RV9ROExlRkowWk5od3pkNlJQZnFlTlRUVENMWXZtaGMxOFpSazFJdDU?oc=5) <sub>아시아경제</sub>
 - 📰 2026-12-20 [Chinese Tesla FSD May Differ from U.S. Version Even if Approved in Korea](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQXl6a213MThfazIzb010NHlHTVhmWXZFZHdvRnhySTZ3X1Zvdmp2OWoybGp6M0Z1aFF3OWg1REVuM1I2UHR6bTNZUG8wcVdRejlDeFNMdTJid1U?oc=5) <sub>Aju Press</sub>
+- 📰 2026-12-20 [AI Über Alles (Conquers All)](https://news.google.com/rss/articles/CBMickFVX3lxTE4xYUhKZnM2V1FxWVhIWkFRcXhhcFlfTklZQktuQldXa1p3MXg1YkN5ZnA2UHNrWVBjd25rUzJmVUFzWkxIdE50UFhhZ3N1YTdfaFhPb3p6S1ZoZkxMQ3I1T2h1T1FncW9hNjhvQm01ckZVdw?oc=5) <sub>CleanTechnica</sub>
 - 📰 2026-12-20 [Driving a Tesla Full of Friends Home From a Concert, His 2026 Model Y Spotted a Wrong-Way Driver Around a Corner and Calmly Changed Lanes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0I2ZUs1NE03U1FLQnRFWVNtNU9yRFg2S3VDUENjaGxEM01qTm9vT2lpU0dqU3paSGczS2t1Wjd2YlBRWkVsakk1ckswR3ZqdGJXVVlTR0dseUhFM0dZdWVRRmZjRWZEbzZrN3N1ejBSZWpCVUl5eGI4N015Y19BakRLTXFjSzVGZ04waXdwU1NHV0daZ2J4RzBQT0JxMDBlTlBBYmJzMjh6MmdRaXBPcm1lcE85ZjhqTmM5clRUR2tCZw?oc=5) <sub>Torque News</sub>
 - 📰 2026-12-20 [特斯拉FSD v15实景视图爆火，日本初创7小时复刻](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sQlJaLWhJZXA0bGNCM2ZoTGt2azUwTThkc2tpR0x2a1M3RW01SHp5U00ySVNHLUlkWGVMd2dfTHF0ZzEwRnh0cGYxeE56R3piN2t5b1Y3WW96dlhNSXc?oc=5) <sub>汽车之家</sub>
-- 📰 2026-12-20 [“开着同一款特斯拉，为什么只有我不行？”……FSD为何在韩国受阻 [Why&Next]](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvSmF2VS01d1kwVWVkckgtRnJGcUJYV1BDbVdwM2R5cXNZemFGdFcyYW5QWjQtVWc4WUs3RV9ROExlRkowWk5od3pkNlJQZnFlTlRUVENMWXZtaGMxOFpSazFJdDU?oc=5) <sub>아시아경제</sub>
 
 </details>
 
-<details><summary><b>NVIDIA</b> (237)</summary>
+<details><summary><b>NVIDIA</b> (223)</summary>
 
 - 💻 2026-12-09 [NVIDIA/halos-safe — NVIDIA Halos SAFE is a safety evaluation framework that accelerates autonomous vehicle validation with simulation-based NCAP, DCAS, and SOTIF test suites.](https://github.com/NVIDIA/halos-safe) <sub>GitHub</sub>
-- 📰 2026-12-19 [GTA VI PC Ports Split: 2 Branches, 0 Rockstar Approvals](https://news.google.com/rss/articles/CBMilwFBVV95cUxPanRaNjY5MmFGYXhtaVFrTng2dzFNcFdySjBHTGlEZEIxOWdpenRIeHVkWFl3VUZ0Vndhck5XSDF1aF9VcmpJbnF6ZTc3ZEJ5MjZJVXQ0ckxwN0hjYl9NRVV1OFQ3U3MxazBKYXBjaDFNUFAzdHFqR1BkeXA1bVhfNkFndENtZDVwVlplMllHdFpwdm9nR0FB?oc=5) <sub>shattered.io</sub>
-- 📰 2026-12-19 [NVIDIA GeForce RTX 5070: specs and buying advice](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jTWZ1ZHFjWTBYZUdFME5LS1NPcDdnMmNLMjdEa1RPRjZ3S2Z3dW5NNGZGOXdmdWtISm5iaGNwcHJHVzhWZGZaSl9VMzZkNUhvZVJiZ1RhaVFEYUFsSEMydlVHdnFESVVwWm14ZEd2NWxGenVkbWI1TmFHdHIyQQ?oc=5) <sub>NeoTeo</sub>
+- 📰 2026-12-19 [Trump administration blacklists Megaspeed unit](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWtnVzV5bUcxdGJUeDFKaDE3VVBpMVdLN2gyZ24ycWJ4WWZBMld5c1pFUWRYSDU3RnFMa0xheERic0xacUVVUDJHeHdMZGNQcHV2RlJUY2w5QUZ1d19oRTgtRnlYeUwwVHZxZEo3dnZFMXlLUldndUZEampGeFl3dXdKUkR2WXRMTUN5TzZZT0dZLWwxMUFXanBzUFozc3RyVGZkQnQ2R2hjRzJH?oc=5) <sub>93.3 The Drive</sub>
+- 📰 2026-12-19 [Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNHo1ZUFGOVU0MEtoaWVla1BVUWtYVWh5QXVud3Jmdl9Ld0NGaWg4UkdWZjNHQnoxdkViSFYtbHVYaWMzRTFDRHAyUlZLLVBFMnN0UVQ2Mno4ZXBzcjk4ZF8yRTFPWkEycG5yQ3JiSG1HY1VLTEh4a2tNMnpnUWxWZC0tUDlJRUFBVC1PNVI5SW5TekN3Q0cyMUdBTHlQRmc3Smd1OXlBX3lueUI4VzU3UmRrdEhMSC1XMlUxVDlvbjloOUlkWjFteDJ4V1B5U2ZPcVE?oc=5) <sub>News4JAX</sub>
 - 📰 2026-12-19 [A test of the unofficial GTA VI VODKA port v0.8.0 showed 89 FPS with DLSS 3x in 1440p.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHpBVGpRUzEyT3RVSlRMbHRJZUszdkRIV0JybjN4alRFQWRQMTBNN1htbmRzWVhpR2hhS2RoWXUtY0dCTjZGT3I3S1FPNHJNTjdJRlVDVGV4WUNNNm5zVVBPdGpaQlE1eHFnaE1TWEx4N1NfMGxyZGZHQ2hrRVZDcWcxdnBqUkVjNGY4ak95aUZYMVFQaGx4TG11aWVxOTFuRGw4MzlZZUd6RHIzOVQ4Zw?oc=5) <sub>GameGPU</sub>
-- 📰 2026-12-19 [Sony will study the smartphone market for PlayStation 6 sales.](https://news.google.com/rss/articles/CBMingFBVV95cUxNVUpZb1NBRTBVVkhsSjdQZy1VYXEzN2cydU1yMXVPQ2xwWWxLTWFhbUF6cUNTOUNqemRTZnljY0NFZW41d0R6NHlXeTdOQWhtSmRPTjg1WDlRNzFBSkJ1TzVEQmtQajdSVndWLUZLakQyZ0N5WVg1NE56UXlON2taVVFPMXY0Tl95NWF2Y0lORFk4Nk42cS1MZExSNEI3dw?oc=5) <sub>GameGPU</sub>
+- 📰 2026-12-19 [Nvidia stocks fell 35% in 2026 as AI chipmaker faces fresh challenges](https://news.google.com/rss/articles/CBMirwFBVV95cUxPd09uYXItMGd0cG9JZWl3bmNLZTc3Y2NvUXZISmRWN3VaUFNOY3g5a2dnVVdqMjA2bEIxNzFwMFo0enBvM1BqdmhUYWRsbVpNamxkbzBSTGV0Rnd6aDRpZk1INVJIRW5udThHNmFURV9maEw1MGVPV1QtbHQ3eTZQUHZXNHQ4WFNlUTlpUFZMTG1vclNWYUJOc2JoaFMzUUJWMWdHeFBremVBcVY4X2RJ0gGrAUFVX3lxTE1aNDB1QmRxRWkwempNRU1ua3pwc1M3d3BfMm9Xd2Q4cTZCNFRVMDByaWFpVmFVUHlYVHM2ejRWU181SlIxQ29WdU5uQnNaNFd1QUEyMU4yQkkwVjlIdi1FNXltaEtVbG5nbTBlaUZrYk93VWlSNllxaUpHeW9wb0stRXhFUFJ4dVg0MlltbF95dnFnVjBLcEJQQzU2dklJOGZHWDNER1lXS3JxQQ?oc=5) <sub>The News International</sub>
 
 </details>
 
-<details><summary><b>Wayve</b> (38)</summary>
+<details><summary><b>Wayve</b> (34)</summary>
 
 - 📰 2026-12-20 [AI can't beat our Knowledge, say London's black cab drivers](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XTnpudk9FUWhRMVBGVjQySC03M0IzZGJSbGNxR0wwRjJwS2phUTFPSTY5RWNLUzBNVV9oRW1wRDhZaFBZRzZ1WTV5Yw?oc=5) <sub>Bangladesh Sangbad Sangstha (BSS)</sub>
-- 📰 2026-12-19 [Daily Mail tests self-driving Wayve cab to see how it makes decisions](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGRzS2Nvb1FCc1p4cm1wUmhxU0lNNUdFekRYcDhCa3NNZDl0MjMyNTk3aEJvaDZ1TVdqY19rRV9McWt2TW5na3MyZS1OYm1sbW9jNE9hb2hsWnlxamV6R0cyaVZtUVFuLTE0RXFHRzV4UlNNN2VkYmZSbVBsaHVkSWh4Wkh5aThubS1oTVF0SGdFX1VTc0oxRTJLQ3Y?oc=5) <sub>Daily Mail</sub>
 - 📰 2026-12-19 [Inside Wayve’s London robotaxi: how its AI learns from danger](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOVV3T2V1Y2F2alJKSTN4aFBDaV9NcktrMmNFU29HbzhwOERGbS1EdmxyRDdOdVc4LVM1VWZsSFFKczdOU0hUUEFyRDN2VWZ1eUFYVkxaWHdKX3AwRjQ3eDM5aElRdFVFbjhSMHFQWWFmTGZQY1JtTjJScFQ3SEc5OEYySV9IdVlCOGlfS2dFclpVQTA?oc=5) <sub>Periskopi</sub>
+- 📰 2026-12-19 [Daily Mail tests self-driving Wayve cab to see how it makes decisions](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGRzS2Nvb1FCc1p4cm1wUmhxU0lNNUdFekRYcDhCa3NNZDl0MjMyNTk3aEJvaDZ1TVdqY19rRV9McWt2TW5na3MyZS1OYm1sbW9jNE9hb2hsWnlxamV6R0cyaVZtUVFuLTE0RXFHRzV4UlNNN2VkYmZSbVBsaHVkSWh4Wkh5aThubS1oTVF0SGdFX1VTc0oxRTJLQ3Y?oc=5) <sub>Daily Mail</sub>
 - 📰 2026-12-18 [All jobs at risk at Scots car company as firm is forced into compulsory liquidation](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjhyY2RNa2JGWEJYVkl4WVF1eGdjclduNzhVLU1YeHVmZnlHMnA5UHR0SjZKN3hHVHU1QmtoQlhtSnlXcjZLdFp5V2ljSEZLV1B6X3FERVFMdzRpblpHT3hxd1M5Wks4NktNVTdIbTRoemVZSm85ZkpNcmlfaUpLUA?oc=5) <sub>The Scottish Sun</sub>
 - 📰 2026-12-18 [Car buyers put cost and safety ahead of latest vehicle technologies, FIA study finds](https://news.google.com/rss/articles/CBMitAFBVV95cUxORWlIdkRzT21Wd0NBUlI2NjQtTV9YSXhRcVNsUk5oWTRvYXAxdEJpanhzSllJdEdpaVRieUxTZ2dfRzZMd0x1OHhycWNYVThqdWNCUmpWNlFVYkp6eVFoRWNfOVU5UzhxQXkxX25qcHhQUVllUFNVbVlaRE14Z245Y054NS1Hak1EYThGTUxYamZwSE5sc1EzakZyOXV3VnZRNkloaGFva2xXcnYzcVU5ZFNaVG8?oc=5) <sub>Zag Daily</sub>
 
 </details>
 
-<details><summary><b>Momenta</b> (192)</summary>
+<details><summary><b>Momenta</b> (184)</summary>
 
 - 📰 2026-12-20 [铂智7深度测评：20万级合资纯电旗舰，14.78万起值得买吗？3个维度说清+FAQ](https://news.google.com/rss/articles/CBMickFVX3lxTE9xcmZKQmVtODJYbzVBOU44aFBoVUd1V2NJMXVSS25zbzdYR09MUERkYXRNajg0RjZrbFBxS0E5N0V6QU9ObWdvRmtYQ2ZLVzByNnBqVU1FSkJ0bUZ2c2htUmh0RmJ0bnlfUlQ4RnJuNjhVUQ?oc=5) <sub>新浪网</sub>
-- 📰 2026-12-19 [限时11.99万起，日产 NX7 领衔的5款最近推出的合资新能源SUV怎么选？](https://news.google.com/rss/articles/CBMickFVX3lxTE9jOTl6NktlVi1Jai1QUDA0VUdYVGhISFIwV3NyM2pWb0VHUW1vRVdPWUJVTV9tckp5TFR0anhOY1BYZVBZUWE3ZWJVZDgyRWJiTjEwN05Pa1JWQ0Qtcjg0ck5DZDF1QmI3S0JoRG5TcEVNdw?oc=5) <sub>新浪网</sub>
-- 📰 2026-12-19 [New 2027 Buick Electra Encasa PHEV 2.0T Gets Momenta R7 Tech](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjZQWGZsbG5ncjBlMnJnT3J1VmNkTnJpTFhrdExaTF8yY2xlN0ktbUpFRERvdzFaYVZMYnJFT21NRjUtR0xhNFNhV0E4LWtQYnNZUFl0ZEFNaEc4SzJzZlhqQ1lSaDN2RHVIc3d5S0ZiYkl2clk5VWRnNm1DSEl0RUtlM0pjQW43WWU4WXdidFItQkZSQTR2WjNUY08yNjQ?oc=5) <sub>GM Authority</sub>
-- 📰 2026-12-19 [新款奔驰S级正式上市，搭载Momenta R7智驾，售价101.6万起](https://news.google.com/rss/articles/CBMiW0FVX3lxTE80Z0YyNmZrMV9UTl9JZkFIWUZCVG53VGtIZDFIWl91ZkJIeFlkOHdxN2ZWM1FmQXZ0bXV1amYxdXBfckVPc0p4b1BpMEFUQjdocjJwaWxwcFBsLVU?oc=5) <sub>汽车之家</sub>
-- 📰 2026-12-19 [新一代奔驰S级101.6万起售，交付即带Momenta R7智驾](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YZTRBVXhXSVBVWkV3djdFNEFBU2ZRREJxMWRDams5dk5vWmlQaEF4aURjRjBOZHhEZWRFYi1NWWtGblA0d0RQTkdOTGxoVUFkQVBjZUlzM1JQQ05rb1Q0Qjh0dk1QT2l4OXBmWlVlb0Nxa21PcllIUkJLMGI?oc=5) <sub>新浪财经_金融信息服务商</sub>
+- 📰 2026-12-19 [ID.ERA 8X测评：德系增程凭什么45天交付破万？3个维度说透+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WSGxYbWhmTFNDSGZUbWdZaktxc3ZUdDRmcUJENThmZTZ0bWVwbWp4UXpneXhXUEdQbEl0d0c0eGRoQW55dGxwQVZRSTZSd3llTDJ5aEItYjBaZlZKM2pR?oc=5) <sub>手机新浪网</sub>
+- 📰 2026-12-19 [AION V霸王龙家庭版评测值得买吗？3个维度说清650智尊版的真实体验+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SYkE5TjRTaDJhSGlUUGZWaDd5T0czVmRuUWNZYTZlU1pOekhuR0Vya3BmdkVDRU9lV0NRdFU0WkpHd0dKTlVYYmFGODhzNmxLOEhRT29FZlBzTjRodHV3?oc=5) <sub>手机新浪网</sub>
+- 📰 2026-12-19 [4款近期合资新能源SUV横评：15万级到26.99万起，低配够用吗？+FAQ](https://news.google.com/rss/articles/CBMickFVX3lxTE1MOFdvYXM1S2FMaHBXeUdYcEtNOWFjTDE4Q0N2bVViQl9vRV9Oa2Q2Yk9NeHdvR3JiT3hzNzFSLWRRRF9jbHhNV3BWQUl2b1FhcUpjNjFhNmY3dDdwU0JoeW1WSUxhMDdVdlZQUTBBcmh6QQ?oc=5) <sub>新浪网</sub>
+- 📰 2026-12-19 [2027款奔驰S级上市：101.6万起标配Momenta R7，这次真值得买吗？+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tS2xkZHNMWEtOalQ1Nm1nVmV5NC03RFNJdXVmV1NIY2w2TmVoOHNwWC1id3E2SXE1enJjbGRuR193UUFNWENCMV9KOHduZmxjS2VRMnJISWIta2hIMkNn?oc=5) <sub>手机新浪网</sub>
 
 </details>
 
-<details><summary><b>XPeng</b> (296)</summary>
+<details><summary><b>XPeng</b> (268)</summary>
 
 - 📰 2026-12-20 [4款大五座横评：小鹏MONA L05把时尚与大空间兼得，年轻人第一台车选谁？+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzQ2hoa2JJaDAtSHp6azlFeXRZeF93UkRXYmtqV0tLc0lFSW5pQTltZGcxcUI4ekZseDJhb0NLLXI4VFpGSWxMbXhQT1F6d2RmOUlaVi1HN0Nac3BrT004?oc=5) <sub>手机新浪网</sub>
 - 📰 2026-12-20 [三款大五座新能源SUV横评：小鹏MONA L05用2940mm轴距与87%得房率交出2026新答案](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTE5yZENqMXhqREUwMkVwSXRGWTRWbG03TnFKQ2tZWWcycGc3dVpnLW5fN21mOXdHdnUxQ3RQWjFhRFJycnJSWWp2cHdVSi1NXzdIdkdzV1ZrSzJCMlZn?oc=5) <sub>手机新浪网</sub>
 - 📰 2026-12-20 [2026大五座新能源SUV横评：深蓝S07、零跑C11、小鹏MONA L05谁更值得看？](https://news.google.com/rss/articles/CBMiX0FVX3lxTE10TTF5ZmZucU93SUdzYlRMeUd5dVZqbzdxTXhERjllbXpPWU9uX0R1eGw0eXBLRGZROWV1R3RYanJsT0pSNGN5VjRmdDl3NW4zeW1TbFFIZnJ2VzJHZDQ4?oc=5) <sub>手机新浪网</sub>
-- 📰 2026-12-19 [预算15万，小鹏MONA L05、零跑C11、深蓝S07、乐道L60怎么选？2026新上市大五座SUV四车横评+FAQ](https://news.google.com/rss/articles/CBMickFVX3lxTFA3M2MzRWhKV01yZ2FFa2ZZMFNIdHRWNzBIM2xRM3J4a3FETEV6MXZiTk9zSTQ4VG5QZ3dkQzRaM0VXd0VwcFVkMy1EUzVJQ1U5bkRhTFhhRmxYU2NVeEJkTzNEVzIzeWNHWTFlYV9zMHNUUQ?oc=5) <sub>新浪网</sub>
-- 📰 2026-12-19 [【视频】小鹏GX：为L4做准备](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zbUw1b2Fiazg5WG0wYVhydWNRdmdNR3o3MHZkeVBxZzBsc255bGhkQTE3RjRldGItVXV6aFZuV2dSOTl3M0g2bFhubERiWjk5WmZNbmIxc2Z3eTg?oc=5) <sub>汽车之家</sub>
+- 📰 2026-12-19 [13-18万大五座新能源SUV，小鹏MONA L05对比零跑C11、深蓝S07、海狮06：四车怎么选？+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Qcjd2bXo1YnV0OE9KYjBmWWFIOWE2WXdnZ1daTGlnSFVaaklSa0NnV0FTV0MtRklfX1JYNFZjTDlNdDhuT0wza1BpUWZVNHpGYzM4Zl9xWHFkZ2RvcERB?oc=5) <sub>手机新浪网</sub>
+- 📰 2026-12-19 [四款纯电大五座SUV横评：小鹏MONA L05领衔，13.98万起把续航空间快充拉满](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXMWhrNUo5dXpRdS15VlVqTmRBODR2cld4dXF2QjlxRWVOZjk0NGJzWU5VQk1UNmNDR2FYRV9nRVh5Q2tVdVZYLWtKSmlKc1MtVGtUajRISjZaSGRFNUlR?oc=5) <sub>手机新浪网</sub>
 
 </details>
 
-<details><summary><b>Li Auto</b> (209)</summary>
+<details><summary><b>Li Auto</b> (198)</summary>
 
 - 📰 2026-12-20 [德国车评人试驾理想L8落泪 单轮10000N悬架](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PVFp5cW1mNzAybFZMbEtVaEhpbmpqeHZnRVNEYlh0M3V4S3pNNHBlV0FYWkxkVUtVR2JwVFhCSVpENGNQeUdTZXczRk4tN2lLc0duMnJBT19PaElURlE?oc=5) <sub>汽车之家</sub>
-- 📰 2026-12-19 [理想L9换条轮胎那么贵吗？看到一个理想L9的车主吐槽，说他的L9右前轮...](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NYnZKZHI4RU4tWmd2NVMtV09rU3VJa2gzbVJHM0dsSDBsS1FwQXpEbGNBb0Y5YU1ZckJScktSbGZXdHZ1dndBc2Y5cW0wZThHTkIzOUtOYm9BUDVjV0E?oc=5) <sub>汽车之家</sub>
-- 📰 2026-12-19 [合资车和新势力车哪个好？3个维度说透2026年怎么选+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OVWJrcTVaaDE0ZGdJbUVaRU9DY19Fc2hQbzVtTjgxS0lMZVduRnp2cld6M2trTU54d09JTjVpckVaWmR1elAzMG9fZGpEWHRrXzByY21uOHhUWlFXNlJn?oc=5) <sub>手机新浪网</sub>
-- 📰 2026-12-19 [城市NOA车型怎么选？7万到50万价位全解析，3个维度说清+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb25UeGV5bWVXUlBZWjdzYkZPMUxaV3pKZE1JVDZPNWJMUmZjWU5HaDNzczRWekx3TXJqTmR2eUFiU3dQSDBnN0NsVllKWlpZRm5INTN3XzRidG9LSlg0?oc=5) <sub>手机新浪网</sub>
-- 📰 2026-12-19 [手握40万想买四颗激光雷达SUV？问界新M8、岚图泰山、理想L8三车场景化导购+FAQ](https://news.google.com/rss/articles/CBMickFVX3lxTE1Tb0JoeTZ3dThqcFJTYmxuUzRWUkVhY0d0NU9hRWozUVBHWVVuVVFkM0p6WTZEbmRZVEhtVF85Mi1GMVJmQXdqSjBnY1cyVjN4Y0NXLWJhUk1XZ3pETmVLckVJWEF1aE5wNEI1X0g5Um05dw?oc=5) <sub>新浪网</sub>
+- 📰 2026-12-19 [最贵的理想i系列来了，理想i9申报图曝光，预计50万+？](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xUjhybVU5dDlPem5QOEZfSkUwNnU1dTFYQzRsWVdJbGtSR21jaUVSUHZQOHJTWjV2OENMZ0pGWGxCNjZhSVJibHZFNFExSVR3VjhBVDlaZGtxd2NsV2c?oc=5) <sub>汽车之家</sub>
+- 📰 2026-12-19 [哪些车有自动泊车代客功能？2026年5款实测车型3个避坑点+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBORlNZUEFoeURMSnlSbnVtSFNXR1FLS1ZJQzZuRkd3Q21oYzFUV2VzeG53UEVjWGhib0s3aTd2dUhiWEpYVVNCaU1RR0xvUGZUSlZ5QnVHSFdGRWJWeFlB?oc=5) <sub>手机新浪网</sub>
+- 📰 2026-12-19 [全家出游开四款增程SUV，问界M7和理想L8的后备箱差多少？](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0bmRCSUJDZE5tOVRLM0pibUwyZHZtMUV1Ym9XdEJ0REJidXFtQmlKQ3A3dEtyN0NpVncxbzdxNFNlR2NQLXBVQ1BOYklhZjZOcjBKeXcweGNMU2s?oc=5) <sub>汽车之家</sub>
+- 📰 2026-12-19 [六座带全家出行，奕境X94.8秒破百 vs 理想L8怎么选？](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yTmc1WTBTbzhKaktFdGhlVWF5MkNjTEFYbDdsWTBJR1N2ZFp6NVM5MExwT2VSNHV4UkJaZDV3eGZfd3VFWm80Q2lHdHBiUTBQQmUyX2pFdU5GMWc?oc=5) <sub>汽车之家</sub>
 
 </details>
 
-<details><summary><b>NIO</b> (253)</summary>
+<details><summary><b>NIO</b> (242)</summary>
 
-- 📰 2026-12-20 [【网通社快报】蔚来李斌在NIO DAY 2026媒体沟通会上回应智驾收费话题](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HRGdFSU5qRHBSQXUzZTg0ek9MRXQ5Y3NRLWFOa1JiNnhrMXY3MGNXX3o1SkRjNmVNT1d4VlMwRXZIVk1tWk5JNUMxRVU?oc=5) <sub>凤凰网</sub>
-- 📰 2026-12-20 [李斌称蔚来有信心实现2026年全年Non-GAAP盈利](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hUDN1bzdQbkFEVGlpV013aGdlRlBKQ1FFX1E0YU45dm9iaDJPMTM0Z0J3WDFua2VBUnBlc1FOck11ckJUa290TTQzbEY?oc=5) <sub>www.itsdw.cn</sub>
 - 📰 2026-12-20 [小鹏2027年二季度对新用户推智驾订阅](https://news.google.com/rss/articles/CBMigAFBVV95cUxONGF0cVh5TlFpZ3N5ZllaZWgxSk5xZDZzM1A0eDUwSTd1dGdVSXZYZEhyOWRSWl9YWmo5ZFBBemZydXNkbENBN0o4TV9sM1pyVFE2ZVRvVzNHbUg1ZDVVcF92MGhvalJrUUdXbmlvb2F6TDUzbHVBQkd5UF9YSm15OQ?oc=5) <sub>新浪网</sub>
-- 📰 2026-12-19 [蔚来ET5T升级900V架构与102度电池包](https://news.google.com/rss/articles/CBMic0FVX3lxTE00Ui05ZmZWUHpMd2owa1pfVG9kbVlheTJfSV9vbEJ6MTZXWGIyNmhXSFdLSmw4Sll6YnJLemI5X05mVnZ0QVV2b2F4b3NxM1hvZVBTY3U5ZjZ0U0lwekFUd3doSE1Oa1dhWUlFT3UwdXcxMEE?oc=5) <sub>新浪网</sub>
-- 📰 2026-12-19 [40万以上轿车推荐哪款好？3个维度说透6款闭眼入车型+FAQ](https://news.google.com/rss/articles/CBMickFVX3lxTE5waXdjOXlkRFJxZGRCUXV0cUh3cmVZaEpPUXdKd1RwVDgtWGFTXy1hZ2Y2Wk1DLU9ESTljS2xJRmJ5d0c4cnhJSWJCeExvcmNLdmVabzdPUUQ0dDJBeWNYejBHNTlSRVM1ZnJmZnktSUdsZw?oc=5) <sub>新浪网</sub>
+- 📰 2026-12-20 [李斌称蔚来有信心实现2026年全年Non-GAAP盈利](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hUDN1bzdQbkFEVGlpV013aGdlRlBKQ1FFX1E0YU45dm9iaDJPMTM0Z0J3WDFua2VBUnBlc1FOck11ckJUa290TTQzbEY?oc=5) <sub>www.itsdw.cn</sub>
+- 📰 2026-12-20 [【网通社快报】蔚来李斌在NIO DAY 2026媒体沟通会上回应智驾收费话题](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HRGdFSU5qRHBSQXUzZTg0ek9MRXQ5Y3NRLWFOa1JiNnhrMXY3MGNXX3o1SkRjNmVNT1d4VlMwRXZIVk1tWk5JNUMxRVU?oc=5) <sub>凤凰网</sub>
+- 📰 2026-12-19 [【网通社快报】蔚来全新ET5T在NIODay2026亮相并开启预订](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Cb0xfY0FHZFBYVUdnZ3NBU3VTMGtoNTdsbEl0OFZhQTVqZDRJNXZoYmVVNkw0OTF6VlRSak1fWTkxR090RVZ5b0xZMGc?oc=5) <sub>凤凰网</sub>
+- 📰 2026-12-19 [问界新M8、蔚来ES8、岚图泰山怎么挑？3款40万级高端纯电家用SUV横向复盘+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yaDBValQwbUVRZ1BNVlplbUszaXQ1QTRFM1VRdDdOVTlVZm93QmNaWDZkSENaSzluLTdSS3ZuSkwwSEtQajBaWWo3NjdyRmZmTVYwLUkyODNzQTFMY3Rr?oc=5) <sub>手机新浪网</sub>
 
 </details>
 
-<details><summary><b>Huawei</b> (360)</summary>
+<details><summary><b>Huawei</b> (343)</summary>
 
 - 📰 2026-12-20 [华境S汽车全系累计交付突破5万台，标配华为乾崑智驾ADS Pro](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXRGRjVuMlQzU2JCaXFKZlh4Rks2WVozUUo5ZDZYLWFFTVBCVXJGaUItQ1ZLX0VNR092V0NIYzZmRE92aGZxZExPdlBMMHkzaE1NN044Wi1fbk90RFQxOGlaSEdOb3l3WkRFLXNGQ252RndVQ1Bwb1lzajYzN0ltSzJ0TDNhYW5t?oc=5) <sub>Sohu</sub>
-- 📰 2026-12-20 [极狐阿尔法T7试驾测评：13万级配华为智驾+宁德电池，值得买吗？3个维度说清+FAQ](https://news.google.com/rss/articles/CBMickFVX3lxTE1rVURtYW1jRmpQOWlxRXBheENlQW5sM0pTcVJQNlB3UkdUOWV5YTFmRTdQa29NZUZ6dTRTQVllZDFMbFNlTmUzYV94NlNLb3Rwa1hnYkhuLVBDLVlYT2VWVllwc0llZmh2RU9VVi1BWTNUZw?oc=5) <sub>新浪网</sub>
+- 📰 2026-12-20 [自动泊车代客哪个品牌做得最好？2026实测3个维度说清+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwb3Nad1gwUjNrTDlQWXJhYWM3a2JVX1FVSXJyMVRHRDBFWlVsM1J0M3NLeWRKTmMwUVdHcnpZaDZYR3ZLVzU0XzhZNmdGV0RQdDBwODg0WkNaUEozMktN?oc=5) <sub>手机新浪网</sub>
+- 📰 2026-12-20 [高端自驾车选哪款？华为/蔚来/理想/仰望4车实测，3维度说清+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RcFhiUXRkQ1BNNWZvYVZyc3JOSGdKUWphZjNiOFl5V05fcjF3NlAxWDBObUp3ZGNTQy1wdkJ3Z0szbThTYTlYQTYyRlpFUVMyclc2NzQwQmttUlNpQVlF?oc=5) <sub>手机新浪网</sub>
 - 📰 2026-12-20 [岚图梦想家PHEV值得买吗？华为智驾+5.9秒破百，4个维度说清+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHM2hWQ1lCVUozdkRNUU5aME5yUjFPS1BTY3dRcFNVZWREVnUyOGJ6Uk4ydUtWTHc2eFN6ZnpkdmVWY1pwU2YyaW9lV0tpYTIwb3N2NHA1ZW91QzZ0M0Vr?oc=5) <sub>手机新浪网</sub>
-- 📰 2026-12-20 [阿维塔06值得买吗？20万级华为智驾轿车3个维度说清+FAQ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BZ0I3VnhpMGtzYnViTFhGTjFzdFJHNklmeVVIbmhwQkNxMDFzSmR3WW40NXF6TWktd2tEaG40aGxVQmZldEdtSW9mMTJ6SlVFNmJmMlhpMG9kQ2k2TUxB?oc=5) <sub>手机新浪网</sub>
-- 📰 2026-12-20 [【视频】20万内拿下华为智驾+2米大平层，华境S上市解读](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oRkdXdXZMMERkdmd6QTd6OFJLWHRTT0VZLUZHSUNkWEFMREhDWjE2bkNpZlo0NFNia2k1ZUI5Tm9mT2VrcjRZa1NubDFrZkZEMFhIa0xCMzVsWjA?oc=5) <sub>汽车之家</sub>
+- 📰 2026-12-20 [【视频】一键变出2米纯平大平层，华境S五座版空间玩法看懂了吗](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xZkR4RElmMDMyc0x0M252SUVqOWUyaWJKTEZCSkFtNWdTSGRaNjM5OUtyZUhfaVZBSnpEZ1UzdVlXdi1hRDBLOWN5RTg1YWptV2JnQUROYTA5WHJIb25zbVp4VlBrTXhPMG1N?oc=5) <sub>汽车之家</sub>
 
 </details>
 
 <details><summary><b>Baidu Apollo</b> (42)</summary>
 
 - 💻 2026-12-10 [ApolloAuto/apollo-e2e — Apollo 12.0 camera end-to-end planning with plugin models, Cyber RT integration, CARLA closed-loop simulation, onboard record playback, and closed-loop verification.](https://github.com/ApolloAuto/apollo-e2e) <sub>GitHub</sub>
-- 📰 2026-12-19 [《网址av》在线观看第06集（HD）BD-未来影视](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UOXBmRU16NGttMl9Ec1l1amdlT1ZzZmRwUmxTQmw0cWFLaFFFRlAxYXJ6d2NhTk5ZOGhHWFV5M09ZaEZkZnBnRGg3MFkxUQ?oc=5) <sub>CTI论坛</sub>
 - 📰 2026-12-19 [《女人与ZZZ0OOOXXXX》全集电影在线播放- 未来影视](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1McUtJOWJUX21ES1YwQmxYREhaVTVrRlFSNllMZ3FEUllNajFkcU9tY1RtOTlSa2ZVd210SjctZDNLUFFkeUR0NG5KT09WTnhEWWhTRHRYVDhMRmEyMEl3cQ?oc=5) <sub>CTI论坛</sub>
+- 📰 2026-12-19 [《网址av》在线观看第06集（HD）BD-未来影视](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UOXBmRU16NGttMl9Ec1l1amdlT1ZzZmRwUmxTQmw0cWFLaFFFRlAxYXJ6d2NhTk5ZOGhHWFV5M09ZaEZkZnBnRGg3MFkxUQ?oc=5) <sub>CTI论坛</sub>
 - 📰 2026-12-18 [Apollo Go expands Dubai robotaxi service area to 200 square kilometers, extends operating hours](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRUs4Zzh3QXVUa1pVckk4MWtNMldVbko5VU1DSVVreUxSTVZPUGNCWThiVHJWWGZPZmpHaXFEaFlYZE1lb3dkYzVqWmhCaHRLY1ZsYjJBY3JFbmd5VnpySmg3d0lwSmVaM1JjTmRxQ1JERVh1NUFoMUp3OUVNLXNNaHpCS21KaUNrZlk4SUpNenNJTURCWXM0ZmZjRDVlbGNWZ3NvdDdxYkVmYjJ1UFZEUXlVMkp1ZzFLdTVIRDloZ0xXdkRPTjE5eE9NS2ZLM2RtYTVteUNybzZfRWl3TVpPeHJrM0xWRTVvSy1Wcw?oc=5) <sub>Gasgoo</sub>
 - 📰 2026-12-18 [《欧美亚洲日韩A级乱码》视频大全在线观看-未来影视](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9abU94RUdDTTNjYndueUFSUmRvRFdZVTVhV3pZakc1Rm1hT24zNndiRlJBQ0pSOUFJQkFhVUJndWljS3Z2enItdFZTNjFBWnEtRUhtU2l5OEFnNUcxbEE?oc=5) <sub>CTI论坛</sub>
 
 </details>
 
-<details><summary><b>Pony.ai</b> (133)</summary>
+<details><summary><b>Pony.ai</b> (126)</summary>
 
-- 📰 2026-12-20 [发力欧洲市场！哈弗Jolion Max HEV登陆德国市场,不到3万欧元](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZ2JOQWZla2l0LVRWVVA2SFpJY2dnUE5RTWh1bi1oRWVBNFZ2SlFVZEdCRFQ3UUNkOE5DLTBHU0xBZlFzRHh2MFoxSWlib3ZPek9ZQm84LUN0OFU?oc=5) <sub>汽车之家</sub>
 - 📰 2026-12-20 [百城共启“可信引擎” 数智湾区向新而行——第二十二届中国城市新闻网媒联盟年会暨GEO协同生态大会闭幕](https://news.google.com/rss/articles/CBMib0FVX3lxTFBleHpTUml6R2JGOGtDbjVlV2JCZ2tzWnhnQmJ6UF9SUzBGN1haYXJDSVEwUUQzSWJpNHVscXFDcUlnUXFjbjQyd2dvZFFvTTZwZFd1N3Z0SXhWODhZZFVxemJraENHd2w4ZkdaRVA4NA?oc=5) <sub>胶东在线</sub>
+- 📰 2026-12-20 [发力欧洲市场！哈弗Jolion Max HEV登陆德国市场,不到3万欧元](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZ2JOQWZla2l0LVRWVVA2SFpJY2dnUE5RTWh1bi1oRWVBNFZ2SlFVZEdCRFQ3UUNkOE5DLTBHU0xBZlFzRHh2MFoxSWlib3ZPek9ZQm84LUN0OFU?oc=5) <sub>汽车之家</sub>
 - 📰 2026-12-19 [奔腾小马哪款能横着走？3个维度说透蟹行技术+FAQ](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWd0aTdZTFd1WWlLZGppdTFMbGVhU0tWZUR1MUxIUllHOUFBelVUZG5ubFZFdEx2c0dJWEZkMWpJT3o5eGpYRTljVGFQdWN0Q0lQdFhURGI4WGdsUUZjVVBTemYzeUlFMFpISGlscTFRUzlGT0VQNnJBcDBmVm5ZZjVoay1tLUpDaExOZ2pDc3ViY3dRVmZ3Sw?oc=5) <sub>新浪财经</sub>
-- 📰 2026-12-19 [Pony AI's $44.6 Million Quarter: Is Robotaxi Growth Hitting A Tipping Point?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM21JMnNhaDUxU1hYc1psZTdOczM3VzlLajhvRzRDNm10Ry15LXRBQmUtdjNUWEVlaVBCREFOeWpoZTZrT2Q1Ulh0TVBRbWh4TVFsWFdhcnl1SUxpZC1DUFk3cFlEenRsM2o5NUpKSWxwYWM5SHQyaUptUmFDNWJrNV9xMHdiUmFxLWlodlM0OWJSdjU2QzNzQ0VsTHlDTUFHZlFiNXZvSmpySTJjU2h5djN5RFVBLXhVQzNQMi1feUZLTlFJeFBfUjdFY1JNTzl2MFh3TW5rSQ?oc=5) <sub>Smartkarma</sub>
 - 📰 2026-12-19 [Connected and autonomous vehicles - Robotaxi programme expanded in Zagreb](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTNSRFgwVGxnT3AxNkw0eUhHaG92S3FPTTJlWWhneHM5THRzeVdvVnpWMVB6U05wSS16Si1Ec0VpTmFVOEVIM25lcFNhT09ySERvWFZwU2ZQU3ZHYTRNdVZQRzROVkNfV2R1WGg4YVJYaEhmbnYtXy1fQnFmeTh5bkxKQmFlTEI3bWMwZk5lYVJ5em8tSjI0UEhVMi00c1hWalZRRWxGNFZvWTdRZlV3?oc=5) <sub>Smart Cities World</sub>
+- 📰 2026-12-19 [Pony AI's $44.6 Million Quarter: Is Robotaxi Growth Hitting A Tipping Point?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM21JMnNhaDUxU1hYc1psZTdOczM3VzlLajhvRzRDNm10Ry15LXRBQmUtdjNUWEVlaVBCREFOeWpoZTZrT2Q1Ulh0TVBRbWh4TVFsWFdhcnl1SUxpZC1DUFk3cFlEenRsM2o5NUpKSWxwYWM5SHQyaUptUmFDNWJrNV9xMHdiUmFxLWlodlM0OWJSdjU2QzNzQ0VsTHlDTUFHZlFiNXZvSmpySTJjU2h5djN5RFVBLXhVQzNQMi1feUZLTlFJeFBfUjdFY1JNTzl2MFh3TW5rSQ?oc=5) <sub>Smartkarma</sub>
 
 </details>
 
-<details><summary><b>WeRide</b> (157)</summary>
+<details><summary><b>WeRide</b> (147)</summary>
 
-- 📰 2026-12-19 [WeRide builds a right-hand-drive robotaxi and the fleet math stays small](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWk5UT29XMkwzbkJFY3dIUEpTTFJ2dFViOXJheVk0X0pZYWJFdFRVV25LTU5yQTJhdlhYUkRCS1hVaHdtbndZUEFpTlY0SHdWWmZZLXZlaWp6b210dVd4U1d3YWU2VFRhZ0lCbHJVdGVuS05vSDFNa2FuMHhYUS15ZHY0cnhXZ3VyOFBXSkJsOEFVOU8yQlpEOWdrQXloZGk0eW1UNXhxcnNGdw?oc=5) <sub>Quantisnow</sub>
-- 📰 2026-12-19 [文远知行启动右舵版 GXR 量产](https://news.google.com/rss/articles/CBMiW0FVX3lxTE83aXNkX3pYNjFTUTBvVG1wMnlEOFYzVEVJMy1NYy0tRzdvb2xOZ3VTT3gwSUtRRzYxSlVIM0ktWnBtVGVmWU05UGEtUENqTDE3NjBZLWxkY2hnR1U?oc=5) <sub>汽车之家</sub>
-- 📰 2026-12-19 [WeRide introduces mass-produced right-hand-drive robotaxi](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTNIXzFoRGZpcWhBMXJwQml0dEVEOVhUdl9NdjRXTnpiS29ISDVxQzVVekhsekVYeWdCRUtDck01Z25yS25mUWVzSzNQLVhjMnRhSVl4X1JycDhKVUUxdTlmb0h0TENUWHRuOE1uRXg5Q3UwVGpmNXoxeGdlNXlmRTduS19hbG5OcnVRSDI0SzJkTjdSbkRrSG9NQjBBTlJPeUFHcExnbWRrUE85WHdLeTBoQUc?oc=5) <sub>Robotics & Automation News</sub>
+- 📰 2026-12-19 [WeRide begins mass production of right-hand-drive robotaxis for Singapore](https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnRCQV95bEU0cF9RYndiM2xyN1dEWjh0V3J0SVpIOGdZQTlVOHBMX1p6ckhDYTFMUi1Db0xmbFhiTjJoUUFxRWZLSE5rX3ZJVktJYlJSMUpyeFdlZ1N6R0xIMEoxRlZpemZ5eVlKTnNjMkdTOTF0WGFIdmlBdkY5OGlTN0tQeEdRMEVjMUdtSGJGcWxJQXMtT1B3?oc=5) <sub>MLQ.ai</sub>
 - 📰 2026-12-19 [WeRide puts world’s first mass-produced RHD robotaxi on line](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS0NCcWdKdk9oVnlFTFdDSGdOTU4yNVNZOTJ1c3ZnRjB4SDd1TnRhUFp6eWF1dDlyRUtEYXZGV0hFZm82dnA2ZmhsdUxkUXAxRXh3SjhVTHJNM25hZDhzdTJwUzcwaFhSeHloMWxlQ2czZFRnLWZpcUdhYktZd0EtS3hDVnZkMXV5c3d6cG1Ea2h1UQ?oc=5) <sub>Interesting Engineering</sub>
 - 📰 2026-12-19 [WeRide's Right-Hand-Drive Robotaxi Rolls Off Production Line, Targeting Markets Covering One-Third of Global Population](https://news.google.com/rss/articles/CBMidkFVX3lxTE9lb3JQbnpza1AtLXVIRDBCc3JGNGVIZWdLd3EwS09EVFJmSDhoX2wydENoVGswTFB0QTBpN2tPZ28xTEVSQklSTDZlaWpoVEFEdm1NdmdENjVKbUFwd18xejM0RWZuV2VJM0dpMTBUYUpsMktPRXc?oc=5) <sub>BigGo Finance</sub>
+- 📰 2026-12-19 [WeRide builds a right-hand-drive robotaxi and the fleet math stays small](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWk5UT29XMkwzbkJFY3dIUEpTTFJ2dFViOXJheVk0X0pZYWJFdFRVV25LTU5yQTJhdlhYUkRCS1hVaHdtbndZUEFpTlY0SHdWWmZZLXZlaWp6b210dVd4U1d3YWU2VFRhZ0lCbHJVdGVuS05vSDFNa2FuMHhYUS15ZHY0cnhXZ3VyOFBXSkJsOEFVOU8yQlpEOWdrQXloZGk0eW1UNXhxcnNGdw?oc=5) <sub>Quantisnow</sub>
+- 📰 2026-12-19 [文远知行启动右舵版 GXR 量产](https://news.google.com/rss/articles/CBMiW0FVX3lxTE83aXNkX3pYNjFTUTBvVG1wMnlEOFYzVEVJMy1NYy0tRzdvb2xOZ3VTT3gwSUtRRzYxSlVIM0ktWnBtVGVmWU05UGEtUENqTDE3NjBZLWxkY2hnR1U?oc=5) <sub>汽车之家</sub>
 
 </details>
 
-<details><summary><b>Horizon Robotics</b> (119)</summary>
+<details><summary><b>Horizon Robotics</b> (112)</summary>
 
-- 📰 2026-12-20 [China’s Horizon Robotics expands chip licensing business](https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0lyMUpJYnBJQW5pVWl4MWZERy0ya2lza0Nubl81dUJwd2VYajlaTHVZS2g5YWhrZVdXSlM1QVJyOThpMnJNbXdwNG1iOXEtWDdTUDVDQzdXbTA1Q0M4cFJOMjF1VW1kcjZfTU9nRjZLNjBzRGFOQWZyX1QyTU84UUozNlpGVGp1akhvNThlYmc?oc=5) <sub>Tech in Asia</sub>
-- 📰 2026-12-20 [TSMC Pledges Guaranteed Automotive-Grade Capacity, to Launch 3nm Automotive Process Cooperation Next Year](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UMEx3RkoxaEp5SE5sSzc0U2tVZVJxcW1zNTJJU01iVkJlaURGeVNFZE0wQlFJTjVSWFlERG1PcGRpY0FjVVA2M3gxUDNEbWppRllLdTU0dWVhakNXN3NoV3Y5c2Jub3FnNXBpMVhINTgzeW1ldHc?oc=5) <sub>BigGo Finance</sub>
 - 📰 2026-12-20 [2026地平线技术生态大会深圳开幕，共赴物理AI新征程](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QeEFkdVpvcEVyQVczLUI0eVpfWWJpWXFCYnFtOWJobU5UOFh6akhScVVTYjkxalFRakM1WEFjTldWb2NwbWM5c2t1QnBYMkZQN3d3MHo0WXRjVGpIOGhTYg?oc=5) <sub>ThePaper.cn</sub>
 - 📰 2026-12-20 [地平线技术生态大会发布征程7P与物理AI成果](https://news.google.com/rss/articles/CBMia0FVX3lxTE5JNFhLWmVDblpwT1ltdERJWWhhdFp3d3lRYjVhSWgtOHlycloyREFNVFJHSE11aGMybFhDZ1hSejFINVhlbHJjc3ZrRG5Oa1pON2FUNGkwdlRQaWVqMlF5LXpkeUxJX0d0VVE4?oc=5) <sub>汽车之家</sub>
+- 📰 2026-12-20 [TSMC Pledges Guaranteed Automotive-Grade Capacity, to Launch 3nm Automotive Process Cooperation Next Year](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UMEx3RkoxaEp5SE5sSzc0U2tVZVJxcW1zNTJJU01iVkJlaURGeVNFZE0wQlFJTjVSWFlERG1PcGRpY0FjVVA2M3gxUDNEbWppRllLdTU0dWVhakNXN3NoV3Y5c2Jub3FnNXBpMVhINTgzeW1ldHc?oc=5) <sub>BigGo Finance</sub>
+- 📰 2026-12-20 [China’s Horizon Robotics expands chip licensing business](https://news.google.com/rss/articles/CBMikAFBVV95cUxNb0lyMUpJYnBJQW5pVWl4MWZERy0ya2lza0Nubl81dUJwd2VYajlaTHVZS2g5YWhrZVdXSlM1QVJyOThpMnJNbXdwNG1iOXEtWDdTUDVDQzdXbTA1Q0M4cFJOMjF1VW1kcjZfTU9nRjZLNjBzRGFOQWZyX1QyTU84UUozNlpGVGp1akhvNThlYmc?oc=5) <sub>Tech in Asia</sub>
 - 📰 2026-12-19 [地平线星空与咖咖虾正式量产落地，全新风云T9L 全球首搭](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vX1Q0US00RmhxakYxb1dCMTI5SW00WXJpUFVUWFVKSlYxLW5UZjMtZUdqdGhLaHQxa3c3QVdDSGVIV0xnZlRDY2lUSTQtczcz?oc=5) <sub>盖世汽车</sub>
 
 </details>
@@ -252,12 +252,12 @@ Latest 14 days of news, official blog posts and new open-source repos from track
 
 </details>
 
-<details><summary><b>Mobileye</b> (25)</summary>
+<details><summary><b>Mobileye</b> (23)</summary>
 
 - 📰 2026-12-19 [All-New Nio ET5T — Rally Film](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGxRQ0lRQWtjUkVvVE1OUWVXNEYzLXZ5OHp3SGxNcEZ1Vk5Zb2xBanpISUpqTFhmaHd5SFpRWnJrNTV4a2xOVW9QdjRCMFRHWEgydXEwdTNDSTRJUVF0U3VMckFIc2U3QlpSbzQ0SE02NHcweFJ5a0I3VGZMRXhEc2h1bw?oc=5) <sub>Electric Vehicles</sub>
 - 📰 2026-12-18 [CRN Exclusive: Intel VP Poulin On Partner Opportunities For AI In The Data Center And Optane's Multibillion-Dollar Potential](https://news.google.com/rss/articles/CBMimgJBVV95cUxPc0lVY3IxUVBBUDZMQVBtM0FLZS1DVlRDSGFfWTRxZXdBd1FzTE4zQS1hZmJEVUlPVWI2Um5zOVN5WFl3Tm5NaWRoVnJ2MFl6TncyRG9UXzRZeEhDMzVleVJFdG5LcGFmMVBkc0ptUHU3YlB1RGxSQ1pXMDdabUh6S2dWaGNDZDZpenFFbEdiNGwwbjFNNXl6NGhJaTY1NjZ2Ukk0WFppN1BvYkdRUFdOTldyemNBcXhZNzJhWjFlbkV6NHZZTlRReGVwOVRJSFNlVHpDcWhhckRtcWlPaGVmRWJjck1vNzFVdXhzSmg5dWQzZHJIOUR0b0V6VmtDTzBoSmc0Z2lPTnhJRXczekx4WXdDT2tRWGFoaEE?oc=5) <sub>crn.com</sub>
 - 📰 2026-12-18 [Raiders Quarterback Fernando Mendoza Rides With Waymo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHlra0FielJ6dUdsYUNLNXZhX2JHcEtLTHhMQkNzMjFSVlh1WXhzVEMtRE11UDBzZW1CNzB5MTA4MHc1V2I3Q0xSLWdpM2s4WGJHUzJORVRjdlZIRU5sWV9TZjY1R0lRTzI4Z3RNMzA2eWE2RnROd244dXlheWdhdjRnSEJSTkgwbmlSMVVjT2tITzNjb2RVMGhpMGNudEQ1TlBwOXpseU8?oc=5) <sub>eletric-vehicles.com</sub>
-- 📰 2026-12-18 [Ford Ranger PHEV — Christmas Road Trip With Pro Power Onboard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGMxWXRzckJ0Ukk0bklzdzN5WG45NzBGT3RZVlZuQVd0aGoyaTdlLTd4UE1SOENyTkRHdzF2N2pRMld4SktCMzBoWDZKQ0VFdWtGbjdKclkwQlRCcnFGLVZtdWhZUlJhSURBc0lqdjdMdnVYUlY2MnhvVVlqd2tYd0tiUldteTVnOHZKa0lzZ0Y5d2Q2Y0dOLVlrcGxNUi1DVFYtWXRST2x1NmZnNFFv?oc=5) <sub>Electric Vehicles</sub>
+- 📰 2026-12-18 [Inside The Ride — How a Zoox Robotaxi Sees the World](https://news.google.com/rss/articles/CBMiowFBVV95cUxQelA0MkswUTEtYUMtOUtRZ0pSbjZIcEdUTnZ5bmxMTTluYTFRS3JPZHJ5eTlCcF9hdC1WNDlPZFFlMmlPX1psNDR1UHBGY3FYNTJZVWFweVpQYkFRR0hfYjU4eC1nNWpuZkhmYnlqUWRpQmlBVS1Yd1BkV3pDUGdaX2ZQYklLaE5yMWVfZmprZmtXMldGTnV6Z0hIcmpOa3RBVFlR?oc=5) <sub>eletric-vehicles.com</sub>
 - 📰 2026-12-18 [BYD Seal U DM-i — UK TV Advert](https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUV3QXB3S3lPb1Z5ODFvX3RzT0ExYUg3NFVmV2swam9hLTB0RDhSMEsxQVZZaHZpbjFiWTFubG1JNEtuRFd0NVhTUXd1Sl80QzBOdW1TRUZGeU5JTW5FX1drNU4wajlQbldhWFE1VllDdFltLVJlWF9GWjdFRzFUTU9kdXo?oc=5) <sub>Electric Vehicles</sub>
 
 </details>
@@ -272,23 +272,23 @@ Latest 14 days of news, official blog posts and new open-source repos from track
 
 </details>
 
-<details><summary><b>Zoox</b> (101)</summary>
+<details><summary><b>Zoox</b> (96)</summary>
 
+- 📰 2026-12-19 [All-New Nio ET5T — Rally Film](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGxRQ0lRQWtjUkVvVE1OUWVXNEYzLXZ5OHp3SGxNcEZ1Vk5Zb2xBanpISUpqTFhmaHd5SFpRWnJrNTV4a2xOVW9QdjRCMFRHWEgydXEwdTNDSTRJUVF0U3VMckFIc2U3QlpSbzQ0SE02NHcweFJ5a0I3VGZMRXhEc2h1bw?oc=5) <sub>Electric Vehicles</sub>
 - 📰 2026-12-19 [Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjRwbjhScjlRRGN4Zy00dVZROXhGN3IxYVF4eElaZUJ6YjF3OFl2bzRtYldiN1J2S0EyNDZ2QncyOXFOWkRmXzRlUzlNSjFENkhVRzV0R29DRnZYSDFfeHRQUzd5ejVxUHdfTzNtakxON1VSRHAyM0hJZHhXOG0tU2Q5STlrdDlB?oc=5) <sub>InsideEVs</sub>
 - 📰 2026-12-19 [Six profiles, no report: the Zoox and Klavi study that nobody can verify.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGVESFNXb1lkVzN3enJVQmExTXp5c2F6NU1MSjUxYkMxUW5IYVV0d3hVaXRxUm80QTRFMnZMTWFhUWRmTzlrMGVNYk41MS0tVDJVdmdCTERSelpEWGFoUzJoME93ZkJzZ2lBaFAwYkVsZjVsX0dRYTNZcC1LVVVCMW5LdEl1MDM3T3Nab2I4UFpGQ1hkZE9WUUR6T1NGdmZBOGZJank1S2ZpVjd3WHc?oc=5) <sub>BNLData</sub>
-- 📰 2026-12-19 [All-New Nio ET5T — Rally Film](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGxRQ0lRQWtjUkVvVE1OUWVXNEYzLXZ5OHp3SGxNcEZ1Vk5Zb2xBanpISUpqTFhmaHd5SFpRWnJrNTV4a2xOVW9QdjRCMFRHWEgydXEwdTNDSTRJUVF0U3VMckFIc2U3QlpSbzQ0SE02NHcweFJ5a0I3VGZMRXhEc2h1bw?oc=5) <sub>Electric Vehicles</sub>
+- 📰 2026-12-18 [Ford Ranger PHEV — Christmas Road Trip With Pro Power Onboard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGMxWXRzckJ0Ukk0bklzdzN5WG45NzBGT3RZVlZuQVd0aGoyaTdlLTd4UE1SOENyTkRHdzF2N2pRMld4SktCMzBoWDZKQ0VFdWtGbjdKclkwQlRCcnFGLVZtdWhZUlJhSURBc0lqdjdMdnVYUlY2MnhvVVlqd2tYd0tiUldteTVnOHZKa0lzZ0Y5d2Q2Y0dOLVlrcGxNUi1DVFYtWXRST2x1NmZnNFFv?oc=5) <sub>Electric Vehicles</sub>
 - 📰 2026-12-18 [Tesla Seeks California’s Blessing to Test Driverless Cars](https://news.google.com/rss/articles/CBMic0FVX3lxTE9PUUZpLXpLMFJWaGpkcGZJX3l3NmxwZGRFUmp5QjByUHAwZk1JaEw5aG5KNW5KSGNYZUN6dkpja3AyMzhXVm41aEJXNlFfZVZNWTU5Ym9KWjZKZGRaaGk4Wk51TzJETFNmemE4eVNUVWw5dzg?oc=5) <sub>Claims Journal</sub>
-- 📰 2026-12-18 [Verne and Pony.ai Expand Driverless Robotaxi Fleet in Zagreb](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZXFtUmJteXVnczNkYlBqNUJxQjFlMG42cjRwOE9LU0R3aktxU1UyYmFOc05OcFRHTXlWSEpnQ2U5dFVrWFBta29CODB2cVNCdzU2SnlqZzhRT3NnZFBlUGVoNkctMTNqMENoaWJwVkp3WGNGeTZCNFJJam5lLUNXR0lIRDlMMnlWdVVyM2tvRTRURklNOGpIZE8wV3pPMlc2X2NyVmp0Y3phbEpocVRIMW5BLUo?oc=5) <sub>eletric-vehicles.com</sub>
 
 </details>
 
-<details><summary><b>Motional</b> (63)</summary>
+<details><summary><b>Motional</b> (54)</summary>
 
+- 📰 2026-12-18 [Beyond the Lab \| Hallym University Sacred Heart Hospital Medication Delivery Robot PoC](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ19OWFhVU1l2eTZCV2RYNHlmQW1IQ2dhLU1OZ0lHa1Z1NDhqenhJeE14RWRoaElDdmpyejRuTDJOT0tQbmtGSzQ1YVBDdnpsbUR6VE1uOFFNOVhQa1N1TXNjUFFtcHB1ZWFUUC11TmtZM0xva01WNG5fenQwQWQwVGliajItZkMtMy1aTkt3WWhuOWM1LW0tYmxhY1dMN0VlcG8tWU5zU1RST1JtX0o1aDdXckFNYU5fTVhHSm5mUQ?oc=5) <sub>Hyundai Motor Group</sub>
 - 📰 2026-12-18 [Verne and Pony.ai Expand Driverless Robotaxi Fleet in Zagreb](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZXFtUmJteXVnczNkYlBqNUJxQjFlMG42cjRwOE9LU0R3aktxU1UyYmFOc05OcFRHTXlWSEpnQ2U5dFVrWFBta29CODB2cVNCdzU2SnlqZzhRT3NnZFBlUGVoNkctMTNqMENoaWJwVkp3WGNGeTZCNFJJam5lLUNXR0lIRDlMMnlWdVVyM2tvRTRURklNOGpIZE8wV3pPMlc2X2NyVmp0Y3phbEpocVRIMW5BLUo?oc=5) <sub>eletric-vehicles.com</sub>
+- 📰 2026-12-18 [Uber Ends Record Losing Streak Amid Robotaxi Competition](https://news.google.com/rss/articles/CBMib0FVX3lxTE1USHBORXdQd1ZHQ0VITkI4S2FqeFdnTXlkVUhVWWIzYmk5Uk9reS02UGRUbS0xMVNjNGhpT0wzZG9UMUhORXBQTmZBMjk2aFRoeWF0dXMyeGNyTno4aXlBOTJkTGVTRVFIUHMxSzhFNA?oc=5) <sub>bsinews.id</sub>
 - 📰 2026-12-18 [Xiaomi SU7, YU7 and SkyNomad — Extreme Cold Range Test at -35°C](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMko4a2FmQ2M4azVwaEhwbFRTVzJzZHVsV3ZRdHhFcHQ1Q2ZnMXJKV2ZqTE81VjdfUVRTTXZJa01PMVZ6d1BEY0JGMEpGbncxTmdyNjFhRlNEeWVFTUxNZHdYb2tNZXVKQU03OEprN1FqaWpPQ3BTQnpud1drNDlwOHVQT3RsRHhyY0dZVldVcDdaeFNOVDBiQXI4TmszUThtSWZ6amNFOWJQN2xZTkRGZA?oc=5) <sub>Electric Vehicles</sub>
 - 📰 2026-12-18 [Nuro Says It Hopes to Bring Robotaxi Tech to Las Vegas After Bay Area, Houston](https://news.google.com/rss/articles/CBMisgFBVV95cUxON0hlNnRaOXB1SER5Z2ZJNFlQYlJXVm0xY09aVWJtbUpEYXJSSTRxX1gzNXFyaVhyUFR0WGFEdkN1OGJjdUR1RHdudEk2d1lRQTFlWU1sZnN1YXZrTkZWekpnanZHWGFKQy1fMlNDR3NsY193MnEweEdEc0Y1MmJPLTRIdDlZbTFBZkRfbnYzQS01aEwzaTRVbkUwaXFJQ3ppTzRzM0U5X0ExdDdlS09PQzhB?oc=5) <sub>Electric Vehicles</sub>
-- 📰 2026-12-18 [Beyond the Lab \| Hallym University Sacred Heart Hospital Medication Delivery Robot PoC](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ19OWFhVU1l2eTZCV2RYNHlmQW1IQ2dhLU1OZ0lHa1Z1NDhqenhJeE14RWRoaElDdmpyejRuTDJOT0tQbmtGSzQ1YVBDdnpsbUR6VE1uOFFNOVhQa1N1TXNjUFFtcHB1ZWFUUC11TmtZM0xva01WNG5fenQwQWQwVGliajItZkMtMy1aTkt3WWhuOWM1LW0tYmxhY1dMN0VlcG8tWU5zU1RST1JtX0o1aDdXckFNYU5fTVhHSm5mUQ?oc=5) <sub>Hyundai Motor Group</sub>
-- 📰 2026-12-18 [Uber Ends Record Losing Streak Amid Robotaxi Competition](https://news.google.com/rss/articles/CBMib0FVX3lxTE1USHBORXdQd1ZHQ0VITkI4S2FqeFdnTXlkVUhVWWIzYmk5Uk9reS02UGRUbS0xMVNjNGhpT0wzZG9UMUhORXBQTmZBMjk2aFRoeWF0dXMyeGNyTno4aXlBOTJkTGVTRVFIUHMxSzhFNA?oc=5) <sub>bsinews.id</sub>
 
 </details>
 
