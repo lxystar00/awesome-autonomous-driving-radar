@@ -40,7 +40,7 @@
   "code_url": "https://github.com/mumucc01/MOJITO",
   "id": "2607.23511",
   "published": "2026-07-26",
-  "score": 52.0,
+  "score": 51.9,
   "stars": 32,
   "title": "MOJITO: Modal Joint Learning for Unified End-to-End Autonomous Driving",
   "topic": "e2e",
@@ -64,7 +64,7 @@
   "code_url": "https://github.com/ShivaTeam/AutoVLA-D",
   "id": "2611.12382",
   "published": "2026-11-09",
-  "score": 50.6,
+  "score": 50.5,
   "stars": 55,
   "title": "AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA",
   "topic": "vla",
@@ -156,6 +156,18 @@
   "venue": "NeurIPS 2026"
  },
  {
+  "citations": null,
+  "code_url": "https://github.com/AFARI-Research/ReTranDrive",
+  "id": "2612.38559",
+  "published": "2026-12-23",
+  "score": 45.5,
+  "stars": 2,
+  "title": "ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving",
+  "topic": "vla",
+  "url": "https://arxiv.org/abs/2612.38559",
+  "venue": "ICLR 2027"
+ },
+ {
   "citations": 2,
   "code_url": "https://github.com/yfwang0824/MCSplat",
   "id": "2610.25345",
@@ -172,7 +184,7 @@
   "code_url": "https://github.com/XuanmingShang/PointLAM",
   "id": "2609.21780",
   "published": "2026-09-18",
-  "score": 44.7,
+  "score": 44.6,
   "stars": 6,
   "title": "PointLAM: Local Attentive Mamba for Efficient Point-based 3D Object Detection",
   "topic": "perception",
@@ -196,7 +208,7 @@
   "code_url": "https://github.com/VISION-SJTU/PixelPilot",
   "id": "2607.04637",
   "published": "2026-07-06",
-  "score": 43.4,
+  "score": 43.3,
   "stars": 3,
   "title": "PixelPilot: Scalable Vision-Language-Action Models for End-to-End Autonomous Driving",
   "topic": "vla",
@@ -264,11 +276,23 @@
   "venue": "ECCV 2026"
  },
  {
+  "citations": 19,
+  "code_url": "https://github.com/groundingpi/GroundingPI",
+  "id": "2609.39601",
+  "published": "2026-09-01",
+  "score": 39.0,
+  "stars": 426,
+  "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
+  "topic": "vla",
+  "url": "https://arxiv.org/abs/2609.39601",
+  "venue": null
+ },
+ {
   "citations": 0,
   "code_url": "https://github.com/OPhD-hahao/Rethink-CF",
   "id": "2611.24376",
   "published": "2026-11-18",
-  "score": 39.1,
+  "score": 39.0,
   "stars": 5,
   "title": "Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving",
   "topic": "vla",
@@ -276,7 +300,7 @@
   "venue": "NeurIPS 2026"
  },
  {
-  "citations": null,
+  "citations": 0,
   "code_url": "https://github.com/UCR-CISL/CooperTrace",
   "id": "2612.37560",
   "published": "2026-12-22",
@@ -300,23 +324,11 @@
   "venue": "IROS"
  },
  {
-  "citations": 17,
-  "code_url": "https://github.com/groundingpi/GroundingPI",
-  "id": "2609.39601",
-  "published": "2026-09-01",
-  "score": 38.5,
-  "stars": 426,
-  "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
-  "topic": "vla",
-  "url": "https://arxiv.org/abs/2609.39601",
-  "venue": null
- },
- {
-  "citations": 56,
+  "citations": 61,
   "code_url": "https://github.com/QwenLM/Qwen-Drive-1.0",
   "id": "2609.00111",
   "published": "2026-09-01",
-  "score": 38.1,
+  "score": 38.4,
   "stars": 598,
   "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
   "topic": "vla",
@@ -324,11 +336,11 @@
   "venue": null
  },
  {
-  "citations": 21,
+  "citations": 23,
   "code_url": "https://github.com/XiaomiAutoL3/DriveZero",
   "id": "2609.06055",
   "published": "2026-09-05",
-  "score": 37.8,
+  "score": 38.1,
   "stars": 157,
   "title": "DriveZero: End-to-End Driving Beyond Human Demonstrations",
   "topic": "e2e",
@@ -340,7 +352,7 @@
   "code_url": "https://github.com/H-EmbodVis/SimWAM",
   "id": "2608.07468",
   "published": "2026-08-01",
-  "score": 36.7,
+  "score": 36.6,
   "stars": 224,
   "title": "SimWAM: A Simple World Action Model for End-to-End Autonomous Driving",
   "topic": "e2e",
@@ -396,6 +408,18 @@
   "venue": "IROS 2026"
  },
  {
+  "citations": 0,
+  "code_url": "https://github.com/GCChen97/gnformer4occ",
+  "id": "2610.15522",
+  "published": "2026-10-01",
+  "score": 31.0,
+  "stars": 0,
+  "title": "GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy Prediction",
+  "topic": "perception",
+  "url": "https://arxiv.org/abs/2610.15522",
+  "venue": "RA-L 2026"
+ },
+ {
   "citations": 2,
   "code_url": "https://github.com/codingmlinprocess/LCS",
   "id": "2608.00237",
@@ -421,18 +445,6 @@
  },
  {
   "citations": 1,
-  "code_url": "https://github.com/rai-opensource/vernata",
-  "id": "2608.06919",
-  "published": "2026-08-07",
-  "score": 30.1,
-  "stars": 24,
-  "title": "Vernata: Self-Supervised Learning of LiDAR Point Representations",
-  "topic": "perception",
-  "url": "https://arxiv.org/abs/2608.06919",
-  "venue": "IROS 2026"
- },
- {
-  "citations": 1,
   "code_url": "https://github.com/seulbinHwang/flow-erd-project-page",
   "id": "2607.06957",
   "published": "2026-07-01",
@@ -442,6 +454,18 @@
   "topic": "prediction",
   "url": "https://arxiv.org/abs/2607.06957",
   "venue": "RA-L"
+ },
+ {
+  "citations": 1,
+  "code_url": "https://github.com/rai-opensource/vernata",
+  "id": "2608.06919",
+  "published": "2026-08-07",
+  "score": 30.0,
+  "stars": 24,
+  "title": "Vernata: Self-Supervised Learning of LiDAR Point Representations",
+  "topic": "perception",
+  "url": "https://arxiv.org/abs/2608.06919",
+  "venue": "IROS 2026"
  },
  {
   "citations": 0,
@@ -484,7 +508,7 @@
   "code_url": "https://github.com/AFARI-Research/WA-JEPA",
   "id": "2608.20974",
   "published": "2026-08-01",
-  "score": 27.5,
+  "score": 27.4,
   "stars": 99,
   "title": "WA-JEPA: Rethinking the Video JEPA Paradigm for World-Action Modeling in Autonomous Driving",
   "topic": "e2e",
@@ -532,7 +556,7 @@
   "code_url": "https://github.com/PolyU-VCLab/OSWAM",
   "id": "2610.35850",
   "published": "2026-10-26",
-  "score": 22.1,
+  "score": 22.0,
   "stars": 27,
   "title": "OSWAM: An Effective World Action Model with One-Step Action Generation",
   "topic": "e2e",
@@ -540,11 +564,11 @@
   "venue": null
  },
  {
-  "citations": 3,
+  "citations": 5,
   "code_url": "https://github.com/continualdrive/benchmark",
   "id": "2611.32529",
   "published": "2026-11-24",
-  "score": 18.4,
+  "score": 20.4,
   "stars": 2,
   "title": "ContinualDrive: A Deployment-Anchored, Multi-Axis Benchmark for Continual Updates of Learned Driving Planners",
   "topic": "e2e",
